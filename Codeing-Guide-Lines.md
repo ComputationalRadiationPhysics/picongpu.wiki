@@ -1,0 +1,24 @@
+You are here: [[User Documentation|Home#developer-documentation]] > Coding Guide Lines
+
+- `TypeNames` and `objects`, e.g. `const Event event;`
+- close namespaces with a comment: `} // namespace itsName`
+- Makros with newlines: align `\` symbol to column 80
+- Describe how PreProcessor Macros are unrolled ([excellent example](https://github.com/psychocoderHPC/picongpu/blob/0930b85113477777a908ac04829ae5cb82c2adc5/src/libPMacc/include/algorithms/ForEach.hpp#L63-L80))
+  
+```c++
+/*      < typename T0, ... , typename TN    > */
+template<BOOST_PP_ENUM_PARAMS(N, typename T)>
+/*                      ( const T0, ... , const TN        ) */
+HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
+```
+
+
+branch naming conventions
+- `master` -> `tags`: `alpha`, `beta`, `1.0`
+- `dev` -> `release-...` -> `master` (tagged commit)
+- `topic-myNewFeature` or `feature-myNewFeature` ?
+- `fix-aHotfixName`
+
+Auto-Testing via ?
+- [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
+- [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots)
