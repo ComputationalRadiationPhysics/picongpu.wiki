@@ -3,7 +3,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 # General C++ Style Guide
-- `TypeNames` and `objects`, e.g. `const Event event;`
+- `TypeNames` and `objectInstances`, e.g. definition of `Event event;`
 - braces on new lines
 
 ```c++
