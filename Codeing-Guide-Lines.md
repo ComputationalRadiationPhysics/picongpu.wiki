@@ -15,6 +15,12 @@ if( a == b )
 - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
 - close namespaces with a comment: `} // namespace itsName`
 - Makros with newlines: align `\` symbol to column 80
+- Template Arguments shall be prefixed with `T_`:
+
+```c++
+template<typename T_ValueType, class T_SomeOption>
+class XYZ;
+```
 - Describe how PreProcessor Macros are unrolled ([excellent example](https://github.com/psychocoderHPC/picongpu/blob/0930b85113477777a908ac04829ae5cb82c2adc5/src/libPMacc/include/algorithms/ForEach.hpp#L63-L80))
   
 ```c++
