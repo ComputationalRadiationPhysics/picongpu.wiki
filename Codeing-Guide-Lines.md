@@ -4,7 +4,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 # General C++ Style Guide
 - `TypeNames` and `objectInstances`, e.g. definition of `Event event;`
-- braces on new lines
+- braces on new lines (*Yeah, East Coast Style!*)
 
 ```c++
 if( a == b )
