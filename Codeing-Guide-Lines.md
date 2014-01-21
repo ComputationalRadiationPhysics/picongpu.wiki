@@ -2,7 +2,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
-- Indention Depth: **no TABS**, but 2 or 4 spaces?
+- Indentation Depth: **no TABS**, but 2 or 4 spaces?
 - functions and members like this?
 ```c++
 template<class T_A>  /* templates */
