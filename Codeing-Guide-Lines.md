@@ -3,7 +3,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 - Indention Depth: **no TABS**, but 2 or 4 spaces?
-- function types like this?
+- functions and members like this?
 ```c++
 template<class T_A>  /* templates */
 HDINLINE void        /* type, compiler hints */
@@ -52,6 +52,6 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 - `topic-myNewFeature` or `feature-myNewFeature` ?
 - `fix-aHotfixName`
 
-Auto-Testing via ?
+## Auto-Testing via ?
 - [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
 - [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots) (supports transformations -> auto-create pull request to pull request branch with *proposed changes*?)
