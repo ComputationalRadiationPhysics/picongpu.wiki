@@ -14,7 +14,8 @@ functionName( ... )  /* name params */
 ```
 
 # General C++ Style Guide
-- `TypeNames` and `objectInstances`, e.g. definition of `Event event;`
+- `TypeNames` and `objectInstances`, e.g. definition of `EventTask myEventObject;`
+- use CamelCaseNames instead of in-name `_` if not explicitly stated otherwise (e.g. fixed pre-/suffixes)
 - comments
   - prefer explicit `/* ... */` style
   - use [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#docexamples) syntax for function/class description, choose the style `/** \doxygenVariable ... */`
@@ -28,6 +29,7 @@ if( a == b )
 }
 ```
 - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
+- same for template arguments: `template< ... >`
 - close namespaces with a comment: `} // namespace itsName`
 - Makros with newlines: align `\` symbol to column 80
 - Template Arguments shall be prefixed with `T_`:
