@@ -16,13 +16,15 @@ functionName( ... )  /* name params */
 # General C++ Style Guide
 - `TypeNames` and `objectInstances`, e.g. definition of `Event event;`
 - comments
-  - you *should* avoid inline comments at all but you *must not* use ` ... // comment` as an inline comment
+  - prefer explicit `/* ... */` style
+  - use [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#docexamples) syntax for function/class description, choose the style `/** \doxygenVariable ... */`
+  - you *should* avoid inline comments at all but you *must not* use ` ...; // comment` as an inline comment
 - braces on new lines (*Yeah, East Coast Style!*)
 
 ```c++
 if( a == b )
 {
-   // do something
+   /* do something */
 }
 ```
 - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
