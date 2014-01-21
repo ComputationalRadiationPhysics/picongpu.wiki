@@ -4,7 +4,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 - Indentation Depth: **no TABS**, but 2 or 4 spaces?
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
-- functions and members like this?
+- functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 ```c++
 template<class T_A>  /* templates */
 HDINLINE void        /* type, compiler hints */
