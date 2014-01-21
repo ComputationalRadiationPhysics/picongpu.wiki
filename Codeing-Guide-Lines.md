@@ -2,8 +2,21 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
+- Indention Depth: **no TABS**, but 2 or 4 spaces?
+- function types like this?
+```c++
+template<class T_A>  /* templates */
+HDINLINE void        /* type, compiler hints */
+functionName( ... )  /* name params */
+{
+  /* ... */
+}
+```
+
 # General C++ Style Guide
 - `TypeNames` and `objectInstances`, e.g. definition of `Event event;`
+- comments
+  - you *should* avoid inline comments at all but you *must not* use ` ... // comment` as an inline comment
 - braces on new lines (*Yeah, East Coast Style!*)
 
 ```c++
