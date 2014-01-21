@@ -3,6 +3,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 - Indentation Depth: **no TABS**, but 2 or 4 spaces?
+- References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - functions and members like this?
 ```c++
 template<class T_A>  /* templates */
