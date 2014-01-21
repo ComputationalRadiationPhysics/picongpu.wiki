@@ -2,7 +2,17 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
+# General C++ Style Guide
 - `TypeNames` and `objects`, e.g. `const Event event;`
+- braces on new lines
+
+```c++
+if( a == b )
+{
+   // do something
+}
+```
+- `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
 - close namespaces with a comment: `} // namespace itsName`
 - Makros with newlines: align `\` symbol to column 80
 - Describe how PreProcessor Macros are unrolled ([excellent example](https://github.com/psychocoderHPC/picongpu/blob/0930b85113477777a908ac04829ae5cb82c2adc5/src/libPMacc/include/algorithms/ForEach.hpp#L63-L80))
@@ -15,7 +25,7 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 ```
 
 
-branch naming conventions
+## Git: Naming Conventions for Branches
 - `master` -> `tags`: `alpha`, `beta`, `1.0`
 - `dev` -> `release-...` -> `master` (tagged commit)
 - `topic-myNewFeature` or `feature-myNewFeature` ?
@@ -23,4 +33,4 @@ branch naming conventions
 
 Auto-Testing via ?
 - [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
-- [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots)
+- [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots) (supports transformations -> auto-create pull request to pull request branch with *proposed changes*?)
