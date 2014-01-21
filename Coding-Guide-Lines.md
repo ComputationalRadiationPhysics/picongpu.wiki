@@ -50,6 +50,7 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 
 
 ## Git: Naming Conventions for Branches
+**this section will be moved somewhere else!**
 - `master` -> `tags`: `alpha`, `beta`, `1.0`
 - `dev` -> `release-...` -> `master` (tagged commit)
 - `topic-myNewFeature` or `feature-myNewFeature` ?
