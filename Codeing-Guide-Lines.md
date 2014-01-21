@@ -1,4 +1,6 @@
-You are here: [[User Documentation|Home#developer-documentation]] > Coding Guide Lines
+You are here: [[Developer Documentation|Home#developer-documentation]] > Coding Guide Lines
+
+**Help improving these guide lines!**
 
 - `TypeNames` and `objects`, e.g. `const Event event;`
 - close namespaces with a comment: `} // namespace itsName`
