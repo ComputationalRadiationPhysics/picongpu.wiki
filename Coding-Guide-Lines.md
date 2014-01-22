@@ -2,21 +2,6 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
-- Indentation Depth: **no TABS**, but **2** or 4 spaces?
-  - a new namespace does not get spaces in front since we sometimes nest them 4 to 5 times:
-```c++
-namespace Bob
-{
-/* no spaces */
-namespace Alice
-{
-  /* this guy gets intended */
-  Struct FooMe;
-
-} // namespace Alice
-} // namespace Bob
-
-```
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 ```c++
@@ -29,6 +14,22 @@ functionName( ... )  /* name params */
 ```
 
 # General C++ Style Guide
+- Indentation: **no TABS**, use **2** spaces per level
+  - a new `namespace` does not get spaces in front since we sometimes nest them 4 to 5 times:
+```c++
+namespace Clair
+{
+namespace Bob   /* no spaces */
+{
+namespace Alice /* no spaces */
+{
+  /* this guy gets intended */
+  Struct FooMe;
+
+} // namespace Alice
+} // namespace Bob
+} // namespace Clair
+```
 - `TypeNames` and `objectInstances`, e.g. definition of `EventTask myEventObject;`
 - use CamelCaseNames instead of in-name `_` if not explicitly stated otherwise (e.g. fixed pre-/suffixes)
 - comments
