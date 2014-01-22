@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 | Plugin name | short description |
 | ------------ | ----------------- |
-| [BinEnergyParticles](#-BinEnergyParticles-) | energy histograms |
+| [BinEnergyParticles](#BinEnergyParticles) | energy histograms |
 | [CountParticles](#CountParticles) | count macro particles |
 | EnergyFields | *missing* |
 | EnergyParticles | *missing* |
