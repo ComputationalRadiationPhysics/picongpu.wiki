@@ -3,7 +3,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 - Copyright notice:
-  - must contain the current year
+  - must contain the current year (if changed - and a commit of a file means a change)
   - should be checked on a per-directory rule set for the right license
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
