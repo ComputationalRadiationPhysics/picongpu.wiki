@@ -1,4 +1,4 @@
-# PIConGPU using plugins <br> A user documentation
+# PIConGPU using plugins - a user documentation
 
 ## List of available plugins
 1. [BinEnergyParticles](#BinEnergyParticles)
@@ -24,6 +24,17 @@
 ## <div id="CountParticles"> CountParticles </div>
 
 ## <div id="LiveViewModule"> LiveViewModule </div>
+
+### What does this plugin compute?
+3D Live visualization.
+
+*more information will follow soon.*
+
+### How to set it up?
+*will come soon*
+
+### References
+- [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
 
 ## <div id="Radiation"> Radiation </div>
 
