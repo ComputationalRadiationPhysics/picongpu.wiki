@@ -1,4 +1,4 @@
-# PIConGPU using plugins - a user documentation
+You are here: [[Home|Home#user-documentation]] > [PIConGPU User Documentation](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-User-Documentation)
 
 ## List of available plugins
 
@@ -6,21 +6,20 @@
 | ------------ | ----------------- |
 | [BinEnergyParticles](#BinEnergyParticles) | energy histograms |
 | [CountParticles](#CountParticles) | count macro particles |
-
-1. EnergyFields
-1. EnergyParticles
-1. FieldEnergy
-1. LineSliceFields
-1. [LiveViewModule](#LiveViewModule)
-1. ParticleDensity
-1. ParticleSpectrum
-1. PngModule
-1. PositionsParticles
-1. [Radiation](#Radiation)
-1. SliceFieldPrinter
-1. SliceFieldPrinterMulti
-1. SumCurrents
-1. TotalDivJ
+| EnergyFields | *missing* |
+| EnergyParticles | *missing* |
+| FieldEnergy | *missing* |
+| LineSliceFields | *missing* |
+| [LiveViewModule](#LiveViewModule) | 3D live visualisation |
+| ParticleDensity | *missing* |
+| ParticleSpectrum | *what is this?* |
+| PngModule | pictures of 2D slices |
+| PositionsParticles | *missing* |
+| [Radiation](#Radiation) | compute emitted electromagnetic spectra |
+| SliceFieldPrinter | *missing* |
+| SliceFieldPrinterMulti | *missing* |
+| SumCurrents | *missing* |
+| TotalDivJ | *missing* |
 
 ## <div id="BinEnergyParticles"> BinEnergyParticles </div>
 
