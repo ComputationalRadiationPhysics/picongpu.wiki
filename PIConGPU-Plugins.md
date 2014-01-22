@@ -1,4 +1,4 @@
-You are here: [[Home|Home#user-documentation]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]]
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > PIConGPU Plugins
 
 ## List of available plugins
 
