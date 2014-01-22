@@ -1,4 +1,4 @@
-You are here: [[Home|Home#user-documentation]] > [PIConGPU User Documentation](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-User-Documentation)
+You are here: [[Home|Home#user-documentation]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]]
 
 ## List of available plugins
 
