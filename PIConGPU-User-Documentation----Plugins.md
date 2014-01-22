@@ -2,7 +2,7 @@
 # A user documentation
 
 ## List of available plugins
-1. BinEnergyParticles
+1. [#BinEnergyParticles](BinEnergyParticles)
 1. CountParticles
 1. EnergyFields
 1. EnergyParticles
@@ -20,6 +20,7 @@
 1. TotalDivJ
 
 ## BinEnergyParticles
+<div id="BinEnergyParticles"> … </div>
 
 ## CountParticles
 
