@@ -2,7 +2,21 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
-- Indentation Depth: **no TABS**, but 2 or 4 spaces?
+- Indentation Depth: **no TABS**, but **2** or 4 spaces?
+  - a new namespace does not get spaces in front since we sometimes nest them 4 to 5 times:
+```c++
+namespace Bob
+{
+/* no spaces */
+namespace Alice
+{
+  /* this guy gets intended */
+  Struct FooMe;
+
+} // namespace Alice
+} // namespace Bob
+
+```
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 ```c++
