@@ -1,9 +1,12 @@
 # PIConGPU using plugins - a user documentation
 
 ## List of available plugins
+
 Plugin name | short description 
+------------------------------
 [BinEnergyParticles](#BinEnergyParticles) | energy histograms
 [CountParticles](#CountParticles) | count macro particles
+
 1. EnergyFields
 1. EnergyParticles
 1. FieldEnergy
