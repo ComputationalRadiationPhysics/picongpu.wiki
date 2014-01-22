@@ -1,4 +1,4 @@
-You are here: [[User Documentation|Home#user-documentation]] > PIConGPU
+You are here: [[wiki|Home]] > PIConGPU User Documentation
 
 
 1. Starting a Simulation
