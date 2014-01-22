@@ -2,24 +2,24 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 | Plugin name | short description |
 | ------------ | ----------------- |
-| [BinEnergyParticles](#BinEnergyParticles) | energy histograms |
-| [CountParticles](#CountParticles) | count macro particles |
+| [BinEnergyParticles](PIConGPU-Plugins#-binenergyparticles-) | energy histograms |
+| [CountParticles](PIConGPU-Plugins#-countparticles-) | count macro particles |
 | EnergyFields | *missing* |
 | EnergyParticles | *missing* |
 | FieldEnergy | *missing* |
 | LineSliceFields | *missing* |
-| [LiveViewModule](#LiveViewModule) | 3D live visualisation |
+| [LiveViewModule](PIConGPU-Plugins#-liveviewmodule-) | 3D live visualisation |
 | ParticleDensity | *missing* |
 | ParticleSpectrum | *what is this?* |
 | PngModule | pictures of 2D slices |
 | PositionsParticles | *missing* |
-| [Radiation](#Radiation) | compute emitted electromagnetic spectra |
+| [Radiation](PIConGPU-Plugins#-radiation-) | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
 | SumCurrents | *missing* |
 | TotalDivJ | *missing* |
 
-## <div id="BinEnergyParticles"> BinEnergyParticles </div>
+## BinEnergyParticles 
 
 ### What does this plugin compute?
 Energy histogram of particles of a specific species.
@@ -29,7 +29,7 @@ Energy histogram of particles of a specific species.
 ### How to set it up?
 *will come soon*
 
-## <div id="CountParticles"> CountParticles </div>
+## CountParticles
 
 ### What does this plugin compute?
 Counts number of macroparticles
@@ -39,7 +39,7 @@ Counts number of macroparticles
 ### How to set it up?
 *will come soon*
 
-## <div id="LiveViewModule"> LiveViewModule </div>
+## LiveViewModule 
 
 ### What does this plugin compute?
 3D Live visualization.
@@ -52,7 +52,7 @@ Counts number of macroparticles
 ### References
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
 
-## <div id="Radiation"> Radiation </div>
+## Radiation 
 
 ### What does this plugin compute?
 The spectrally resolved far field radiation of charged macro particles (usually only electrons).
