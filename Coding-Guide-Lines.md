@@ -7,7 +7,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 ```c++
 template<class T_A>  /* templates */
-HDINLINE void        /* type, compiler hints */
+HDINLINE void        /* compiler hints [optional newline] return type */
 functionName( ... )  /* name params */
 {
   /* ... */
