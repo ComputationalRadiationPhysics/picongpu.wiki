@@ -3,6 +3,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
+- Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 ```c++
 template<class T_A>  /* templates */
