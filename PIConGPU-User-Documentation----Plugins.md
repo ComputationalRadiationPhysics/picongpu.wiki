@@ -29,8 +29,11 @@
 ## <div id="Radiation"> Radiation </div>
 
 ### What does this plugin compute?
+The spectrally resolved far field radiation of charged macro particles (usually only electrons).
+*more information will follow soon.*
 
 ### How to set it up?
+*will come soon*
 
 ### References
 - [Electromagnetic Radiation from Relativistic Electrons as Characteristic Signature of their Dynamics](http://www.hzdr.de/db/Cms?pOid=38997) - Diploma thesis on the radiation plugin.
