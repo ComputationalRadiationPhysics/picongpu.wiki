@@ -9,3 +9,6 @@ You are here: [[User Documentation|Home#user-documentation]] > PIConGPU
 3. From #142 [here](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > What particle attributes are there and how can they be accessed?
 > - a picturesque "tree" of all the available namespaces,a short explanation of their substructure and where to find what
+
+4. From #142 [here](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
+> Extensive documentation of the plug-ins.
