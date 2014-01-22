@@ -1,7 +1,5 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > PIConGPU Plugins
 
-## List of available plugins
-
 | Plugin name | short description |
 | ------------ | ----------------- |
 | [BinEnergyParticles](#BinEnergyParticles) | energy histograms |
