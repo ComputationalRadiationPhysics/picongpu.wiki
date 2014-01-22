@@ -57,5 +57,6 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 - `fix-aHotfixName`
 
 ## Auto-Testing via ?
-- [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
 - [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots) (supports transformations -> auto-create pull request to pull request branch with *proposed changes*?)
+- [uncrustify](http://uncrustify.sourceforge.net/)
+- [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
