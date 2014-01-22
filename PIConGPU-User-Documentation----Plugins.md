@@ -20,8 +20,23 @@
 
 ## <div id="BinEnergyParticles"> BinEnergyParticles </div>
 
+### What does this plugin compute?
+Energy histogram of particles of a specific species.
+
+*more information will follow soon.*
+
+### How to set it up?
+*will come soon*
 
 ## <div id="CountParticles"> CountParticles </div>
+
+### What does this plugin compute?
+Counts number of macroparticles
+
+*more information will follow soon.*
+
+### How to set it up?
+*will come soon*
 
 ## <div id="LiveViewModule"> LiveViewModule </div>
 
