@@ -2,18 +2,18 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 | Plugin name | short description |
 | ------------ | ----------------- |
-| [BinEnergyParticles](PIConGPU-Plugins#-binenergyparticles-) | energy histograms |
-| [CountParticles](PIConGPU-Plugins#-countparticles-) | count macro particles |
+| [BinEnergyParticles](PIConGPU-Plugins#binenergyparticles) | energy histograms |
+| [CountParticles](PIConGPU-Plugins#countparticles) | count macro particles |
 | EnergyFields | *missing* |
 | EnergyParticles | *missing* |
 | FieldEnergy | *missing* |
 | LineSliceFields | *missing* |
-| [LiveViewModule](PIConGPU-Plugins#-liveviewmodule-) | 3D live visualisation |
+| [LiveViewModule](PIConGPU-Plugins#liveviewmodule) | 3D live visualisation |
 | ParticleDensity | *missing* |
 | ParticleSpectrum | *what is this?* |
 | PngModule | pictures of 2D slices |
 | PositionsParticles | *missing* |
-| [Radiation](PIConGPU-Plugins#-radiation-) | compute emitted electromagnetic spectra |
+| [Radiation](PIConGPU-Plugins#radiation) | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
 | SumCurrents | *missing* |
