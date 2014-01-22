@@ -19,8 +19,8 @@
 1. SumCurrents
 1. TotalDivJ
 
-## BinEnergyParticles
-<div id="BinEnergyParticles"> … </div>
+## <div id="BinEnergyParticles"> BinEnergyParticles </div>
+
 
 ## CountParticles
 
