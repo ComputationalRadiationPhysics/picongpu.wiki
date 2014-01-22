@@ -31,6 +31,14 @@ namespace Alice /* no spaces */
 } // namespace Bob
 } // namespace Clair
 ```
+  - align pre-compiler commands in the same way
+```c++
+#if(VARIABLE_BOB==1)
+#  if(VARIABLE_ALICE==1)
+#    define HPC +1
+#  endif
+#endif
+```
 - `TypeNames` and `objectInstances`, e.g. definition of `EventTask myEventObject;`
 - use CamelCaseNames instead of in-name `_` if not explicitly stated otherwise (e.g. fixed pre-/suffixes)
 - comments
