@@ -60,7 +60,7 @@ The spectrally resolved far field radiation of charged macro particles (usually 
 *more information will follow soon.*
 
 ### How to set it up?
-In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured.
+In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured.
 *will come soon*
 
 ### References
