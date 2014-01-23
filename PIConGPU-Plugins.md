@@ -155,7 +155,7 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 | `radFormFactor_CIC_3D` | 3D Cloud-In-Cell shape |
 | `radFormFactor_CIC_1Dy` | Cloud-In-Cell shape in y-direction, dot like in the other directions |
 | `radFormFactor_incoherent` | forces a completly incoherent emission by scaling the macro particle charge with the square root of the weighting |
-> possibly more shapes (f.e. spageti shape) will be added
+> possibly more shapes (f.e. spaghetti shape) will be added
 
 
 
