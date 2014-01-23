@@ -59,6 +59,11 @@ The spectrally resolved far field radiation of charged macro particles (usually 
 
 > Liénard Wiechert potentials
 
+>$$
+>\frac{\operatorname{d}^2I}{\operatorname{d}\Omega \operatorname{d} \omega} \left( \omega, \vec n  \right)
+>$$
+>![equation](http://latex.codecogs.com/gif.latex?1%2Bsin%28mc%5E2%29%0D%0A)
+
 > Limits
 
 *more information will follow soon.*
@@ -87,9 +92,13 @@ Currently you can choose from the following setups for the frequency range:
 
 > Gamma filter
 
+> Arguments needed for python
+
 *will come soon*
 
-### Analysis tools 
+### Output and analysis tools 
+
+> output
 
 > python tool
 
