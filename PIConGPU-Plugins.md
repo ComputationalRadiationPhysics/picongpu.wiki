@@ -104,6 +104,9 @@ DINLINE vec2 observation_direction(const int theta_id_extern)
 }
 ```
 
+> The `observer.hpp` set up will be subject to **further changes**. These might be *namespaces* that describe several preconfigured layouts or a functor if *C++ 11* is included in the *nvcc*.
+
+
 
 > Nyquist limit 
 
