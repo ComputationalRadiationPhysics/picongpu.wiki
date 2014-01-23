@@ -66,6 +66,16 @@ The frequency range is set up by choosing a specific namespace that defines the 
 ```C++
 namespace radiation_frequencies = rad_linear_frequencies;
 ```
+Currently you can choose from the following setups for the frequency range:
+
+| namespace | description |
+---------------------------
+| `rad_linear_frequencies` | linear frequency range from `SI::omega_min`to `SI::omega_max` with `N_omega` steps |
+| `rad_log_frequencies` | logarithmic frequency range from `SI::omega_min`to `SI::omega_max` with `N_omega` steps |
+| `rad_frequencies_from_list` | `N_omega` frequencies taken from a text file with location `listLocation[]` | 
+
+
+
 
 *will come soon*
 
