@@ -58,7 +58,9 @@ Counts number of macroparticles
 The spectrally resolved far field radiation of charged macro particles (usually only electrons).
 
 > Liénard Wiechert potentials
+
 > Limits
+
 *more information will follow soon.*
 
 ### How to set it up?
@@ -78,14 +80,19 @@ Currently you can choose from the following setups for the frequency range:
 
 
 > observation directions
+
 > Nyquist limit 
+
 > Form factor
+
 > Gamma filter
+
 *will come soon*
 
 ### Analysis tools 
 
 > python tool
+
 *will come soon*
 
 ### References
