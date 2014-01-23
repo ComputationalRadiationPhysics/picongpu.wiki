@@ -91,10 +91,18 @@ Currently you can choose from the following setups for the frequency range:
 Observation directions
 ------------------
 
-The number of observation directions `N_theta` is defined in [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param), but the distribution of observation directions is given in [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp}
+The number of observation directions `N_theta` is defined in [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param), but the distribution of observation directions is given in [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp)
 There, the function `DINLINE vec2 picongpu::radiation_observer::observation_direction(const int theta_id_extern)` defines the observation directions.
 
-
+This function returns the x,y and z component of a **unit vector** pointing in the observation direction. 
+```C++
+DINLINE vec2 observation_direction(const int theta_id_extern)
+{
+  /* use the scalar index theta_id_extern to compute an 
+     observation direction (x,y,y) */
+  return vec2( x , y , z ) ;
+}
+```
 
 
 > Nyquist limit 
