@@ -108,7 +108,13 @@ DINLINE vec2 observation_direction(const int theta_id_extern)
 
 
 
-> Nyquist limit 
+**Nyquist limit**
+
+A major limitation of discrete Fourer transform is the limited frequeny resolution due to the discrete time steps of the temporal signal. (see [Nyquist-Shannon sampling theorem](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem))
+Due to the consideration of relativitic delays, the sampling of the emitted radiation is not equidistantly sampled. 
+The plugin has the option to ignore any frequency contributions that lies above the frequeny resolution given by the Nyquist-Shannon sampling theorem. 
+
+
 
 > Form factor
 
