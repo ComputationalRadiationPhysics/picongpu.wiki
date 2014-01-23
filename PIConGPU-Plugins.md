@@ -73,7 +73,7 @@ Not considered are emissions from ionization, Compton scattering or any bremsstr
 In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured.
 In *radiationConfig.param*, the number of frequencies `N_omega`and observation directions `N_theta` is defined.
 
-** Frequency range **
+**Frequency range**
 
 The frequency range is set up by choosing a specific namespace that defines the frequency setup
 ```C++
@@ -88,7 +88,7 @@ Currently you can choose from the following setups for the frequency range:
 | `rad_frequencies_from_list` | `N_omega` frequencies taken from a text file with location `listLocation[]` | 
 
 
-** Observation directions **
+**Observation directions**
 
 
 The number of observation directions `N_theta` is defined in [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param), but the distribution of observation directions is given in [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp)
