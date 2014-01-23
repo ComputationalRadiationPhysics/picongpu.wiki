@@ -113,6 +113,24 @@ DINLINE vec2 observation_direction(const int theta_id_extern)
 A major limitation of discrete Fourer transform is the limited frequeny resolution due to the discrete time steps of the temporal signal. (see [Nyquist-Shannon sampling theorem](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem))
 Due to the consideration of relativitic delays, the sampling of the emitted radiation is not equidistantly sampled. 
 The plugin has the option to ignore any frequency contributions that lies above the frequeny resolution given by the Nyquist-Shannon sampling theorem. 
+Because performing this check costs computation time, it can be swithched off. 
+This is done via a precomiler pragma:
+```C++
+// Nyquist low pass allows only amplitudes for frequencies below Nyquist frequency
+// 1 = on (slower and more memory, no fourier reflections)
+// 0 = off (faster but with fourier reflections)
+#define __NYQUISTCHECK__ 0
+```
+
+Additionally, the maximally resolvable frequency compared to the Nyquist frequency can be set.
+```C++
+namespace radiationNyquist
+{
+  const float NyquistFactor = 0.5; /* only use frequencies below 1/2*Omega_Nyquist */
+}
+```
+This allows to make a save margin to the hard limit of the Nyquist frequency. By using `NyquistFactor = 0.5` for periodic boundary conditions, particles that jump from one border to another and back can still be considered. 
+
 
 
 
