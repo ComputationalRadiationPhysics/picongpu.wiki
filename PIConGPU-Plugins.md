@@ -57,6 +57,8 @@ Counts number of macroparticles
 ### What does this plugin compute?
 The spectrally resolved far field radiation of charged macro particles (usually only electrons).
 
+> Liénard Wiechert potentials
+> Limits
 *more information will follow soon.*
 
 ### How to set it up?
@@ -64,7 +66,7 @@ In order to setup the radiation analyzer plugin, both the [radiationConfig.param
 In *radiationConfig.param*, the number of frequencies `N_omega`and observation directions `N_theta` is defined.
 The frequency range is set up by choosing a specific namespace that defines the frequency setup
 ```C++
-namespace radiation_frequencies = rad_linear_frequencies;
+namespace radiation_frequencies = rad_linear_frequencies; /* choose linear frequency range */
 ```
 Currently you can choose from the following setups for the frequency range:
 
@@ -75,8 +77,15 @@ Currently you can choose from the following setups for the frequency range:
 | `rad_frequencies_from_list` | `N_omega` frequencies taken from a text file with location `listLocation[]` | 
 
 
+> observation directions
+> Nyquist limit 
+> Form factor
+> Gamma filter
+*will come soon*
 
+### Analysis tools 
 
+> python tool
 *will come soon*
 
 ### References
