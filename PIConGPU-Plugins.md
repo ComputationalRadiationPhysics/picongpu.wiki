@@ -57,14 +57,15 @@ Counts number of macroparticles
 ### What does this plugin compute?
 The spectrally resolved far field radiation of charged macro particles (usually only electrons).
 
-> Liénard Wiechert potentials
+Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential) to calculate the emitted electromagnetic spectra for different observation directions.
 
 >$$
 >\frac{\operatorname{d}^2I}{\operatorname{d}\Omega \operatorname{d} \omega} \left( \omega, \vec n  \right)
 >$$
 >![equation](http://latex.codecogs.com/gif.latex?1%2Bsin%28mc%5E2%29%0D%0A)
 
-> Limits
+Currently this allows to predict the emitted radiation from plasmas if it can be described by classical means.
+Not considered are emissions from ionization, Compton scattering or any bremsstrahlung that originate from scattering on scales smaler than the PIC cell size. 
 
 *more information will follow soon.*
 
