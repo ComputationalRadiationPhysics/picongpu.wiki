@@ -134,7 +134,30 @@ This allows to make a save margin to the hard limit of the Nyquist frequency. By
 
 
 
-> Form factor
+**Form factor**
+The *form factor* is an estill xperimental method trying to consider the shape of the macro particles when computing the radiation.
+By default, it should be switsched off by setting `__COHERENTINCOHERENTWEIGHTING__` to zero. 
+```C++
+// corect treatment of coherent and incoherent radiation from macroparticles
+// 1 = on (slower and more memory, but correct quantitativ treatment)
+// 0 = off (faster but macroparticles are treated as highly charged, point-like particle)
+#define __COHERENTINCOHERENTWEIGHTING__ 0
+```
+
+If switsched on, one can select between different marco particle shapes. 
+Currently three shapes are implemented.
+A shape can be selected by choosing one of the available namespaces:
+```C++
+namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-like macro particle shape*/
+```
+| namespace | description |
+| --------- | ----------- |
+| `radFormFactor_CIC_3D` | 3D Cloud-In-Cell shape |
+| `radFormFactor_CIC_1Dy` | Cloud-In-Cell shape in y-direction, dot like in the other directions |
+| `radFormFactor_incoherent` | forces a completly incoherent emission by scaling the macro particle charge with the square root of the weighting |
+> possibly more shapes (f.e. spageti shape) will be added
+
+
 
 > Gamma filter
 
