@@ -61,6 +61,12 @@ The spectrally resolved far field radiation of charged macro particles (usually 
 
 ### How to set it up?
 In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured.
+In *radiationConfig.param*, the number of frequencies and observation directions is defined.
+The frequency range is set up by choosing a specific namespace that defines the frequency setup
+```C++
+namespace radiation_frequencies = rad_linear_frequencies;
+```
+
 *will come soon*
 
 ### References
