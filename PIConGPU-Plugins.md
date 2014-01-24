@@ -32,12 +32,24 @@ Energy histogram of particles of a specific species.
 ## CountParticles
 
 ### What does this plugin compute?
-Counts number of macroparticles
-
-*more information will follow soon.*
+This plugin counts the total number of *macro particles associated with electrons* and writes them to a file for specified time steps. 
+It is used mainly for debugging purposes. 
+Only in case of constant particle density, where each macro particle describes the same number of real particles (weighting), conclusions on the plasma density can be drawn.
 
 ### How to set it up?
-*will come soon*
+The *CountParticles* plugin is always complied for electron-like macro particles.
+By specifying the perodicity of the output using the comand line argument `--elec_cnt.period` with picongpu, the plugin is enabled.
+Setting `--elec_cnt.period 100` adds the number of all electron like macro particles to the file `ElectronsCount.dat` for every 100th time step of the simulation.
+  
+### Known Issues
+
+Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
+
+### Output
+In the output file `ElectronsCount.dat`, there are three columns.
+The first is the integer number of the time step.
+The second is the number of macro particles as integer - useful for exact counts.
+And the third is the number of macro particles in scintific floating point notation - provides better human readability.
 
 ## LiveViewModule 
 
