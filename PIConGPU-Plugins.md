@@ -57,7 +57,7 @@ And the third is the number of macro particles in scintific floating point notat
 
 ### What does this plugin do?
 Stores simulation data such as fields and particles along with domain information,
-conversion units etc. as HDF5 files. It uses [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for writing HDF5 data.
+conversion units etc. as [HDF5](http://www.hdfgroup.org/HDF5/) files. It uses [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for writing HDF5 data.
 
 ### How to set it up?
 You can use `--hdf5.period` and `--hdf5.file` to specify the output frequency and path and name of
