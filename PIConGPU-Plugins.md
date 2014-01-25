@@ -7,6 +7,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | EnergyFields | *missing* |
 | EnergyParticles | *missing* |
 | FieldEnergy | *missing* |
+| [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | 3D live visualisation |
 | ParticleDensity | *missing* |
@@ -50,6 +51,19 @@ In the output file `ElectronsCount.dat`, there are three columns.
 The first is the integer number of the time step.
 The second is the number of macro particles as integer - useful for exact counts.
 And the third is the number of macro particles in scintific floating point notation - provides better human readability.
+
+
+## HDF5
+
+### What does this plugin do?
+Stores simulation data such as fields and particles along with domain information,
+conversion units etc. as HDF5 files. It uses [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for writing HDF5 data.
+
+### How to set it up?
+You can use `--hdf5.period` and `--hdf5.file` to specify the output frequency and path and name of
+the created fileset. For example, `--hdf5.period 128 --hdf5.file simData` will write the simulation data
+to files of the form `simData_0.h5, simData_128.h5` in the default simulation output directory every 128 steps.
+
 
 ## LiveViewModule 
 
