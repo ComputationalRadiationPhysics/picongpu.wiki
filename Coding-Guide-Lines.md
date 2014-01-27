@@ -2,10 +2,6 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 
 **Help improving these guide lines!**
 
-- Copyright notice:
-  - must contain the current year (if changed - and a commit of a file means a change)
-  - should be checked on a per-directory rule set for the right license
-- References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
 
@@ -47,6 +43,10 @@ namespace Alice /* no spaces */
 ```
 - `TypeNames` and `objectInstances`, e.g. definition of `EventTask myEventObject;`
 - use CamelCaseNames instead of in-name `_` if not explicitly stated otherwise (e.g. fixed pre-/suffixes)
+- Copyright notice:
+  - each file must contain the corresponding (L)GPL header, Author(s) + current year (if changed - and a commit of a file means a change)
+  - you **never remove** an author or a year, you *only add to them*
+- References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - comments
   - prefer explicit `/* ... */` style
   - use [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#docexamples) syntax for function/class description, choose the style `/** \doxygenVariable ... */`
