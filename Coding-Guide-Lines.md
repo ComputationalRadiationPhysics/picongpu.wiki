@@ -8,6 +8,7 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
 - functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
+
 ```c++
 template<class T_A>  /* templates */
 HDINLINE void        /* compiler hints [optional newline] return type */
@@ -20,6 +21,7 @@ functionName( ... )  /* name params */
 # General C++ Style Guide
 - Indentation: **no TABS**, use **2** spaces per level
   - a new `namespace` does not get spaces in front since we sometimes nest them 4 to 5 times:
+
 ```c++
 namespace Clair
 {
@@ -35,6 +37,7 @@ namespace Alice /* no spaces */
 } // namespace Clair
 ```
   - align pre-compiler commands in the same way
+
 ```c++
 #if(VARIABLE_BOB==1)
 #  if(VARIABLE_ALICE==1)
