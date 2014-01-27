@@ -3,16 +3,6 @@ You are here: [[Developer Documentation|Home#developer-documentation]] > Coding 
 **Help improving these guide lines!**
 
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
-- functions and members like this? (@psychocoderHPC is for opt-in splitting type and compiler hints on separate lines if necessary)
-
-```c++
-template<class T_A>  /* templates */
-HDINLINE void        /* compiler hints [optional newline] return type */
-functionName( ... )  /* name params */
-{
-  /* ... */
-}
-```
 
 # General C++ Style Guide
 - Indentation: **no TABS**, use **2** spaces per level
@@ -68,6 +58,16 @@ if( a == b )
 ```c++
 template<typename T_ValueType, class T_SomeOption>
 class XYZ;
+```
+- function types and members can become quite long, use newlines:
+
+```c++
+template<class T_A>  /* templates */
+HDINLINE void        /* compiler hints [optional newline] return type */
+functionName( ... )  /* name params */
+{
+  /* ... */
+}
 ```
 - Describe how PreProcessor Macros are unrolled ([excellent example](https://github.com/psychocoderHPC/picongpu/blob/0930b85113477777a908ac04829ae5cb82c2adc5/src/libPMacc/include/algorithms/ForEach.hpp#L63-L80))
   
