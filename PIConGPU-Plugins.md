@@ -197,8 +197,9 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--radiation_e.period`| Gives the number of time steps between which the radiation should be calculated. Default is `0`, which means that the radiation in never calculated and therfore off. Using `1`is a calculating the radiation constantly. Any value `≥2` is currently producing nonsense. |
+| `--radiation_e.period`| Gives the number of time steps between which the radiation should be calculated. Default is `0`, which means that the radiation in never calculated and therfore off. Using `1` calculates the radiation constantly. Any value `≥2` is currently producing nonsense. |
 | `--radiation_e.dump` | Period, after which the calculated radiation data should be dumped to the file system. Default is `0`, therfore never. In order to store the radiation data, a value `≥1` should be used. |
+| `--radiation_e.lastRadiation` | If set to `1`, the radiation spectra summed between the last and the current dump-time-step are stored. Default `0`. Used for a better evaluation of the temporal evolution of the emitted radiation. |
 | `--radiation_e.folderLastRad` | Name of the folder, in which the summed spectra for the simulation time between the last dump and the current dump are stored. Default is `lastRad`. |
 | `--radiation_e.totalRadiation` | If set to `0` the spectra summed from simulation start till current time step are not stored. If set to `1`, the total radiation spectra are stored. Default: `0` |
 | `--radiation_e.folderTotalRad` | Folder name in which the total radiation spectra, integrated from the beginning of the simulation, are stored. Default `totalRad`. |
