@@ -4,7 +4,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ------------ | ----------------- |
 | [BinEnergyParticles](PIConGPU-Plugins#wiki-binenergyparticles) | energy histograms |
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
-| EnergyFields | *missing* |
+| EnergyFields | electromagnetic field energy per time step |
 | EnergyParticles | *missing* |
 | FieldEnergy | *missing* |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
