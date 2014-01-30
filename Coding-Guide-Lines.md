@@ -81,6 +81,7 @@ functionName( ... )  /* name params */
   - Copyright notice:
     - each file must contain the corresponding (L)GPL header, Author(s) + current year (if changed - and a commit of a file means a change)
     - you **never remove** an author or a year, you *only add to them*
+    - the following [tool](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/doc/PARTICIPATE.md#coding-guide-lines) will add the header for you
   - prefer explicit `/* ... */` style
   - use [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#docexamples) syntax for function/class description, choose the style `/** \doxygenVariable ... */`
   - you *should* avoid inline comments at all but you *must not* use ` ...; // comment` as an inline comment
