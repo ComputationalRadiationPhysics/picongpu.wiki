@@ -20,4 +20,6 @@ _Feel free to help improving this wiki!_
 
 ## Maintainer Documentation
 
-...
+* (Again) Code Review: See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
+* Compile-Suite documentation
+* Release-Workflow
