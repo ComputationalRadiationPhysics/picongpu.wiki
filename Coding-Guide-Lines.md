@@ -3,6 +3,10 @@ You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-docu
 **Help improving these guide lines!**
 
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
+  - `ValueType` is a public typedef for internal storage types (e.g. a single element of a field)
+  - type traits should either define a `::result` or `::type` (the literature is not very unified in that)
+  - what is necessary for a `resultOf` (Rene?)
+  - other common type defs in PIConGPU: borders/margins
 
 # General C++ Style Guide
 ## 1. Spaces and Indentation
