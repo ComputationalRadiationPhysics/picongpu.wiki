@@ -256,9 +256,13 @@ Depending on the comand line options used, there are different output files.
 
 | Command line flag | Output description |
 |-------------------|--------------------|
-| `--radiation_e.totalRadiation` | Conatins *ASCII* files that have the total spectral intensity until the timestep specified by the filename. Each row gives data for one observation direction (same order as specified in the `observer.py`). The values for each frequency are seperated by *tabs* and have the same order as specified in `radiationConfig.param`. | 
+| `--radiation_e.totalRadiation 1` | Conatins *ASCII* files that have the total spectral intensity until the timestep specified by the filename. Each row gives data for one observation direction (same order as specified in the `observer.py`). The values for each frequency are seperated by *tabs* and have the same order as specified in `radiationConfig.param`. The spectral intensity is stored in the units **[J·s]**. | 
+| `--radiation_e.lastRadiation 1` | has the same format as the output of *totalRadiation*. The spectral intensity is only summed over the last radiation `dump` period. |
+| `--radiation_e.radPerGPU 1` | Same output as *totalRadiation* but only summed over each GPU. Because each GPU specifies a spatial region, the origin of radiation signatures can be distinguished. |
+| *Restart data* | In the folder  `radRestart`, binary data for each radiation dump are stored. These are complex amplitudes in units used by *PIConGPU*. These are for restart purposes. But can be used to analyse the phase of the emited radiation as well. Tools for this are developed in *gbAnalysis*. |  
 
-> python tool
+
+**Analysing tools**
 
 *will come soon*
 
