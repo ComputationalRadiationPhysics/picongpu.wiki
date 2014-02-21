@@ -190,6 +190,8 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 > possibly more shapes (f.e. spaghetti shape) will be added
 
 **Reducing the particle sample**
+
+
 In order to save computation time, only a random subset of all macro marticles can be used to compute the emitted radiation.
 The fraction of particles that contribute to the radiation can be specified by setting the precompiler variable `RAD_MARK_PARTICLE`. Only every `RAD_MARK_PARTICLE`'s particle is contributing to the spectra.
 
@@ -201,12 +203,16 @@ The fraction of particles that contribute to the radiation can be specified by s
    set and contributes to the radiation */
 ```
 > The reduction of the total intensity is not considered in the output. The intensity will be (in the incoherent case) by 1/`RAD_MARK_PARTICLE` smaler than in the case of selecting all particles.
+
 > The radiation flag is only added to particles, if `RAD_MARK_PARTICLE` ≠ 1. Adding the radiation falg costs memory.
+
 > In future updates, the radiation will only be computed using an extra particle species. Therefore, this setup will be subject to further changes.
 
 
 
 **Gamma filter**
+
+
 Additionally, a simple filter to only consider particles above a specified energy threshold can be selected by setting `RAD_ACTIVATE_GAMMA_FILTER` to `1`.
 
 ```c++
@@ -219,6 +225,8 @@ A minimum ralativistic gamma factor can be specified by setting `RadiationGamma`
 ```c++
 const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
 ```
+
+> More sophisticated filters might come in the near future. Therefore, this part of the code might be subject to changes.
 
 **Command line arguments**
 
@@ -238,7 +246,6 @@ const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
 | `--radiation_e.folderRadPerGPU` | Name of the folder, where the GPU specific spectras are stored. Default: `radPerGPU` |
 | `--radiation_e.restart` | If set to `1`, the amplitudes stored for restart are used to inizalised the spectra in order to continue a stopped/crashed simulation. Default is `0`, which means the amplitudes are iniziled with zero. |
 
-*will come soon*
 
 ### Output and analysis tools 
 
