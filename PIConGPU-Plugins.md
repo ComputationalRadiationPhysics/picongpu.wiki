@@ -189,9 +189,22 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 | `radFormFactor_incoherent` | forces a completly incoherent emission by scaling the macro particle charge with the square root of the weighting |
 > possibly more shapes (f.e. spaghetti shape) will be added
 
+** Reducing the particle sample **
 
+** Gamma filter **
+Additionally, a simple filter to only consider particles above a specified energy threshold can be selected by setting `RAD_ACTIVATE_GAMMA_FILTER` to `1`.
 
-> Gamma filter
+```c++
+//disable or enable gamme filter
+//diable (0) / enable (1)
+#define RAD_ACTIVATE_GAMMA_FILTER 0
+
+```
+A minimum ralativistic gamma factor can be specified by setting `RadiationGamma`.
+
+```c++
+const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
+```
 
 **Command line arguments**
 
