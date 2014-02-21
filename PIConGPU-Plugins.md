@@ -6,20 +6,20 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
 | EnergyFields | electromagnetic field energy per time step |
 | EnergyParticles | *missing* |
-| FieldEnergy | *missing* |
+| FieldEnergy | *missing* Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | Intensity | *what is this?* |
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | 3D live visualisation |
 | ParticleDensity | *missing* |
-| ParticleSpectrum | *what is this?* |
+| ParticleSpectrum | *what is this?* Heikman |
 | PngModule | pictures of 2D slices |
 | PositionsParticles | *missing* |
 | [Radiation](PIConGPU-Plugins#wiki-radiation) | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
 | SumCurrents | *missing* |
-| TotalDivJ | *missing* |
+| TotalDivJ | *missing* Heikman: delete |
 
 ## BinEnergyParticles 
 
