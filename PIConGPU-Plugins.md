@@ -189,16 +189,30 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 | `radFormFactor_incoherent` | forces a completly incoherent emission by scaling the macro particle charge with the square root of the weighting |
 > possibly more shapes (f.e. spaghetti shape) will be added
 
-** Reducing the particle sample **
+**Reducing the particle sample**
+In order to save computation time, only a random subset of all macro marticles can be used to compute the emitted radiation.
+The fraction of particles that contribute to the radiation can be specified by setting the precompiler variable `RAD_MARK_PARTICLE`. Only every `RAD_MARK_PARTICLE`'s particle is contributing to the spectra.
 
-** Gamma filter **
+```c++
+//marked every N particle for calculate radiation
+//mark no particle at beginning
+#define RAD_MARK_PARTICLE 20
+/* every 20th macroparticle has the radiation flag 
+   set and contributes to the radiation */
+```
+> The reduction of the total intensity is not considered in the output. The intensity will be (in the incoherent case) by 1/`RAD_MARK_PARTICLE` smaler than in the case of selecting all particles.
+> The radiation flag is only added to particles, if `RAD_MARK_PARTICLE` ≠ 1. Adding the radiation falg costs memory.
+> In future updates, the radiation will only be computed using an extra particle species. Therefore, this setup will be subject to further changes.
+
+
+
+**Gamma filter**
 Additionally, a simple filter to only consider particles above a specified energy threshold can be selected by setting `RAD_ACTIVATE_GAMMA_FILTER` to `1`.
 
 ```c++
 //disable or enable gamme filter
 //diable (0) / enable (1)
 #define RAD_ACTIVATE_GAMMA_FILTER 0
-
 ```
 A minimum ralativistic gamma factor can be specified by setting `RadiationGamma`.
 
