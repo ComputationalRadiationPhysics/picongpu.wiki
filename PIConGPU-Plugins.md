@@ -249,7 +249,14 @@ const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
 
 ### Output and analysis tools 
 
-> output
+**Output**
+
+Depending on the comand line options used, there are different output files.
+
+
+| Command line flag | Output description |
+|-------------------|--------------------|
+| `--radiation_e.totalRadiation` | Conatins *ASCII* files that have the total spectral intensity until the timestep specified by the filename. Each row gives data for one observation direction (same order as specified in the `observer.py`). The values for each frequency are seperated by *tabs* and have the same order as specified in `radiationConfig.param`. | 
 
 > python tool
 
