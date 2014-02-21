@@ -264,7 +264,14 @@ Depending on the comand line options used, there are different output files.
 
 **Analysing tools**
 
-*will come soon*
+
+In `picongp/src/tools/bin, there are tools to analyse the radiation data after the simulation.
+
+| Tool | Description |
+|------|-------------|
+| `plotRadiation` | Reads *ASCII* radiation data and plots spectra over angles as color plots. This is a python script that has its own help. Run `plotRadiation --help`for more informations. |
+| `radiationSyntheticDetector` | Reads *ASCII* radiation data and statistically analysis the spectra for a user specified region of observation angles and frequencies. This is a python script that has its own help. Run `radiationSyntheticDetector --help`for more informations. |
+| *smooth.py* | Python module needed by `plotRadiation`. |
 
 ### References
 - [Electromagnetic Radiation from Relativistic Electrons as Characteristic Signature of their Dynamics](http://www.hzdr.de/db/Cms?pOid=38997) <br>
