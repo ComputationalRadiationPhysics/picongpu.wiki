@@ -11,6 +11,7 @@ _Feel free to help improving this wiki!_
 ## Developer Documentation
 
 * [[Coding Guide Lines|Coding Guide Lines]]
+* [GitHub Guides](http://guides.github.com/)
 * File endings and their usage (list/table)
 * Advanced - Write your own Plugin
   In short: See Benjamin Schneiders [Diploma Thesis](http://www.hzdr.de/db/Cms?pOid=40353) page 16ff. (2013)
