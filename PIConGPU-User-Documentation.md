@@ -13,7 +13,7 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 > - a picturesque "tree" of all the available namespaces,a short explanation of their substructure and where to find what
 
 4. [Plugins: use and setup](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-Plugins)
-> From #142 [here](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
+> From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > Extensive documentation of the plug-ins.
 
 5. HDF5 Post-Processing and Visualization
