@@ -8,7 +8,7 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
 2. Configure an example (where to get files from, how to modify work flow)
 
-3. From #142 [here](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
+3. From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > What particle attributes are there and how can they be accessed?
 > - a picturesque "tree" of all the available namespaces,a short explanation of their substructure and where to find what
 
