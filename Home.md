@@ -13,8 +13,7 @@ _Feel free to help improving this wiki!_
 * [[Coding Guide Lines|Coding Guide Lines]]
 * [GitHub Guides](http://guides.github.com/)
 * File endings and their usage (list/table)
-* Advanced - Write your own Plugin
-  In short: See Benjamin Schneiders [Diploma Thesis](http://www.hzdr.de/db/Cms?pOid=40353) page 16ff. (2013)
+* [Advanced - Write your own Plugin](Develop-Plugins)
 * Code Review: See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
 * [[PIConGPU domain definitions|PIConGPU domain definitions]]
 * Configure your IDE/Editor
