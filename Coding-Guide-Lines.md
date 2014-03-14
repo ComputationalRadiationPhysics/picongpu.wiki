@@ -10,7 +10,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-docu
 
 # General C++ Style Guide
 ## 1. Spaces and Indentation
-  - **no TABS**, use **2** spaces per level
+  - **no TABS**, use **4** spaces per level
     - a new `namespace` does not get spaces in front since we sometimes nest them 4 to 5 times:
 
 ```c++
@@ -20,8 +20,8 @@ namespace Bob   /* no spaces */
 {
 namespace Alice /* no spaces */
 {
-  /* this guy gets intended */
-  Struct FooMe;
+    /* this guy gets intended */
+    Struct FooMe;
 
 } // namespace Alice
 } // namespace Bob
@@ -33,9 +33,9 @@ namespace Alice /* no spaces */
 
 ```c++
 #if(VARIABLE_BOB==1)
-#  if(VARIABLE_ALICE==1)
-#    define HPC +1
-#  endif
+#    if(VARIABLE_ALICE==1)
+#        define HPC +1
+#    endif
 #endif
 ```
   - Makros with newlines: align `\` symbol to column 80
@@ -59,7 +59,7 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 ```c++
 if( a == b )
 {
-   /* do something */
+     /* do something */
 }
 ```
   - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
@@ -77,7 +77,7 @@ template<class T_A>  /* templates */
 HDINLINE void        /* compiler hints [optional newline] return type */
 functionName( ... )  /* name params */
 {
-  /* ... */
+    /* ... */
 }
 ```
 
@@ -85,7 +85,7 @@ functionName( ... )  /* name params */
   - Copyright notice:
     - each file must contain the corresponding (L)GPL header, Author(s) + current year (if changed - and a commit of a file means a change)
     - you **never remove** an author or a year, you *only add to them*
-    - the following [tool](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/doc/PARTICIPATE.md#coding-guide-lines) will add the header for you
+    - the following [tool](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/CONTRIBUTING.md#coding-guide-lines) will add the header for you
   - prefer explicit `/* ... */` style
   - use [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#docexamples) syntax for function/class description, choose the style `/** \doxygenVariable ... */`
   - you *should* avoid inline comments at all but you *must not* use ` ...; // comment` as an inline comment
