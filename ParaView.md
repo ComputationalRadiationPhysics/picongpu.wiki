@@ -79,21 +79,29 @@ mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256
 #       in case you send HUGE data chunks over infiniband
 ```
 
-## Start and Connect to the Server
+## Configure a Server in ParaView
 
 You might have spotted it already above: we are starting parallel data/render servers on the cluster nodes which normally can **not be reached from the head node**. (E.g. you can not connect via ssh to them.) But there is a trick: the cluster nodes itself can connect **reversely to the head node** (`-rc -ch=<HEAD-NODE>`).
 
-Submit the jobs:
+Now **start ParaView** and hit *Connect* 
+We are going to **Add Server** to configure a new *reverse connection*:
+
+Now go to **Configure** and add the start-up mode **Command**:
 ```
   ssh -p 44333 <user>@localhost "/opt/torque/bin/qsub ~/startPV.sh"
 ```
+Configure **wait for 5,0 seconds** below and save.
 
-Now forward your **local listening 11111** to the `HEAD-NODE`: it can now wait for connections
-from running `pvserver`'s at the cluster-nodes.
-Finally, we bind it to the so called *wildcard adress* for extern connections.
+## Start up!
+
+Al right! Now go to **Connect** again, select your Server and start with **Connect**:
+
+Not run:
 ```
   # to <HEAD-NODE> loopback:
   ssh -p 44333 -f -R 11112:localhost:11111 <user>@localhost -N
   # make public on <HEAD-NODE>
   ssh -p 44333 <user>@localhost  "ssh -g -f -L 11111:localhost:11112 localhost -N"
 ```
+This will forward your **local port 11111** which is *listening* the `HEAD-NODE`: it can now wait for connections from running `pvserver`'s at the cluster-nodes.
+Finally, we bind it to the so called *wildcard adress* for extern connections.
