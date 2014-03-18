@@ -83,8 +83,11 @@ mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256
 
 You might have spotted it already above: we are starting parallel data/render servers on the cluster nodes which normally can **not be reached from the head node**. (E.g. you can not connect via ssh to them.) But there is a trick: the cluster nodes itself can connect **reversely to the head node** (`-rc -ch=<HEAD-NODE>`).
 
-Now **start ParaView** and hit *Connect* 
+Now **start ParaView** and hit *Connect* [[images/connectServer.png]]
+
 We are going to **Add Server** to configure a new *reverse connection*:
+
+[[images/newServer.png]]
 
 Now go to **Configure** and add the start-up mode **Command**:
 ```
@@ -92,11 +95,15 @@ Now go to **Configure** and add the start-up mode **Command**:
 ```
 Configure **wait for 5,0 seconds** below and save.
 
+[[images/launchCommand.png]]
+
 ## Start up!
 
-Al right! Now go to **Connect** again, select your Server and start with **Connect**:
+Al right! Now go to **Connect** again, select your Server and start with **Connect** [[images/connectServer.png]]
 
-Not run:
+[[images/connectServerStart.png]]
+
+Now run locally:
 ```
   # to <HEAD-NODE> loopback:
   ssh -p 44333 -f -R 11112:localhost:11111 <user>@localhost -N
