@@ -17,4 +17,6 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 > Extensive documentation of the plug-ins.
 
 5. HDF5 **Post-Processing and Visualization**
-  - Parallel Rendering with [[ParaView|ParaView]]
+  - Parallel Rendering and Analysis with [[ParaView|ParaView]]
+  - Parallel Rendering and Analysis with VisIt
+  - Parallel Analysis with IPython Notebook
