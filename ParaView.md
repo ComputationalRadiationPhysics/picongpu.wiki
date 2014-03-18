@@ -70,6 +70,11 @@ umask 0027
 sleep 2
 
 mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256 \
-    -am /home/huebl/openib.conf \
     pvserver --use-offscreen-rendering -rc -ch=hypnos2
+# some interesting flags one can use:
+#   --mca mpi_yield_when_idle 1
+#       reduces load while idle (no busy loop)
+#       http://www.open-mpi.org/faq/?category=running#force-aggressive-degraded
+#   -am $HOME/openib.conf
+#       in case you send HUGE data chunks over infiniband
 ```
