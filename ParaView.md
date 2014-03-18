@@ -78,3 +78,22 @@ mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256
 #   -am $HOME/openib.conf
 #       in case you send HUGE data chunks over infiniband
 ```
+
+## Start and Connect to the Server
+
+You might have spotted it already above: we are starting parallel data/render servers on the cluster nodes which normally can **not be reached from the head node**. (E.g. you can not connect via ssh to them.) But there is a trick: the cluster nodes itself can connect **reversely to the head node** (`-rc -ch=<HEAD-NODE>`).
+
+Submit the jobs:
+```
+  ssh -p 44333 <user>@localhost "/opt/torque/bin/qsub ~/startPV.sh"
+```
+
+Now forward your **local listening 11111** to the `HEAD-NODE`: it can now wait for connections
+from running `pvserver`'s at the cluster-nodes.
+Finally, we bind it to the so called *wildcard adress* for extern connections.
+```
+  # to <HEAD-NODE> loopback:
+  ssh -p 44333 -f -R 11112:localhost:11111 <user>@localhost -N
+  # make public on <HEAD-NODE>
+  ssh -p 44333 <user>@localhost  "ssh -g -f -L 11111:localhost:11112 localhost -N"
+```
