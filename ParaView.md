@@ -27,3 +27,49 @@ Assuming your cluster looks more or less like this:
        |                  *batch system*
        \_->  [HEAD-NODE] ---/
 ```
+
+In case your working at HZDR, replace the words like this:
+- `LOGIN-NODE` -> `uts.fz-rossendorf.de`
+- `HEAD-NODE` -> `hypnos2`
+
+Open a Tunnel to the `HEAD-NODE`:
+```bash
+ssh -f -L 44333:<HEAD-NODE>:22 <user>@<LOGIN-NODE> -N
+# this makes logins easier:
+ssh-copy-id -i ~/.ssh/id_rsa.pub -p 44333 <user>@localhost
+```
+
+## Prepare Start Scripts
+
+Log into the `HEAD-NODE`
+```bash
+ssh -p 44333 <user>@localhost
+```
+and prepare a job script `startPV.sh` like this one (assuming a CPU only queue):
+```
+#PBS -q laser
+#PBS -l walltime=01:00:00
+#PBS -N pvserver
+#PBS -l nodes=8:ppn=32
+#PBS -d .
+
+#PBS -o stdout
+#PBS -e stderr
+echo 'Running reverse pvserver...'
+
+cd .
+
+export MODULES_NO_OUTPUT=1
+source ~/picongpu.profile
+unset MODULES_NO_OUTPUT
+module load tools/mesa/7.8
+module load analysis/paraview/4.1.0.laser
+
+#set user rights to u=rwx;g=r-x;o=---
+umask 0027
+sleep 2
+
+mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256 \
+    -am /home/huebl/openib.conf \
+    pvserver --use-offscreen-rendering -rc -ch=hypnos2
+```
