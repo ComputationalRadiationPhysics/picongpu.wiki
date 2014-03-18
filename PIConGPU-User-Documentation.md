@@ -16,7 +16,7 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 > From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > Extensive documentation of the plug-ins.
 
-5. HDF5 **Post-Processing and Visualization**
+5. HDF5 Parallel **Post-Processing and Visualization**
   - Parallel Rendering and Analysis with [[ParaView|ParaView]]
   - Parallel Rendering and Analysis with VisIt
   - Parallel Analysis with IPython Notebook
