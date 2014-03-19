@@ -4,7 +4,8 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
 1. **Starting a Simulation**
 
-  This is a quick start guide on how to start a simulation using PIConGPU.
+  This is a quick start guide on how to start a simulation using PIConGPU. For detailed installation and usage instructions, look [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/INSTALL.md).
+
   - PIConGPU enables detailed configuration of most simulation parameters. For performance reasons, most of these physics parameters must be set at compile time. As a result, you can not create a single PIConGPU binary and use it to start different types of simulations (but for multiple runs of the same simulation type, of course). Instead, you must re-compile if you change physical settings other than e.g. the area of simulation or the number of simulation processes.
 
   - For now, we will start with one of the examples that ship with PIConGPU. It will be explained later how to modify examples to fit your own simulation needs.
@@ -35,7 +36,19 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 > What particle attributes are there and how can they be accessed?
 > - a picturesque "tree" of all the available namespaces,a short explanation of their substructure and where to find what
 
-4. **Plugins:** [use and setup](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-Plugins)
+4. **Plugins:**
+
+  This section introduces PIConGPUs plugin system and will show you how to setup a plugin for your simulation.
+  There is also a [comprehensive summary](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-Plugins) which lists all available plugins.
+
+  - Plugins provide an important part of PIConGPUs functionality, next to the core functions provided. However, most plugins are not mandatory to run a simulation and can be added or removed, depending on which features you want to use in your simulation run.
+
+  - This tutorial will show you how to setup the PNG plugin which creates images of 2D slices of the simulation area.
+
+  - The first step to enable a plugin is making sure that PIConGPU compiles with the plugin enabled. Most plugins that ship with PIConGPU are enabled in the code by default, given that required includes and libraries (if any) are found during compile configuration.
+
+  - ...
+
 > From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > Extensive documentation of the plug-ins.
 
