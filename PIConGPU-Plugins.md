@@ -2,6 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 | Plugin name | short description |
 | ------------ | ----------------- |
+| [ADIOS](PIConGPU-Plugins#wiki-adios) | stores simulation data as ADIOS files |
 | [BinEnergyParticles](PIConGPU-Plugins#wiki-binenergyparticles) | energy histograms |
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
 | EnergyFields | electromagnetic field energy per time step |
@@ -20,6 +21,17 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | SliceFieldPrinterMulti | *missing* |
 | SumCurrents | *missing* |
 | TotalDivJ | *missing* @Heikman (will be deleted) |
+
+## ADIOS
+
+### What does this plugin do?
+Stores simulation data such as fields and particles as [ADIOS](https://www.olcf.ornl.gov/center-projects/adios) files. Files can be used for post-mortem analysis of the simulation data.
+
+### How to set it up?
+You can use `--adios.period` and `--adios.file` to specify the output frequency and path and name of
+the created fileset. For example, `--adios.period 128 --adios.file simData` will write the simulation data
+to files of the form `simData_0.bp, simData_128.bp` in the default simulation output directory every 128 steps.
+Note that this plugin will only be available if ADIOS is found during compile configuration.
 
 ## BinEnergyParticles 
 
@@ -66,6 +78,7 @@ You can use `--hdf5.period` and `--hdf5.file` to specify the output frequency an
 the created fileset. For example, `--hdf5.period 128 --hdf5.file simData` will write the simulation data
 to files of the form `simData_0.h5, simData_128.h5` in the default simulation output directory every 128 steps.
 In order to restart a simulation from an existing hdf5 data dump (stored in the files specified by `--hdf5.file`), the user needs to set the flag `--hdf5.continue`.
+Note that this plugin will only be available if libSplash and HDF5 is found during compile configuration.
 
 
 
