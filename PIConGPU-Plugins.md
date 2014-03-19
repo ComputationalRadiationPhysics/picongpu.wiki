@@ -65,7 +65,6 @@ It is used for post-simulation analysis and for **restarts** of the simulation a
 You can use `--hdf5.period` and `--hdf5.file` to specify the output frequency and path and name of
 the created fileset. For example, `--hdf5.period 128 --hdf5.file simData` will write the simulation data
 to files of the form `simData_0.h5, simData_128.h5` in the default simulation output directory every 128 steps.
-With `--hdf5.compression` one can write the data in a compressed form.
 In order to restart a simulation from an existing hdf5 data dump (stored in the files specified by `--hdf5.file`), the user needs to set the flag `--hdf5.continue`.
 
 
