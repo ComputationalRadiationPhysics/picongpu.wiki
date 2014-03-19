@@ -11,6 +11,7 @@ Afterwards, run our small script that analyses your outputs *meta data* and crea
 ```bash
 python pic2xdmf.py -t <PATH-to-your-run>/simOutput/h5
 ```
+Note: `<SPLASH_INSTALL>/bin/` needs to be in your PYTHONPATH in order for `pic2xdmf.py` to find the required libSplash python module.
 
 ## Prepare Tunnels
 
