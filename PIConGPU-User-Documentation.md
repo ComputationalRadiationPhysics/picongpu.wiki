@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
 ***
 
-1. **Starting a Simulation**
+**Starting a Simulation**
 
   This is a quick start guide on how to start a simulation using PIConGPU. For detailed installation and usage instructions, look [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/INSTALL.md).
 
@@ -30,16 +30,22 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
   - Congratulation, you just finished your first PIConGPU simulation. Now go get some coffee, there is more to come!
 
-2. **Configure an example** (where to get files from, how to modify work flow)
+***
 
-3. **Particle Attributes** - From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
+**Configure an example** (where to get files from, how to modify work flow)
+
+***
+
+**Particle Attributes** - From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
 > What particle attributes are there and how can they be accessed?
 > - a picturesque "tree" of all the available namespaces,a short explanation of their substructure and where to find what
 
-4. **Plugins:**
+***
+
+**Plugins:**
 
   This section introduces PIConGPUs plugin system and will show you how to setup a plugin for your simulation.
-  There is also a [comprehensive summary](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-Plugins) which lists all available plugins.
+  There is also a [comprehensive summary](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/PIConGPU-Plugins) which lists all available plugins. It is recommended to read the [Starting a Simulation](PIConGPU-User-Documentation#wiki-Starting-a-Simulation) section first.
 
   - Plugins provide an important part of PIConGPUs functionality, next to the core functions provided. However, most plugins are not mandatory to run a simulation and can be added or removed, depending on which features you want to use in your simulation run.
 
@@ -65,10 +71,9 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
   - When you start a new simulation run, PIConGPU will recognize this plugin setting and create png images in the simOutput directory of your `lw_test_01` simulation run: `$PIC_RUNS/lw_test_01/simOutput/pngElectronsYZ`.
 
-> From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
-> Extensive documentation of the plug-ins.
+***
 
-5. HDF5 Parallel **Post-Processing and Visualization**
+HDF5 Parallel **Post-Processing and Visualization**
   - Parallel Rendering and Analysis with [[ParaView|ParaView]]
   - Parallel Rendering and Analysis with VisIt
   - Parallel Analysis with IPython Notebook
