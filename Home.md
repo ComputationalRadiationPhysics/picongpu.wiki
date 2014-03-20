@@ -7,6 +7,7 @@ _Feel free to help improving this wiki!_
 
 * [[PIConGPU|PIConGPU User Documentation]]
 * [[libPMacc|libPMacc User Documentation]]
+* [[Available plugins|PIConGPU-Plugins]]
 
 ## Developer Documentation
 
