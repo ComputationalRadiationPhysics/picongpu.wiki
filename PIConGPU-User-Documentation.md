@@ -35,6 +35,8 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 
   - Once the simulation run finishes, results can be found in `$PIC_RUNS/lw_test_01/simOutput`. For example, have a look at the generated PNG images in `$PIC_RUNS/lw_test_01/simOutput/pngElectronsYX` which show the laser pulse and the electron densities.
 
+  [[images/pic_png_e_0.png]]  [[images/pic_png_e_512.png]]  [[images/pic_png_e_768.png]]
+
   - Congratulation, you just finished your first PIConGPU simulation. Now go get some coffee, there is more to come!
 
 ***
