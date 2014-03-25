@@ -64,7 +64,7 @@ export MODULES_NO_OUTPUT=1
 source ~/picongpu.profile
 unset MODULES_NO_OUTPUT
 module load tools/mesa/7.8
-module load analysis/paraview/4.1.0.laser
+module load analysis/paraview/4.0.1.laser
 
 #set user rights to u=rwx;g=r-x;o=---
 umask 0027
