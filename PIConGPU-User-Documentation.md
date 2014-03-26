@@ -44,6 +44,8 @@ You are here: [[Home|Home]] > PIConGPU User Documentation
 **Configure an example** (where to get files from, how to modify work flow)
 <a name="Configure-an-example" />
 
+  This section shows you how to modify example configurations to fit your own simulation needs, i.e. to set the physical parameters to want to investigate in a run. In general, PIConGPU has two types of configuration files, *compile-time configuration* and *run-time configuration*. As the names imply, you need to re-compile your simulation once you change any compile-time configuration while run-time configuration changes only require to re-submit it to the batch system.
+
 ***
 
 **Particle Attributes** 
