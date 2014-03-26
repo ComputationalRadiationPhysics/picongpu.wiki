@@ -1,5 +1,8 @@
 You are here: [[Home|Home]] > PIConGPU User Documentation
 
+Welcome to the user documentation for PIConGPU. Please be aware that we are still in *Open Alpha* stage.
+Hence, interfaces can not be expected be be stable nor is their documentation complete. If you want to try PIConGPU anyway, the following sections should provide a good introduction. All others are advised to wait until the *open Beta* stage.
+
 1. [[Starting a simulation|Starting-a-simulation]]
 2. [[Configure an example|Configure-an-example]]
 3. [[Particle Attributes|Particle-attributes]]
