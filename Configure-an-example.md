@@ -27,3 +27,5 @@ This section shows you how to modify example configurations to fit your own simu
 *Compile-time configuration*
 
   - ...
+
+Continue with "[[Particle Attributes|Particle-attributes]]".
