@@ -287,6 +287,7 @@ const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
 
 
 **Window function filter**
+
 A window function can be added to the simulation area to reduce [*ringing artifacts*](http://en.wikipedia.org/wiki/Ringing_artifacts) due to sharp transition from radiating regions to non-radiating regions at the boundaries of the simulation box. This should be applied to simulation setups where the entire volume simulated is radiationg (e.g. Kelvin-Helholtz Instability).
 
 In `radiationConfig.param` the precompiler variable `PIC_RADWINDOWFUNCTION` defines if the window function filter should be used or not.
