@@ -55,6 +55,7 @@ There are several command line parameters that can be used to set up this analyz
 ### Output and analysis tools 
 
 **Output**
+
 The histograms are stored in ASCII files in the `simOutput` directory. 
 The file for the electron histogram is named `BinEnergyElectrons.dat` and the file for the ion histogram is named `BinEnergyIons.dat`. 
 The first line of these files does not contain histogram data and is commented-out using `#`.
@@ -68,7 +69,19 @@ The last column gives the total number of particles.
 In total there are 4 columns more than the number of bins specified with command line arguments.
 Each row describes another simulation time step.
 
+**Analysis Tools**
 
+PIConGPU comes with a command line analysis tool for the energy histograms. 
+It is based on *gnuplot* and requires that gnuplot is available via command line.
+The tool can be found in `src/tools/bin/` and is called `BinEnergyPlot.sh`.
+It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnuplot/`.
+`BinEnergyPlot.sh` requires exactly three command line arguments:
+
+| Argument | Value |
+| -------- | ----- |
+| 1st | Path and filename to `BinEnergyElectrons.dat` or `BinEnergyIons.dat` file. |
+| 2nd | Simulation time step (needs to exist) |
+| 3rd | Label for particle count used in the graph that this tool produces. |
 
 ## CountParticles
 
