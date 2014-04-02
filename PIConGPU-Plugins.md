@@ -36,11 +36,11 @@ Note that this plugin will only be available if ADIOS is found during compile co
 ## BinEnergyParticles 
 
 ### What does this plugin compute?
-This plugin computes the energy histogram of both electrons and ions simulated with PIConGPU. The energy binning can be set up using comand line parameters. The histograms of a species conatins always all paricles of the species. 
+This plugin computes the energy histogram of both electrons and ions simulated with PIConGPU. The energy binning can be set up using comand line parameters. A *virtual detector* can be located in the y directon of the simulation to count only particles that would reach such a detector in an experimental setup. If the detector setup is not specified, all particles of a species are considered in the histogram. 
 
 
 ### How to set it up?
-There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags used in PIConGPU can be found below. 
+There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags for the **electron species** used in PIConGPU can be found below. All parameters apply also for the **ion species**. This requires just to change `--bin_e.` to `--bin_i.`.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
@@ -48,9 +48,9 @@ There are several command line parameters that can be used to set up this analyz
 | `--bin_e.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
 | `--bin_e.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0` or *0keV*. |
 | `--bin_e.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
-| `--bin_e.distanceToDetector` | Distance in *meter* of a detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
-| `--bin_e.slitDetectorX` | Width of the detector in *meter*. If not set, all particles are counted. |
-| `--bin_e.slitDetectorZ` | Hight of the detector in *meter*. If not set, all particles are counted. |
+| `--bin_e.distanceToDetector` | Distance in *meter* of a **electron** detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
+| `--bin_e.slitDetectorX` | Width of the **electron** detector in *meter*. If not set, all particles are counted. |
+| `--bin_e.slitDetectorZ` | Hight of the **electron** detector in *meter*. If not set, all particles are counted. |
 
 
 ## CountParticles
