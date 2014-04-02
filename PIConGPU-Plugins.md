@@ -36,12 +36,22 @@ Note that this plugin will only be available if ADIOS is found during compile co
 ## BinEnergyParticles 
 
 ### What does this plugin compute?
-Energy histogram of particles of a specific species.
+This plugin computes the energy histogram of both electrons and ions simulated with PIConGPU. The energy binning can be set up using comand line parameters. The histograms of a species conatins always all paricles of the species. 
 
-*more information will follow soon.*
 
 ### How to set it up?
-*will come soon*
+There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags used in PIConGPU can be found below. 
+
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--bin_e.period` | If set to `1`, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
+| `--bin_e.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
+| `--bin_e.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0` or *0keV*. |
+| `--bin_e.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
+| `--bin_e.distanceToDetector` | Distance in *meter* of a detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
+| `--bin_e.slitDetectorX` | Width of the detector in *meter*. If not set, all particles are counted. |
+| `--bin_e.slitDetectorZ` | Hight of the detector in *meter*. If not set, all particles are counted. |
+
 
 ## CountParticles
 
