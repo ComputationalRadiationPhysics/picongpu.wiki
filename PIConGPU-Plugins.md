@@ -44,13 +44,30 @@ There are several command line parameters that can be used to set up this analyz
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--bin_e.period` | If set to `1`, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
+| `--bin_e.period` | The ouput periodicity of the **electron** histogram. A value of `100` would mean aoutput at simulation time step *0, 100, 200, ...*. If set to a non-zero value, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
 | `--bin_e.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
 | `--bin_e.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0`, meaning *0 keV*. |
 | `--bin_e.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
 | `--bin_e.distanceToDetector` | Distance in *meter* of a **electron** detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
 | `--bin_e.slitDetectorX` | Width of the **electron** detector in *meter*. If not set, all particles are counted. |
 | `--bin_e.slitDetectorZ` | Hight of the **electron** detector in *meter*. If not set, all particles are counted. |
+
+### Output and analysis tools 
+
+**Output**
+The histograms are stored in ASCII files in the `simOutput` directory. 
+The file for the electron histogram is named `BinEnergyElectrons.dat` and the file for the ion histogram is named `BinEnergyIons.dat`. 
+The first line of these files does not contain histogram data and is commented-out using `#`.
+It describes the energy binning that needed to interpret the following data. 
+It can be seen as the head of the following data table. 
+The first column is an integer value describing the simulation time step. 
+The second column counts the number of real particles below the minumum energy value used for the histogram. 
+The following columns give the real electron count of the particles in the specific bin described by the first line/header. 
+The second last column gives the number of real particles that have a higher energy than the maximum energy used for the histogram.
+The last column gives the total number of particles. 
+In total there are 4 columns more than the number of bins specified with command line arguments.
+Each row describes another simulation time step.
+
 
 
 ## CountParticles
