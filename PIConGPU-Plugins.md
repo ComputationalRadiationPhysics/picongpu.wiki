@@ -83,6 +83,10 @@ It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnupl
 | 2nd | Simulation time step (needs to exist) |
 | 3rd | Label for particle count used in the graph that this tool produces. |
 
+### Known Issues
+
+Currently, the files `BinEnergyElectrons.dat` and `BinEnergyIons.dat`  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
+
 ## CountParticles
 
 ### What does this plugin compute?
