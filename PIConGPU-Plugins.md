@@ -98,16 +98,17 @@ Only in case of constant particle density, where each macro particle describes t
 The *CountParticles* plugin is always complied for electron-like macro particles.
 By specifying the perodicity of the output using the comand line argument `--elec_cnt.period` with picongpu, the plugin is enabled.
 Setting `--elec_cnt.period 100` adds the number of all electron like macro particles to the file `ElectronsCount.dat` for every 100th time step of the simulation.
-  
-### Known Issues
 
-Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
 
 ### Output
 In the output file `ElectronsCount.dat`, there are three columns.
 The first is the integer number of the time step.
 The second is the number of macro particles as integer - useful for exact counts.
 And the third is the number of macro particles in scintific floating point notation - provides better human readability.
+
+### Known Issues
+
+Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
 
 
 ## HDF5
@@ -283,6 +284,34 @@ const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
 ```
 
 > More sophisticated filters might come in the near future. Therefore, this part of the code might be subject to changes.
+
+
+**Window function filter**
+A window function can be added to the simulation area to reduce [*ringing artifacts*](http://en.wikipedia.org/wiki/Ringing_artifacts) due to sharp transition from radiating regions to non-radiating regions at the boundaries of the simulation box. This should be applied to simulation setups where the entire volume simulated is radiationg (e.g. Kelvin-Helholtz Instability).
+
+In `radiationConfig.param` the precompiler variable `PIC_RADWINDOWFUNCTION` defines if the window function filter should be used or not.
+```c++
+// add a window function weighting to the radiation in order
+// to avoid ringing effects from sharpe boundaries
+// 1 = on (slower but with noise/ringing reduction)
+// 0 = off (faster but might contain ringing)
+#define PIC_RADWINDOWFUNCTION 0
+```
+If set to `1`, the window function filter is used.
+
+There are several different window function availabe:
+```c++
+/* Choose different window function in order to get better ringing reduction
+ * radWindowFunctionRectangle
+ * radWindowFunctionTriangle
+ */
+namespace radWindowFunctionRectangle { }
+namespace radWindowFunctionTriangle { }
+
+namespace radWindowFunction = radWindowFunctionTriangle;
+``` 
+By setting `radWindowFunction` a specific window function is selected.
+
 
 **Command line arguments**
 
