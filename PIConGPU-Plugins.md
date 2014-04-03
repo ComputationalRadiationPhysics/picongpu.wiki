@@ -13,7 +13,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | 3D live visualisation |
 | ParticleDensity | *missing* |
-| ParticleSpectrum | *same as EnergyParticles - remove?* @Heikman |
+| ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | PngModule | pictures of 2D slices |
 | PositionsParticles | *missing* |
 | [Radiation](PIConGPU-Plugins#wiki-radiation) | compute emitted electromagnetic spectra |
