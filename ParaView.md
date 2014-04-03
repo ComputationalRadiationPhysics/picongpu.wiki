@@ -29,8 +29,8 @@ Start the downloaded (and unzipped) `paraview` binary in `bin/` and go to
 
 Add the lines
 ```
-# Selected HZDR ParaView Servers
-pvsc https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview/hzdr.pvsc HZDR
+# Selected PIConGPU ParaView Servers
+pvsc https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview.pvsc PIConGPU Rendering Queues
 ```
 and `Save`. Select the new servers that show up and hit `Import Selected`.
 
