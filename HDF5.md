@@ -1,0 +1,9 @@
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Documentation]] > [[Post processing and Visualization|Post processing and Visualization]] > HDF5
+
+***
+
+PIConGPU uses HDF5 as its primary output format for simulation data.  We use [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for HDF5 input/output which simplifies data access for large-scale simulations. HDF5 is a hierarchical data format for large datasets stored in binary. Even though libSplash is used for writing the data, any HDF5-based tool or library is able to access the data for reading and analysis.
+
+In PIConGPU, most simulation data is stored on disk using the [[HDF5Writer plugin|PIConGPU Plugins]].
+It uses libSplash to create *parallel HDF5 files*, which means that data from all MPI processes is stored in a single file using *MPI I/O* to allow for high scalability and easy post-processing. Please note that MPI I/O primarily targets parallel file systems such as *Lustre* or *GPFS*. Thus, I/O performance may not be optimal if used on a non-parallel file system.
+
