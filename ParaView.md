@@ -25,6 +25,11 @@ Note: `<SPLASH_INSTALL>/bin/` needs to be in your PYTHONPATH in order for `pic2x
 
 *to be done* the one-click start up for users with access to the cluster *hypnos* at HZDR.
 
+Install `ssh-askpass`, e.g. with
+```bash
+sudo apt-get install ssh-askpass
+```
+
 ***
 
 ## Extended Technical Documentation
