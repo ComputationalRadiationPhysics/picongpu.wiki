@@ -13,18 +13,23 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 /header
 /data/
 --<timestep>/
-----fields/
-------FieldE/
---------x
+----fields/             <-- all fields
+------FieldE/           <-- group for a field (of vectors)
+--------x               <-- x-dimension component of this field
 --------y
 ------FieldB/
-      ...
-----particles/
-------e/
---------_ghosts
---------weighting
+------EnergyDensity_e   <-- scalar field dataset
+...
 
-------i/
-      ...
+----particles/          <-- all particle species
+------e/                <-- electrons
+--------_ghosts         <-- internal ghost cell information for moving window
+--------globalCellIdx/  <-- group of global cell IDs
+----------x             <-- x-dimension component of cell IDs
+----------y
+--------momentum/
+--------position/
+--------weighting       <-- scalar weighting dataset for electrons
+------i/                <-- ions
 ```
 
