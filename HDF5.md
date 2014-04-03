@@ -7,3 +7,24 @@ PIConGPU uses HDF5 as its primary output format for simulation data.  We use [li
 In PIConGPU, most simulation data is stored on disk using the [[HDF5Writer plugin|PIConGPU Plugins]].
 It uses libSplash to create *parallel HDF5 files*, which means that data from all MPI processes is stored in a single file using *MPI I/O* to allow for high scalability and easy post-processing. Please note that MPI I/O primarily targets parallel file systems such as *Lustre* or *GPFS*. Thus, I/O performance may not be optimal if used on a non-parallel file system.
 
+The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on the notification period for this plugin which can be specified using `--hdf5.period`. File names are of the form `<prefix>_<timestep>.h5`. Each file contains a hierarchy of *HDF5 groups*, which are comparable to UNIX directories, and contain *datasets* and *attributes*. Attributes can be attached to both groups and datasets. If not specified otherwise, files will be written to the `simOutput` directory of your simulation run. The common group structure within a file looks like this:
+
+```
+/header
+/data/
+--<timestep>/
+----fields/
+------FieldE/
+--------x
+--------y
+------FieldB/
+      ...
+----particles/
+------e/
+--------_ghosts
+--------weighting
+
+------i/
+      ...
+```
+
