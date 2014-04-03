@@ -6,7 +6,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [BinEnergyParticles](PIConGPU-Plugins#wiki-binenergyparticles) | energy histograms for electrons and ions |
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
 | EnergyFields | electromagnetic field energy per time step |
-| EnergyParticles | *missing* |
+| [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | *missing* |
 | FieldEnergy | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | Intensity | *what is this?* |
@@ -22,6 +22,12 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | SumCurrents | *missing* |
 | TotalDivJ | *missing* @Heikman (will be deleted) |
 
+
+
+
+
+
+
 ## ADIOS
 
 ### What does this plugin do?
@@ -32,6 +38,14 @@ You can use `--adios.period` and `--adios.file` to specify the output frequency 
 the created fileset. For example, `--adios.period 128 --adios.file simData` will write the simulation data
 to files of the form `simData_0.bp, simData_128.bp` in the default simulation output directory every 128 steps.
 Note that this plugin will only be available if ADIOS is found during compile configuration.
+
+
+
+
+
+
+
+
 
 ## BinEnergyParticles 
 
@@ -87,6 +101,14 @@ It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnupl
 
 Currently, the files `BinEnergyElectrons.dat` and `BinEnergyIons.dat`  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
 
+
+
+
+
+
+
+
+
 ## CountParticles
 
 ### What does this plugin compute?
@@ -111,6 +133,34 @@ And the third is the number of macro particles in scintific floating point notat
 Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
 
 
+
+
+
+
+
+
+
+## EnergyParticles
+
+### What does this plugin compute?
+
+### How to set it up?
+
+### Output
+
+### Known Issues
+
+
+
+
+
+
+
+
+
+
+
+
 ## HDF5
 
 ### What does this plugin do?
@@ -127,6 +177,17 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 ## LiveViewModule 
 
 ### What does this plugin compute?
@@ -139,6 +200,18 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 ### References
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Radiation 
 
@@ -195,7 +268,6 @@ DINLINE vec2 observation_direction(const int theta_id_extern)
 > The `observer.hpp` set up will be subject to **further changes**. These might be *namespaces* that describe several preconfigured layouts or a functor if *C++ 11* is included in the *nvcc*.
 
 
-
 **Nyquist limit**
 
 A major limitation of discrete Fourer transform is the limited frequeny resolution due to the discrete time steps of the temporal signal. (see [Nyquist-Shannon sampling theorem](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem))
@@ -218,8 +290,6 @@ namespace radiationNyquist
 }
 ```
 This allows to make a save margin to the hard limit of the Nyquist frequency. By using `NyquistFactor = 0.5` for periodic boundary conditions, particles that jump from one border to another and back can still be considered. 
-
-
 
 
 **Form factor**
@@ -246,8 +316,8 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 | `radFormFactor_incoherent` | forces a completly incoherent emission by scaling the macro particle charge with the square root of the weighting |
 > possibly more shapes (f.e. spaghetti shape) will be added
 
-**Reducing the particle sample**
 
+**Reducing the particle sample**
 
 In order to save computation time, only a random subset of all macro marticles can be used to compute the emitted radiation.
 The fraction of particles that contribute to the radiation can be specified by setting the precompiler variable `RAD_MARK_PARTICLE`. Only every `RAD_MARK_PARTICLE`'s particle is contributing to the spectra.
@@ -266,9 +336,7 @@ The fraction of particles that contribute to the radiation can be specified by s
 > In future updates, the radiation will only be computed using an extra particle species. Therefore, this setup will be subject to further changes.
 
 
-
 **Gamma filter**
-
 
 Additionally, a simple filter to only consider particles above a specified energy threshold can be selected by setting `RAD_ACTIVATE_GAMMA_FILTER` to `1`.
 
@@ -316,7 +384,6 @@ By setting `radWindowFunction` a specific window function is selected.
 
 **Command line arguments**
 
-
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
 | `--radiation_e.period`| Gives the number of time steps between which the radiation should be calculated. Default is `0`, which means that the radiation in never calculated and therfore off. Using `1` calculates the radiation constantly. Any value `≥2` is currently producing nonsense. |
@@ -349,7 +416,6 @@ Depending on the comand line options used, there are different output files.
 
 
 **Analysing tools**
-
 
 In `picongp/src/tools/bin, there are tools to analyse the radiation data after the simulation.
 
