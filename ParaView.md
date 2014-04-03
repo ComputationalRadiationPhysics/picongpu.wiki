@@ -6,9 +6,9 @@ This is a short introduction for the post processing of our data.
 
 Contents
 
-1. [[Simulation|#simulation]]
-2. [[Hypnos Users @HZDR|#hypnos-users-hzdr]]
-3. [[Extended Technical Documentation|#extended-technical-documentation]]
+1. [Simulation](#simulation)
+2. [Hypnos Users @HZDR](#hypnos-users-hzdr)
+3. [Extended Technical Documentation](#extended-technical-documentation)
 
 ***
 
