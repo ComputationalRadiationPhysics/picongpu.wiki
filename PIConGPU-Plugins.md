@@ -155,7 +155,7 @@ Only the time steps at which the total kinetic energy of all particles should be
 | `--energy_i.period` | Same as above, but for **ions**. |
 
 ### Output
-The plugin create the file `EnergyElectrons.dat`for the electron energies and `EnergyIons.dat` for the ions energies. The file contains a header describing the columns.
+The plugin create the file `EnergyElectrons.dat` for the electron energies and `EnergyIons.dat` for the ions energies. The file contains a header describing the columns.
 ```bash
 #step Ekin_Joule E_Joule
 ```
