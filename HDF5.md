@@ -39,3 +39,13 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 PIConGPU allows to restart simulations from *checkpoint* data. Considering HDF5Writer, checkpoint files are identical to standard simulation output except that they must contain *ghost* information when *moving window* is enabled for the simulation run.
 
 Ghost datasets are stored in the special `_ghosts` group in the HDF5 file and contain the guard cells of the simulation grid (recall that the simulation grid is split in *core*, *border* and *guard* cells). They are called ghosts as they do not exist in the physical domain and should not be used for visualization or analysis. However, they are required to enable restarts.
+
+
+### Accessing HDF5 Files
+
+There are several tools and libaries which can be used to access your simulation result files. Sophisticated tools for post-processing, analysis and data visulization are explained [[here|Post-processing and visualization]].
+Additional tools are:
+
+  - **[HDFView](http://www.hdfgroup.org/products/java/hdf-java-html/hdfview/)** is a Java application that allows to inspect HDF5 files in a graphical user interface.
+
+  - **splash2txt** comes with PIConGPU and uses libSplash to convert PIConGPU output files to ASCII text. It can be used when simple text conversion is necessary but does not allow scalable analysis for very large datasets.
