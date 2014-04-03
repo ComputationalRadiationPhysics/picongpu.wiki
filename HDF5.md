@@ -10,9 +10,8 @@ It uses libSplash to create *parallel HDF5 files*, which means that data from al
 The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on the notification period for this plugin which can be specified using `--hdf5.period`. File names are of the form `<prefix>_<timestep>.h5`. Each file contains a hierarchy of *HDF5 groups*, which are comparable to UNIX directories, and contain *datasets* and *attributes*. Attributes can be attached to both groups and datasets. If not specified otherwise, files will be written to the `simOutput` directory of your simulation run. The common group structure within a file looks like this:
 
 ```
-/header
 /data/
---<timestep>/
+--<timestep>/           <-- timestep group with global attributes of this timestep
 ----fields/             <-- all fields
 ------FieldE/           <-- group for a field (of vectors)
 --------x               <-- x-dimension component of this field
@@ -32,4 +31,3 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 --------weighting       <-- scalar weighting dataset for electrons
 ------i/                <-- ions
 ```
-
