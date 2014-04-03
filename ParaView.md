@@ -6,13 +6,32 @@ This is a short introduction for the post processing of our data.
 
 Contents
 
-1. [Simulation](#simulation)
+1. [Preparations](#preparations)
 2. [Hypnos Users @HZDR](#hypnos-users-hzdr)
 3. [Extended Technical Documentation](#extended-technical-documentation)
 
 ***
 
-## Simulation
+## Preparations
+
+### Software
+
+On your **local** computer, download the [[ParaView 3.98|http://paraview.org/paraview/resources/software.php]] binaries and install
+Install `ssh-askpass`, e.g. with
+```bash
+sudo apt-get install ssh-askpass
+```
+
+Start the downloaded (and unzipped) `paraview` binary in `bin/` and go to
+`Connect` -> `Fetch Servers` -> `Edit Sources`. Add the lines
+```
+# Selected HZDR ParaView Servers
+pvsc https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview/hzdr.pvsc HZDR
+```
+and `Save`. Select the new servers that show up and hit `Import Selected`.
+
+### Simulation
+
 Let us assume you created our output with [[libSplash|https://github.com/ComputationalRadiationPhysics/libSplash]] using the `--hdf5.period <N>` [[output flags|PIConGPU-Plugins#hdf5]].
 
 Afterwards, run our small script that analyses your outputs *meta data* and creates an **xdmf** file for it:
@@ -23,12 +42,7 @@ Note: `<SPLASH_INSTALL>/bin/` needs to be in your PYTHONPATH in order for `pic2x
 
 ## Hypnos Users @HZDR
 
-*to be done* the one-click start up for users with access to the cluster *hypnos* at HZDR.
 
-Install `ssh-askpass`, e.g. with
-```bash
-sudo apt-get install ssh-askpass
-```
 
 ***
 
