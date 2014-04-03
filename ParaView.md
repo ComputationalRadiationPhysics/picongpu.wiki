@@ -23,7 +23,9 @@ sudo apt-get install ssh-askpass
 ```
 
 Start the downloaded (and unzipped) `paraview` binary in `bin/` and go to
-`Connect` -> `Fetch Servers` -> `Edit Sources`. Add the lines
+`Connect` [[images/connectServer.png]] -> `Fetch Servers` -> `Edit Sources`.
+
+Add the lines
 ```
 # Selected HZDR ParaView Servers
 pvsc https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview/hzdr.pvsc HZDR
