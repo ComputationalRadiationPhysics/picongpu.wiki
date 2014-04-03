@@ -6,7 +6,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [BinEnergyParticles](PIConGPU-Plugins#wiki-binenergyparticles) | energy histograms for electrons and ions |
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
 | EnergyFields | electromagnetic field energy per time step |
-| [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | *missing* |
+| [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | kinetic and total energies summed over all electrons and/or ions |
 | FieldEnergy | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | Intensity | *what is this?* |
