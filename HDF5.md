@@ -7,6 +7,8 @@ PIConGPU uses HDF5 as its primary output format for simulation data.  We use [li
 In PIConGPU, most simulation data is stored on disk using the [[HDF5Writer plugin|PIConGPU Plugins]].
 It uses libSplash to create *parallel HDF5 files*, which means that data from all MPI processes is stored in a single file using *MPI I/O* to allow for high scalability and easy post-processing. Please note that MPI I/O primarily targets parallel file systems such as *Lustre* or *GPFS*. Thus, I/O performance may not be optimal if used on a non-parallel file system.
 
+### File structure
+
 The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on the notification period for this plugin which can be specified using `--hdf5.period`. File names are of the form `<prefix>_<timestep>.h5`. Each file contains a hierarchy of *HDF5 groups*, which are comparable to UNIX directories, and contain *datasets* and *attributes*. Attributes can be attached to both groups and datasets. If not specified otherwise, files will be written to the `simOutput` directory of your simulation run. The common group structure within a file looks like this:
 
 ```
@@ -31,3 +33,9 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 --------weighting       <-- scalar weighting dataset for electrons
 ------i/                <-- ions
 ```
+
+### Restarts and Moving Window
+
+PIConGPU allows to restart simulations from *checkpoint* data. Considering HDF5Writer, checkpoint files are identical to standard simulation output except that they must contain *ghost* information when *moving window* is enabled for the simulation run.
+
+Ghost datasets are stored in the special `_ghosts` group in the HDF5 file and contain the guard cells of the simulation grid (recall that the simulation grid is split in *core*, *border* and *guard* cells). They are called ghosts as they do not exist in the physical domain and should not be used for visualization or analysis. However, they are required to enable restarts.
