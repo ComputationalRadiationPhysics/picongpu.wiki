@@ -13,7 +13,7 @@ Contents
 ***
 
 ## Simulation
-Let us assume you created our output with [[libSplash|https://github.com/ComputationalRadiationPhysics/libSplash]] using the `--hdf5.period <N>` output flags.
+Let us assume you created our output with [[libSplash|https://github.com/ComputationalRadiationPhysics/libSplash]] using the `--hdf5.period <N>` [[output flags|PIConGPU-Plugins#hdf5]].
 
 Afterwards, run our small script that analyses your outputs *meta data* and creates an **xdmf** file for it:
 ```bash
