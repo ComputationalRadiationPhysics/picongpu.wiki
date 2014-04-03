@@ -4,6 +4,14 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 This is a short introduction for the post processing of our data.
 
+Contents
+
+1. [[Simulation|#simulation]]
+2. [[Hypnos Users @HZDR|#hypnos-users-hzdr]]
+3. [[Extended Technical Documentation|#extended-technical-documentation]]
+
+***
+
 ## Simulation
 Let us assume you created our output with [[libSplash|https://github.com/ComputationalRadiationPhysics/libSplash]] using the `--hdf5.period <N>` output flags.
 
@@ -13,7 +21,17 @@ python pic2xdmf.py -t <PATH-to-your-run>/simOutput/h5
 ```
 Note: `<SPLASH_INSTALL>/bin/` needs to be in your PYTHONPATH in order for `pic2xdmf.py` to find the required libSplash python module.
 
-## Prepare Tunnels
+## Hypnos Users @HZDR
+
+*to be done* the one-click start up for users with access to the cluster *hypnos* at HZDR.
+
+***
+
+## Extended Technical Documentation
+
+This is the extended technical documentation of the reverse connected remote rendering. If you are not a maintainer, *this is not for you*.
+
+### Prepare Tunnels
 
 Assuming your cluster looks more or less like this:
 ```
@@ -40,7 +58,7 @@ ssh -f -L 44333:<HEAD-NODE>:22 <user>@<LOGIN-NODE> -N
 ssh-copy-id -i ~/.ssh/id_rsa.pub -p 44333 <user>@localhost
 ```
 
-## Prepare Start Scripts
+### Prepare Start Scripts
 
 Log into the `HEAD-NODE`
 ```bash
@@ -80,7 +98,7 @@ mpiexec --prefix $MPIHOME -x LIBRARY_PATH -x LD_LIBRARY_PATH -npernode 32 -n 256
 #       in case you send HUGE data chunks over infiniband
 ```
 
-## Configure a Server in ParaView
+### Configure a Server in ParaView
 
 You might have spotted it already above: we are starting parallel data/render servers on the cluster nodes which normally can **not be reached from the head node**. (E.g. you can not connect via ssh to them.) But there is a trick: the cluster nodes itself can connect **reversely to the head node** (`-rc -ch=<HEAD-NODE>`).
 
@@ -98,7 +116,7 @@ Configure **wait for 5,0 seconds** below and save.
 
 [[images/launchCommand.png]]
 
-## Start up!
+### Start up!
 
 Al right! Now go to **Connect** again, select your Server and start with **Connect** [[images/connectServer.png]]
 
