@@ -9,9 +9,10 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | kinetic and total energies summed over all electrons and/or ions |
 | FieldEnergy | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
+| [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
 | Intensity | *what is this?* |
 | LineSliceFields | *missing* |
-| [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | 3D live visualisation |
+| [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
 | ParticleDensity | *missing* |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | PngModule | pictures of 2D slices |
@@ -200,13 +201,29 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 
 
-
-
 ## LiveViewModule 
 
 ### What does this plugin compute?
-3D Live visualization.
+2D slices of the simulation that can be viewed live using a client program
+*more information will follow soon.*
 
+### How to set it up?
+*will come soon*
+
+
+
+
+
+
+
+
+
+
+## Insituvolvis
+
+### What does this plugin compute?
+3D Live visualization.
+>currently not in the public omain of PIConGPU - will be added soon.
 *more information will follow soon.*
 
 ### How to set it up?
