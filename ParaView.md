@@ -23,7 +23,9 @@ sudo apt-get install ssh-askpass
 ```
 
 Start the downloaded (and unzipped) `paraview` binary in `bin/` and go to
-`Connect` [[images/connectServer.png]] -> `Fetch Servers` -> `Edit Sources`.
+
+[[images/connectServer.png]]
+`Connect`  -> `Fetch Servers` -> `Edit Sources`.
 
 Add the lines
 ```
