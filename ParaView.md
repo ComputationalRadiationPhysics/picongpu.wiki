@@ -157,5 +157,6 @@ Finally, we bind it to the so called *wildcard adress* for extern connections.
 
 The last commands can be shortened up with `GatewayPorts clientspecified` [(1)](http://askubuntu.com/questions/50064/reverse-port-tunnelling) in the `HEAD-NODE`'s `/etc/ssh/sshd_config` [(2)](http://unixhelp.ed.ac.uk/CGI/man-cgi?sshd_config+5) to:
 ```bash
-ssh -p 44334 -R :11111:localhost:11111 <user>@localhost -N
+# forward local 11111 port to <HEAD-NODE> and make public for all interfaces
+ssh -p 44333 -R :11111:localhost:11111 <user>@localhost -N
 ```
