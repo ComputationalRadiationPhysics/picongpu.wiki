@@ -197,28 +197,6 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 
 
-
-
-
-
-## LiveViewModule 
-
-### What does this plugin compute?
-2D slices of the simulation that can be viewed live using a client program
-*more information will follow soon.*
-
-### How to set it up?
-*will come soon*
-
-
-
-
-
-
-
-
-
-
 ## Insituvolvis
 
 ### What does this plugin compute?
@@ -231,6 +209,22 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 ### References
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
+
+
+
+
+
+
+
+
+## LiveViewModule 
+
+### What does this plugin compute?
+2D slices of the simulation that can be viewed live using a client program
+*more information will follow soon.*
+
+### How to set it up?
+*will come soon*
 
 
 
