@@ -23,6 +23,12 @@ using namespace PMacc;
 class MyPlugin : public ILightweightPlugin
 {
 public:
+  MyPlugin()
+  {
+    // register our plugin during creation
+    Environment<>::get().PluginConnector().registerPlugin(this);
+  }
+
   std::string pluginGetName() const
   {
     return "MyPlugin";
@@ -52,6 +58,8 @@ private:
   void pluginLoad()
   {
     // called when plugin is loaded, command line flags are available here
+    // set notification frequency for our plugin at the PluginConnector
+    Environment<>::get().PluginConnector().setNotificationFrequency(this, notifyFrequency);
   }
 
   void pluginUnload()
