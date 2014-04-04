@@ -71,6 +71,25 @@ private:
 
 ```
 
+Then, we just need to add an instance of the plugin to `$PICSRC/plugins/PluginController.hpp`:
+```
+#include "plugins/MyPlugin.hpp"
+...
+/**
+* Initialises the controller by adding all user plugins to its internal list.
+*/
+virtual void init()
+{
+  ...
+  /**
+    * Add your plugin here, ...
+    */
+  plugins.push_back(new MyPlugin());
+}
+...
+```
+
+
 ### Developing a checkpoint/restart-capable plugin
 
 
