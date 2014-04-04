@@ -155,7 +155,7 @@ Now run locally:
 This will forward your **local port 11111** which is *listening* the `HEAD-NODE`: it can now wait for connections from running `pvserver`'s at the cluster-nodes.
 Finally, we bind it to the so called *wildcard adress* for extern connections.
 
-The last commands can be shortened up with `GatewayPorts clientspecified` [1](http://askubuntu.com/questions/50064/reverse-port-tunnelling) [2](http://unixhelp.ed.ac.uk/CGI/man-cgi?sshd_config+5) in the `HEAD-NODE`'s `/etc/ssh/sshd_config` to:
+The last commands can be shortened up with `GatewayPorts clientspecified` [[1]](http://askubuntu.com/questions/50064/reverse-port-tunnelling) [[2]](http://unixhelp.ed.ac.uk/CGI/man-cgi?sshd_config+5) in the `HEAD-NODE`'s `/etc/ssh/sshd_config` to:
 ```bash
 ssh -p 44334 -R :11111:localhost:11111 <user>@localhost -N
 ```
