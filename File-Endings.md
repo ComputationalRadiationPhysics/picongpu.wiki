@@ -22,3 +22,5 @@ This page provides an overview over the file types that are used in PIConGPU and
 | filter | VampirTrace filter | VampirTrace runtime filter |
 | gnuplot | Gnuplot script | Gnuplot script |
 | sh | Shell script | (Bash) Shell script |
+| bp | ADIOS file | ADIOS simulation output |
+| h5 | HDF5 file | HDF5/libSplash simulation output |
