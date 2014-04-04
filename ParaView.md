@@ -146,7 +146,7 @@ Al right! Now go to **Connect** again, select your Server and start with **Conne
 [[images/connectServerStart.png]]
 
 Now run locally:
-```
+```bash
   # to <HEAD-NODE> loopback:
   ssh -p 44333 -f -R 11112:localhost:11111 <user>@localhost -N
   # make public on <HEAD-NODE>
@@ -154,3 +154,8 @@ Now run locally:
 ```
 This will forward your **local port 11111** which is *listening* the `HEAD-NODE`: it can now wait for connections from running `pvserver`'s at the cluster-nodes.
 Finally, we bind it to the so called *wildcard adress* for extern connections.
+
+The last commands can be shortened up with `GatewayPorts clientspecified` in the `HEAD-NODE`'s `/etc/ssh/sshd_config` to:
+```bash
+ssh -p 44334 -R :11111:localhost:11111 <user>@localhost -N
+```
