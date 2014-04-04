@@ -10,7 +10,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | FieldEnergy | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
-| Intensity | *what is this?* |
+| [Intensity](PIConGPU-Plugins#wiki-intensity) | *what is this?* |
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
 | ParticleDensity | *missing* |
@@ -246,6 +246,27 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
 
 
+
+
+
+
+
+
+## Intensity
+
+### What does this plugin compute?
+
+
+### How to set it up?
+
+
+### Output
+
+
+### Known Issues
+Currently, the output file is overwritten after restart.
+Additionally, this plugin does not work with non-regular domains, see [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4a6d8ed0ea4a1bf54f55b4941461c6368df89b1c/src/picongpu/include/plugins/IntensityPlugin.hpp#L235). 
+This will be fixed in a future version. 
 
 
 
