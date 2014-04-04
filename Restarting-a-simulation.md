@@ -8,7 +8,11 @@ PIConGPU supports restarting the simulation run from checkpoints stored on disk.
 
 Checkpoints are special dumps of the simulation data that contain all information required for a restart.
 This may include internal data that is not required/intended for post-processing or analysis.
-To enable checkpoints, add the `--checkpoints <frequency>` flag to the PIConGPU command line, specifying the frequency with which checkpoints should be created.
+To enable checkpoints, add the
+```
+--checkpoints <frequency>
+```
+flag to the PIConGPU command line, specifying the frequency with which checkpoints should be created.
 
 Plugins will receive a special notification for a checkpoint in addition to the standard notification, triggered every `<plugin>.period` steps. Note that some plugins might specify additional parameters for checkpoints which must be set to enable checkpointing for this plugin.
 
@@ -26,3 +30,16 @@ Additional plugin-specific flags are necessary to enable restarts. For HDF5Write
 
 ### Example
 
+This example shows how to set flags to create checkpoints and restarts using the HDF5Writer plugin.
+
+Checkpointing:
+Run a simulation with 8 GPUs for 1024 steps, dumping results every 128 steps and checkpointing every 512 steps. Dumps and checkpoints use the same filename prefix ("simData").
+```
+-d 2 2 2 -g 256 512 256 -s 1024 --hdf5.period 128 --hdf5.file simData --checkpoints 512
+```
+
+Restart:
+Restart with the same GPU and grid configuration from the last checkpoint (1024) using the "simData" fileset and simulate another 1024 steps, up until timestep 2048.
+```
+-d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 --hdf5.restart-file simData
+```
