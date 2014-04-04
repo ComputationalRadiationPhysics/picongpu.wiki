@@ -31,11 +31,15 @@ public:
   void notify(uint32_t currentStep)
   {
     // notification callback for simulation step currentStep
+    // called every notifyFrequency steps
   }
 
   void pluginRegisterHelp(po::options_description& desc)
   {
     // register command line parameters for your plugin
+    desc.add_options()
+      ("myplugin.period", po::value<uint32_t > (&notifyFrequency)->default_value(0),
+       "Enable MyPlugin [for each n-th step]");
   }
 
   void setMappingDescription(MappingDesc *cellDescription)
@@ -43,6 +47,8 @@ public:
   }
 
 private:
+  uint32_t notifyFrequency;
+
   void pluginLoad()
   {
     // called when plugin is loaded, command line flags are available here
