@@ -346,6 +346,46 @@ picongpu [more args]
 --png_e.folder pngElectronsXZ
 ```
 
+Depending on the used pefix, either electron or ion density is drawn. 
+Additionally to that, three field values can be visualized together with the particle density.
+In order to set up the visulzed field values, the `visualization.param` needs to be changed.
+In this file, a variety of other parameters used for the PngModule can be specified. 
+
+The ratio of the image can be set. 
+```c++
+/*scale image before write to file, only scale if value is not 1.0
+ */
+const double scale_image = 1.0;
+
+/*if true image is scaled if cellsize is not quadratic, else no scale*/
+const bool scale_to_cellsize = true;
+```
+In order to scale the image, `scale_to_cellsize`needs to be set tu `true` and `scale_image` needs to specify the x/y ratio of the image. 
+> not shure if  `scale_image` specifies x/y or y/x ratio
+
+There are three field values that can be drawn: `CHANNEL1`, `CHANNEL2` and `CHANNEL3`.
+
+Since an adequate color scaling is essential, there several option the user can choose from. 
+
+```c++
+// normalize EM fields to typical laser or plasma quantities
+//-1: Auto: enable adaptive scaling for each output
+// 1: Laser: typical fields calculated out of the laser amplitude
+// 2: Drift: typical fields caused by a drifting plasma
+// 3: PlWave: typical fields calculated out of the plasma freq.,
+// assuming the wave moves approx. with c
+// 4: Thermal: typical fields calculated out of the electron temperature
+// 5: BlowOut: typical fields, assuming that a LWFA in the blowout
+// regime causes a bubble with radius of approx. the laser's
+// beam waist (use for bubble fields)
+#define EM_FIELD_SCALE_CHANNEL1 -1
+#define EM_FIELD_SCALE_CHANNEL2 -1
+#define EM_FIELD_SCALE_CHANNEL3 -1
+```  
+In the above example, all channels are set to **auto scale**.
+
+
+
 ### Output
 
 
