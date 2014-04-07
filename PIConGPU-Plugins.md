@@ -10,7 +10,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | FieldEnergy | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
-| [Intensity](PIConGPU-Plugins#wiki-intensity) | *what is this?* |
+| [Intensity](PIConGPU-Plugins#wiki-intensity) | maximum and integrated electric field along the y-direction |
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
 | ParticleDensity | *missing* |
