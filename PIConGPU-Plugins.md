@@ -726,7 +726,7 @@ Depending on the comand line options used, there are different output files.
 
 **Analysing tools**
 
-In `picongp/src/tools/bin, there are tools to analyse the radiation data after the simulation.
+In `picongp/src/tools/bin`, there are tools to analyse the radiation data after the simulation.
 
 | Tool | Description |
 |------|-------------|
