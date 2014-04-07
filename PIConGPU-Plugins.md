@@ -449,7 +449,7 @@ In the above example, this feature is used for `preChannel3`.
 
 **Defining coloring schemes in** `visColorScales.param` 
 
-There are several predifined color schemes avaialable:
+There are several predifined color schemes available:
 
 - none (do not draw anything)
 - gray
