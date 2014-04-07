@@ -479,8 +479,8 @@ But the user can also specify his or her own color scheme by defining a namespac
  * Then, the actual values are added with the correct color (myChannel) and opacity. */ 
                 img = img 
                       - opacity * float3_X( myChannel.x() * img.x(),
-                                               myChannel.y() * img.y(),
-                                               myChannel.z() * img.z() )
+                                            myChannel.y() * img.y(),
+                                            myChannel.z() * img.z() )
                       + myChannel * value * opacity;
             }
         }
