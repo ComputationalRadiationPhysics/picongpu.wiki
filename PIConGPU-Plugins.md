@@ -15,7 +15,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
 | ParticleDensity | *missing* |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
-| PngModule | pictures of 2D slices |
+| [PngModule](PIConGPU-Plugins#wiki-pngmodule) | pictures of 2D slices |
 | PositionsParticles | *missing* |
 | [Radiation](PIConGPU-Plugins#wiki-radiation) | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
@@ -302,6 +302,23 @@ This will be fixed in a future version.
 
 
 
+
+
+
+
+
+## PngModule
+
+### What does this plugin compute?
+This plugin generates **images in the png format** for slices through the simulated volume.
+It is a very rudimental and useful tool to get a first impression on what happens in the simulation and to verify that the parameter set choosen leads to  the desired physics. 
+> In the near future, this plugin might be replaced by the *insituvolvis* live and interactive 3D visualization. 
+
+
+### How to set it up?
+
+
+### Output
 
 
 
