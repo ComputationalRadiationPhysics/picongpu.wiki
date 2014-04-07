@@ -256,7 +256,10 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 
 ### What does this plugin compute?
 The maximum amplitude of the electric field for each cell in y-cell-position in **V/m** and the integrated amplitude of the electric field (integrated over the entirer x- and z-extent of the simulated volume and given for each y-cell-position).
+
 > There might be an error in the units of the integrated output.
+
+> A renaming of this plugin would be very useful in order to understand its purpose more intuitively. 
 
 
 ### How to set it up?
@@ -311,12 +314,37 @@ This will be fixed in a future version.
 
 ### What does this plugin compute?
 This plugin generates **images in the png format** for slices through the simulated volume.
+It allows to draw either **ion or electron density** togeter with electric, magnetic and/or current field values. The exact field values, their coloring und their normalization can be set using `*.param` files.
 It is a very rudimental and useful tool to get a first impression on what happens in the simulation and to verify that the parameter set choosen leads to  the desired physics. 
 > In the near future, this plugin might be replaced by the *insituvolvis* live and interactive 3D visualization. 
 
 
 ### How to set it up?
+For **electrons** the following table describes the command line arguments used for the visualization. 
+For ions the `--png_e.`has to be replaced with `--png_i.`. 
+Next to the command line arguments, the two param files ` visualization.param` and `visColorScales.param` are used to specify the desired output.
 
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--png_e.period` | This flag requires an integer value that specifies at what periodicity the png pictures should be created. E.g. setting `--png_e.period 100` generates images for the *0th, 100th, 200th, ...* time step. There is no default. If flags are not set, no pngs are created. |
+| `--png_e.axis` | Set 2D slice through 3D volume that will be drawn. Combine two of the three diemsion `x`, `y`and `z`, the define a slice. E.g. setting `--png_e.axis yz` draws both the y and z dimesion and performes a slice in x-direction. |
+| `--png_e.slicePoint` | Specifies at what ratio of the totel depth of the remaining dimenson, the slice should be performed. The value given shoulf lie between `0.0`and `1.0`.  |
+| `--png_e.folder` | Name of the folder, where all pngs for the above setup should be stored. |
+
+These flags use `boost::program_options`'s `multitoken()`. Therefore, **several setups** can be specified e.g. to draw different slices. 
+The order of the flags is imporant in this case.
+E.g. in the following example, two diffent slices are visualized and stored in different directories:
+```bash
+picongpu [more args]
+--png_e.period 100  # first 
+--png_e.axis xy
+--png_e.slicePoint 0.5
+--png_e.folder pngElectronsXY
+--png_e.period 100   # second
+--png_e.axis xz
+--png_e.slicePoint 0.5
+--png_e.folder pngElectronsXZ
+```
 
 ### Output
 
