@@ -321,7 +321,7 @@ It is a very rudimental and useful tool to get a first impression on what happen
 
 ### How to set it up?
 
-** Command line arguments **
+**Command line arguments**
 
 For **electrons** the following table describes the command line arguments used for the visualization. 
 For ions the `--png_e.`has to be replaced with `--png_i.`. 
@@ -350,7 +350,7 @@ picongpu [more args]
 ```
 
 
-** Specifing the field values using ** `visualization.param` 
+**Specifing the field values using** `visualization.param` 
 
 Depending on the used pefix in the command line flags, electron and/or ion density is drawn. 
 Additionally to that, three field values can be visualized together with the particle density.
@@ -447,7 +447,7 @@ Only positiv values are drawn. Negative values are clipped to zero.
 In the above example, this feature is used for `preChannel3`. 
 
 
-** Defining coloring schemes in ** `visColorScales.param` 
+**Defining coloring schemes in** `visColorScales.param` 
 
 There are several predifined color schemes avaialable:
 
