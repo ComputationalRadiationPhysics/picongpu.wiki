@@ -383,7 +383,62 @@ Since an adequate color scaling is essential, there several option the user can 
 #define EM_FIELD_SCALE_CHANNEL3 -1
 ```  
 In the above example, all channels are set to **auto scale**.
+**Be careful**, when using other narmalizations than auto scale, because depending on your set up, the normalization might fail due to parameters not set by PIConGPU. *Use the other normalization options only in case of the specified scenarios or if you know, how the scaling is computed. *
 
+
+You can also add opacity to the particle density and the three field values:
+```c++
+// multiply highest undisturbed particle density with factor
+const float_X preParticleDens_opacity = 0.25;
+const float_X preChannel1_opacity = 1.0;
+const float_X preChannel2_opacity = 1.0;
+const float_X preChannel3_opacity = 1.0;
+```
+
+and add different coloring:
+```c++
+// specify color scales for each channel
+namespace preParticleDensCol = colorScales::red;  /* draw density in red */
+namespace preChannel1Col = colorScales::blue;     /* draw channel 1 in blue */
+namespace preChannel2Col = colorScales::green;    /* draw channel 2 in green */
+namespace preChannel3Col = colorScales::none;     /* do not draw channel 3 */
+```
+
+The colors available are defined in `visColorScales.param` and their usage is described below. 
+If `colorScales::none`is used, the channel is not drawn.
+
+
+In order to specify what the three channels represent, three functions can be defined in ``. 
+The define the values computed for the png visualization.
+The data structures used are those available in PIConGPU. 
+
+```c++
+/* png preview and liveview settings for each channel */
+DINLINE float_X preChannel1(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+{
+    /* Channel1 
+     * computes the absolute value of the electric current */
+    return math::abs2(field_J);
+}
+
+DINLINE float_X preChannel2(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+{
+    /* Channel2 
+     * computes the square of the x-component of the electric field */
+    return field_E.x() * field_E.x();
+}
+
+DINLINE float_X preChannel3(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+{
+    /* Channel3
+     * computes the negative values of the y-component of the electric field
+     * positiv field_E.y() return as negative values and are NOT drawn */
+    return -float_X(1.0) * field_E.y();
+}
+```
+
+Only positiv values are drawn. Negative values are clipped to zero. 
+In the above example, this feature is used for `preChannel3`. 
 
 
 ### Output
