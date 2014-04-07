@@ -49,3 +49,5 @@ Additional tools are:
   - **[HDFView](http://www.hdfgroup.org/products/java/hdf-java-html/hdfview/)** is a Java application that allows to inspect HDF5 files in a graphical user interface.
 
   - **splash2txt** comes with PIConGPU and uses libSplash to convert PIConGPU output files to ASCII text. It can be used when simple text conversion is necessary but does not allow scalable analysis for very large datasets.
+
+  - **H5py** is a python module allowing access to hdf5 files. May also not be suited for very large datasets.
