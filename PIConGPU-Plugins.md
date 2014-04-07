@@ -320,6 +320,9 @@ It is a very rudimental and useful tool to get a first impression on what happen
 
 
 ### How to set it up?
+
+**Command line arguments**
+
 For **electrons** the following table describes the command line arguments used for the visualization. 
 For ions the `--png_e.`has to be replaced with `--png_i.`. 
 Next to the command line arguments, the two param files ` visualization.param` and `visColorScales.param` are used to specify the desired output.
@@ -346,7 +349,10 @@ picongpu [more args]
 --png_e.folder pngElectronsXZ
 ```
 
-Depending on the used pefix, either electron or ion density is drawn. 
+
+** Specifing the field values using `visualization.param` **
+
+Depending on the used pefix in the command line flags, electron and/or ion density is drawn. 
 Additionally to that, three field values can be visualized together with the particle density.
 In order to set up the visulzed field values, the `visualization.param` needs to be changed.
 In this file, a variety of other parameters used for the PngModule can be specified. 
@@ -417,7 +423,7 @@ The data structures used are those available in PIConGPU.
 DINLINE float_X preChannel1(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
 {
     /* Channel1 
-     * computes the absolute value of the electric current */
+     * computes the absolute value squared of the electric current */
     return math::abs2(field_J);
 }
 
@@ -441,7 +447,66 @@ Only positiv values are drawn. Negative values are clipped to zero.
 In the above example, this feature is used for `preChannel3`. 
 
 
+** Defining coloring schemes in `visColorScales.param` **
+
+There are several predifined color schemes avaialable:
+
+- none (do not draw anything)
+- gray
+- grayInv
+- red
+- green
+- blue
+
+But the user can also specify his or her own color scheme by defining a namespace with the color name that provides an `addRGP`function:
+
+```c++
+        namespace NameOfColor /* name needs to be unique */
+        {
+            HDINLINE void addRGB( float3_X& img, /* the already existing image */
+                                  const float_X value, /* the value to draw */
+                                  const float_X opacity ) /* the opacity specified */
+            {
+                /* myChannel specifies the color in RGP values (RedGreenBlue) with
+                 * each value ranging from 0.0 to 1.0 .
+                 * In this example, the color yellow (RGP=1,1,0) is used. */
+                const float3_X myChannel( 1.0, 1.0, 0.0 );
+
+/* here, the previously calculated image (in case, other channels have already 
+ * contributed to the png) is changed.
+ * First of all, the total image intensity is reduced by the opacity of this
+ * channel, but only in the color channels specified by this color "NameOfColor".
+ * Then, the actual values are added with the correct color (myChannel) and opacity. */ 
+                img = img 
+                      - opacity * float3_X( myChannel.x() * img.x(),
+                                               myChannel.y() * img.y(),
+                                               myChannel.z() * img.z() )
+                      + myChannel * value * opacity;
+            }
+        }
+```
+For most cases, using the predefined colors should be enough.
+
+
 ### Output
+The ouput of this plugin are pngs stored in the directories specified by `--png_e.folder` or `--png_i.folder`.
+There can be as many of these folders as the user wants.
+The pngs follow a naming convention:
+```c++
+PngImageElectrons_yx_0.5_002000.png
+``` 
+First, either `PngImageElectrons` or `PngImageIons` specify the particle type. 
+Following the underscore, the drawn dimensions are given.
+Then the slice ratio, specified by `--png_e.slicePoint`or `--png_i.slicePoint`, is stated in the file name.
+The last part of the file name is a 6 digit number, specifing the simulation time step, at which the picture was created. 
+This naming convention allows to put all pngs in one directory and still be able to identify them correctly. 
+
+
+
+
+
+
+
 
 
 
