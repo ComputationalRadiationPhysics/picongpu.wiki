@@ -458,7 +458,7 @@ There are several predifined color schemes available:
 - green
 - blue
 
-But the user can also specify his or her own color scheme by defining a namespace with the color name that provides an `addRGP`function:
+But the user can also specify his or her own color scheme by defining a namespace with the color name that provides an `addRGB`function:
 
 ```c++
         namespace NameOfColor /* name needs to be unique */
@@ -467,9 +467,9 @@ But the user can also specify his or her own color scheme by defining a namespac
                                   const float_X value, /* the value to draw */
                                   const float_X opacity ) /* the opacity specified */
             {
-                /* myChannel specifies the color in RGP values (RedGreenBlue) with
+                /* myChannel specifies the color in RGB values (RedGreenBlue) with
                  * each value ranging from 0.0 to 1.0 .
-                 * In this example, the color yellow (RGP=1,1,0) is used. */
+                 * In this example, the color yellow (RGB=1,1,0) is used. */
                 const float3_X myChannel( 1.0, 1.0, 0.0 );
 
 /* here, the previously calculated image (in case, other channels have already 
