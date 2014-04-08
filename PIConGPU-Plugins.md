@@ -808,7 +808,7 @@ In `picongp/src/tools/bin`, there are tools to analyse the radiation data after 
 
 ### Known Issues
 Currently, the radiation plugin does not support 2D simulations. 
-This should be fixed with issue #289
+This should be fixed with [issue #289](https://github.com/ComputationalRadiationPhysics/picongpu/issues/289)
 
 
 ### References
