@@ -566,8 +566,8 @@ The particle data is then stored in `trajectory.dat`.
 
 
 ### Warning
-This plugin only works correctly if a single particle simulated.
-If more than one particle is simulated, the printed output becomes random, because only the information of one particle is printed.
+This plugin only works correctly if a single particle is simulated.
+If more than one particle is simulated, the output becomes random, because only the information of one particle is printed.
 > Perhaps, with the introduction of more particle species, this plugin might be upgraded to work with multiple particles.
 
 
