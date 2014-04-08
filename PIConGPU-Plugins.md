@@ -516,7 +516,7 @@ This naming convention allows to put all pngs in one directory and still be able
 
 
 
-## PositionParticles
+## PositionsParticles
 
 ### What does this plugin compute?
 This plugin prints out the position of one particle simulated with *PIConGPU*.
