@@ -571,6 +571,9 @@ If more than one particle is simulated, the output becomes random, because only 
 > Perhaps, with the introduction of more particle species, this plugin might be upgraded to work with multiple particles.
 
 
+### Known Issues
+Currently, both `output` and `stdout`are overwritten at restart. 
+All data from the plugin is lost, if these file are not backuped manually.
 
 
 
@@ -802,6 +805,12 @@ In `picongp/src/tools/bin`, there are tools to analyse the radiation data after 
 | `radiationSyntheticDetector` | Reads *ASCII* radiation data and statistically analysis the spectra for a user specified region of observation angles and frequencies. This is a python script that has its own help. Run `radiationSyntheticDetector --help`for more informations. |
 | *smooth.py* | Python module needed by `plotRadiation`. |
 
+
+### Known Issues
+Currently, the radiation plugin does not support 2D simulations. 
+This should be fixed with issue #289
+
+
 ### References
 - [Electromagnetic Radiation from Relativistic Electrons as Characteristic Signature of their Dynamics](http://www.hzdr.de/db/Cms?pOid=38997) <br>
   Diploma thesis on the radiation plugin
@@ -857,3 +866,7 @@ grep SumCurrents stdout > totalCurrent.dat
 ```
 
 The plugin data is then stored in `totalCurrent.dat`.
+
+### Known Issues
+Currently, both `output` and `stdout`are overwritten at restart. 
+All data from the plugin is lost, if these file are not backuped manually. 
