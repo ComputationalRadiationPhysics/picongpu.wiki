@@ -13,7 +13,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [Intensity](PIConGPU-Plugins#wiki-intensity) | maximum and integrated electric field along the y-direction |
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
-| ParticleDensity | *missing* |
+| ParticleDensity | @Heikman |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | [PngModule](PIConGPU-Plugins#wiki-pngmodule) | pictures of 2D slices |
 | PositionsParticles | *missing* |
