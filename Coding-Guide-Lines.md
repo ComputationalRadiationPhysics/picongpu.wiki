@@ -2,6 +2,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-docu
 
 **Help improving these guide lines!**
 
+- Add **file name** conventions (`camelCase`, no `_`, small/big, ...)
 - Add something template meta programming specifig: public typedefs like `ValueType` and `type` (boost resultOf)
   - `ValueType` is a public typedef for internal storage types (e.g. a single element of a field)
   - type traits should either define a `::result` or `::type` (the literature is not very unified in that)
