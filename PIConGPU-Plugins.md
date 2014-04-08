@@ -16,7 +16,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ParticleDensity | @Heikman |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | [PngModule](PIConGPU-Plugins#wiki-pngmodule) | pictures of 2D slices |
-| PositionsParticles | *missing* |
+| [PositionsParticles](PIConGPU-Plugins#wiki-positionsparticles) | save trajectory of a single particle |
 | [Radiation](PIConGPU-Plugins#wiki-radiation) | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
@@ -502,6 +502,30 @@ The last part of the file name is a 6 digit number, specifing the simulation tim
 This naming convention allows to put all pngs in one directory and still be able to identify them correctly. 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## PositionParticles
+
+### What does this plugin compute?
+This plugin prints out the position of one particle simulated with *PIConGPU*.
+**It only works with one particle.**
+
+
+### How to set it up?
+
+### Output
 
 
 
