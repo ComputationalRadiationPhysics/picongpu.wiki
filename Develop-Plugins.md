@@ -11,7 +11,7 @@ Plugins in PIConGPU are based on the plugin management system of the underlying 
 All user-plugins should be created as new classes in the `$PICSRC/src/picongpu/plugins/` directory.
 Assuming that your new plugin will be named `MyPlugin` create the following file `MyPlugin.hpp`:
 
-```
+```c++
 #pragma once
 
 #include "plugins/ILightweightPlugin"
@@ -25,7 +25,7 @@ class MyPlugin : public ILightweightPlugin
 public:
   MyPlugin()
   {
-    // register our plugin during creation
+    /* register our plugin during creation */
     Environment<>::get().PluginConnector().registerPlugin(this);
   }
 
@@ -36,13 +36,13 @@ public:
 
   void notify(uint32_t currentStep)
   {
-    // notification callback for simulation step currentStep
-    // called every notifyFrequency steps
+    /* notification callback for simulation step currentStep
+     * called every notifyFrequency steps */
   }
 
   void pluginRegisterHelp(po::options_description& desc)
   {
-    // register command line parameters for your plugin
+    /* register command line parameters for your plugin */
     desc.add_options()
       ("myplugin.period", po::value<uint32_t > (&notifyFrequency)->default_value(0),
        "Enable MyPlugin [for each n-th step]");
@@ -57,14 +57,14 @@ private:
 
   void pluginLoad()
   {
-    // called when plugin is loaded, command line flags are available here
-    // set notification frequency for our plugin at the PluginConnector
+    /* called when plugin is loaded, command line flags are available here
+     * set notification frequency for our plugin at the PluginConnector */
     Environment<>::get().PluginConnector().setNotificationFrequency(this, notifyFrequency);
   }
 
   void pluginUnload()
   {
-    // called when plugin is unloaded, cleanup here
+    /* called when plugin is unloaded, cleanup here */
   }
 };
 }
@@ -105,14 +105,14 @@ public:
   ...
   void restart(uint32_t restartStep)
   {
-    // restart from a checkpoint here
-    // will be called only once per simulation and before notify()
+    /* restart from a checkpoint here
+     * will be called only once per simulation and before notify() */
   }
 
   void checkpoint(uint32_t currentStep)
   {
-    // create a persistent checkpoint here
-    // will be called before notify() if both will be called for the same timestep
+    /* create a persistent checkpoint here
+     * will be called before notify() if both will be called for the same timestep */
   }
   ...
 }
