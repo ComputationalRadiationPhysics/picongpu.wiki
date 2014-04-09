@@ -72,7 +72,7 @@ private:
 ```
 
 Then, we just need to add an instance of the plugin to `$PICSRC/src/picongpu/plugins/PluginController.hpp`:
-```
+```c++
 #include "plugins/MyPlugin.hpp"
 ...
 /**
@@ -96,7 +96,7 @@ PIConGPU features a [[checkpointing/restart mechanism|Restarting-a-simulation]] 
 
 To enable this mechanism for your plugin, we need to inherit from `ISimulationPlugin` instead of `ILightweightPlugin`. Given that you have the class `MyPlugin` from the above example, the following changes are necessary:
 
-```
+```c++
 #include "plugins/ISimulationPlugin"
 
 class MyPlugin : public ISimulationPlugin
