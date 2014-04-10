@@ -1,0 +1,19 @@
+You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-documentation]] > Debugging
+
+***
+
+This page collects some useful hints about how to debug a hybrid (CUDA + device) parallel (MPI) application.
+
+### MPI + Valgrind
+
+Use the [OpenMPI supressions list](https://www.open-mpi.org/faq/?category=debugging#valgrind_clean)
+```bash
+mpiexec ... valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp picongpu ...
+```
+
+### MPI + GDB
+
+Trigger start and back trace afterwards:
+```bash
+mpiexec ... gdb -ex r -ex tb --args ...
+```
