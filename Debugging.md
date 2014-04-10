@@ -17,3 +17,7 @@ Trigger start and back trace afterwards:
 ```bash
 mpiexec ... gdb -ex r -ex tb --args ...
 ```
+
+### CUDA + Valgrind
+
+Check this [thread](https://devtalk.nvidia.com/default/topic/404607/valgrind-3-4-suppressions-a-little-howto/)
