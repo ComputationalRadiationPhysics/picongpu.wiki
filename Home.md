@@ -18,6 +18,7 @@ _Feel free to help improving this wiki!_
 * Code Review: See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
 * [[PIConGPU domain definitions|PIConGPU domain definitions]]
 * Configure your IDE/Editor
+* [[Debugging|Debugging]]
 
 ## Maintainer Documentation
 
