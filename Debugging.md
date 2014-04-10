@@ -15,8 +15,9 @@ mpiexec ... valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.sup
 
 Trigger start and back trace afterwards:
 ```bash
-mpiexec ... gdb -ex r -ex tb --args ...
+mpiexec ... gdb -ex r -ex tb --args picongpu ...
 ```
+(might need X11 and `xterm -e` before the gdb call?)
 
 ### CUDA + Valgrind
 
