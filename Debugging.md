@@ -20,4 +20,4 @@ mpiexec ... gdb -ex r -ex tb --args ...
 
 ### CUDA + Valgrind
 
-Check this [thread](https://devtalk.nvidia.com/default/topic/404607/valgrind-3-4-suppressions-a-little-howto/)
+Check this [thread](https://devtalk.nvidia.com/default/topic/404607/valgrind-3-4-suppressions-a-little-howto/) (cuda 2.0) and [cudagrind](http://www.hlrs.de/organization/av/spmt/research/cudagrind/)
