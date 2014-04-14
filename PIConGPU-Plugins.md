@@ -1,5 +1,7 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > PIConGPU Plugins
 
+***
+
 | Plugin name | short description |
 | ------------ | ----------------- |
 | [[ADIOS|Plugin: ADIOS]] | stores simulation data as ADIOS files |
@@ -17,7 +19,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | [[Phase Space|Plugin: Phase Space]] | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
-| [[PositionsParticles|Plugin: PositionsParticles]] | save trajectory, momentum, ... of a single particle |
+| [[PositionsParticles|Plugin: PositionsParticles]] | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
 | [[Radiation|Plugin: Radiation]] | compute emitted electromagnetic spectra |
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
