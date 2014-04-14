@@ -7,7 +7,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[CountParticles|Plugin: CountParticles]] | count macro particles |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
-| FieldEnergy | *missing* @Heikman |
+| [[FieldEnergy|Plugin: FieldEnergy]] | *missing* @Heikman |
 | [HDF5](PIConGPU-Plugins#wiki-hdf5) | stores simulation data as libSplash-flavoured HDF5 files | 
 | [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
 | [Intensity](PIConGPU-Plugins#wiki-intensity) | maximum and integrated electric field along the y-direction |
