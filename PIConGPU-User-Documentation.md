@@ -8,6 +8,6 @@ Hence, interfaces can not be expected be be stable nor is their documentation co
 1. [[Starting a simulation|Starting-a-simulation]]
 2. [[Configure an example|Configure-an-example]]
 3. [[Particle Attributes|Particle-attributes]]
-4. [[Plugins|Plugins]]
+4. Plugins: [[Introduction|Plugins]] and full [[Plugin List|PIConGPU-Plugins]]
 5. [[Post-Processing and Visualization|Post-Processing-and-visualization]]
 6. [[Restarting a simulation|Restarting-a-simulation]]
