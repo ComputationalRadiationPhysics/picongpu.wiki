@@ -12,7 +12,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[Insituvolvis|Plugin: Insituvolvis]] | 3D live visualisation |
 | [[Intensity|Plugin: Intensity]] | maximum and integrated electric field along the y-direction |
 | LineSliceFields | *missing* |
-| [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
+| [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
 | ParticleDensity | @Heikman |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
 | [PngModule](PIConGPU-Plugins#wiki-pngmodule) | pictures of 2D slices |
@@ -33,14 +33,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 
-## LiveViewModule 
-
-### What does this plugin compute?
-2D slices of the simulation that can be viewed live using a client program
-*more information will follow soon.*
-
-### How to set it up?
-*will come soon*
 
 
 
