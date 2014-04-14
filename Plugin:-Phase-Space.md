@@ -6,7 +6,38 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 This plugin creates a 2D phase space image for a user-given spatial and momentum coordinate.
 
+## How to set it up
+
+Example for *y-pz* phase space (`.cfg file makro):
+```bash
+# Calculate a 2D phase space
+# - momentum range in m_e c
+TGB_ePSypz="--ps_e.period 10 --ps_e.space y --ps_e.momentum pz --ps_e.min -1.0 --ps_e.max 1.0"
+```
+
+The distinct options are (`ps_e` for electrons, `ps_i` for ions):
+| Option | Usage |
+| ------------ | ----------------- |
+|`--ps_e.period <N>` | calculate each N steps |
+| `--ps_e.space <x|y|z>` | spatial coordinate of the 2D phase space |
+| `--ps_e.momentum <px|py|pz>` | momentum coordinate of the 2D phase space |
+| `--ps_e.min <ValL>` | minimum of the momentum range in `m_species c` |
+| `--ps_e.max <ValR>` | maximum of the momentum range in `m_species c` |
+
+
 ***
+
+## Dependencies:
+
+- output in parallel libSplash format, see [[HDF5|Plugin: HDF5]]
+
+## Known Limitations
+
+-  works only in PIConGPU 3D right now
+- only one range per selected space-momentum-pair possible right now (naming collisions)
+- charge deposition uses the counter shape for now (would need one more write to neighbours to get it correct to the shape)
+- the user has to define the momentum range in advance
+
 
 ## Development Notes
 
