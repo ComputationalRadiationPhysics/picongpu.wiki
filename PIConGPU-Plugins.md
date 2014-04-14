@@ -9,7 +9,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[FieldEnergy|Plugin: FieldEnergy]] | *missing* @Heikman |
 | [[HDF5|Plugin: HDF5]] | stores simulation data as libSplash-flavoured HDF5 files | 
-| [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
+| [[Insituvolvis|Plugin: Insituvolvis]] | 3D live visualisation |
 | [Intensity](PIConGPU-Plugins#wiki-intensity) | maximum and integrated electric field along the y-direction |
 | LineSliceFields | *missing* |
 | [LiveViewModule](PIConGPU-Plugins#wiki-liveviewmodule) | png based 2D live output |
@@ -22,35 +22,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | SliceFieldPrinterMulti | *missing* |
 | [SumCurrents](PIConGPU-Plugins#wiki-sumcurrents) | compute the total current summed over all cells |
 | TotalDivJ | *missing* @Heikman (will be deleted) |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Insituvolvis
-
-### What does this plugin compute?
-3D Live visualization.
->currently not in the public omain of PIConGPU - will be added soon.
-*more information will follow soon.*
-
-### How to set it up?
-*will come soon*
-
-### References
-- [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
-
-
 
 
 
