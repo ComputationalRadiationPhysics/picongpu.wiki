@@ -8,7 +8,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[FieldEnergy|Plugin: FieldEnergy]] | *missing* @Heikman |
-| [[HDF5|Plugin: HDF5] | stores simulation data as libSplash-flavoured HDF5 files | 
+| [[HDF5|Plugin: HDF5]] | stores simulation data as libSplash-flavoured HDF5 files | 
 | [Insituvolvis](PIConGPU-Plugins#wiki-insituvolvis) | 3D live visualisation |
 | [Intensity](PIConGPU-Plugins#wiki-intensity) | maximum and integrated electric field along the y-direction |
 | LineSliceFields | *missing* |
