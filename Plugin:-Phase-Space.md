@@ -16,13 +16,14 @@ TGB_ePSypz="--ps_e.period 10 --ps_e.space y --ps_e.momentum pz --ps_e.min -1.0 -
 ```
 
 The distinct options are (`ps_e` for electrons, `ps_i` for ions):
-| Option | Usage |
-| ------------ | ----------------- |
-|`--ps_e.period <N>` | calculate each N steps |
-| `--ps_e.space <x|y|z>` | spatial coordinate of the 2D phase space |
-| `--ps_e.momentum <px|py|pz>` | momentum coordinate of the 2D phase space |
-| `--ps_e.min <ValL>` | minimum of the momentum range in `m_species c` |
-| `--ps_e.max <ValR>` | maximum of the momentum range in `m_species c` |
+
+| Option       | Usage                                                     |
+| ---------------------------- | ----------------------------------------- |
+| `--ps_e.period <N>`          | calculate each N steps                    |
+| `--ps_e.space <x/y/z>`       | spatial coordinate of the 2D phase space  |
+| `--ps_e.momentum <px/py/pz>` | momentum coordinate of the 2D phase space |
+| `--ps_e.min <ValL>` | minimum of the momentum range in `m_species c`     |
+| `--ps_e.max <ValR>` | maximum of the momentum range in `m_species c`     |
 
 
 ***
