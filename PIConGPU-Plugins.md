@@ -11,7 +11,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[HDF5|Plugin: HDF5]] | stores simulation data as libSplash-flavoured HDF5 files | 
 | [[Insituvolvis|Plugin: Insituvolvis]] | 3D live visualisation |
 | [[Intensity|Plugin: Intensity]] | maximum and integrated electric field along the y-direction |
-| LineSliceFields | *missing* |
+| [[LineSliceFields|Plugin: LineSliceFields]] | *missing* |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
 | ParticleDensity | @Heikman |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
