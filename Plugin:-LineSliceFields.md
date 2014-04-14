@@ -1,5 +1,7 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > LineSliceFields
 
+***
+
 ### What does this plugin compute?
 This plugin reads out the **electric field** along the y-dimension in the middle of the x- andz-extend of the simulated volume.
 This is e.g. useful to check the electric field of new laser implementations. 
