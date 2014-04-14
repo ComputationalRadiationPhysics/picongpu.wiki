@@ -15,6 +15,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
 | ParticleDensity | @Heikman |
 | ParticleSpectrum | *same as BinEnergyParticles - remove?* @Heikman |
+| [[Phase Space|Plugin: Phase Space]] | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]] | save trajectory, momentum, ... of a single particle |
 | [[Radiation|Plugin: Radiation]] | compute emitted electromagnetic spectra |
