@@ -4,7 +4,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ------------ | ----------------- |
 | [ADIOS](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Plugin:-ADIOS) | stores simulation data as ADIOS files |
 | [BinEnergyParticles](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Plugin:-BinEnergyParticles) | energy histograms for electrons and ions |
-| [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
+| [[CountParticles|Plugin: CountParticles]] | count macro particles |
 | [EnergyFields](PIConGPU-Plugins#wiki-energyfields) | electromagnetic field energy per time step |
 | [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | kinetic and total energies summed over all electrons and/or ions |
 | FieldEnergy | *missing* @Heikman |
@@ -29,29 +29,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 
-
-## CountParticles
-
-### What does this plugin compute?
-This plugin counts the total number of *macro particles associated with electrons* and writes them to a file for specified time steps. 
-It is used mainly for debugging purposes. 
-Only in case of constant particle density, where each macro particle describes the same number of real particles (weighting), conclusions on the plasma density can be drawn.
-
-### How to set it up?
-The *CountParticles* plugin is always complied for electron-like macro particles.
-By specifying the perodicity of the output using the comand line argument `--elec_cnt.period` with picongpu, the plugin is enabled.
-Setting `--elec_cnt.period 100` adds the number of all electron like macro particles to the file `ElectronsCount.dat` for every 100th time step of the simulation.
-
-
-### Output
-In the output file `ElectronsCount.dat`, there are three columns.
-The first is the integer number of the time step.
-The second is the number of macro particles as integer - useful for exact counts.
-And the third is the number of macro particles in scintific floating point notation - provides better human readability.
-
-### Known Issues
-
-Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
 
 
 
