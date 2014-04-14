@@ -4,7 +4,7 @@ This section will show you how to write your own plugins for PIConGPU.
 However, you should be familiar with [[how to use plugins|PIConGPU-User-Documentation#Plugins]] in PIConGPU, first.
 Last but not least, make sure the plugin you want to create does not [[already exist|PIConGPU-Plugins]].
 
-Plugins in PIConGPU are based on the plugin management system of the underlying libPMacc. Hence, all plugins are ultimately derived from `PMacc::IPlugin`. libPMacc defines a registration/notification interface. Registered plugins can specify the frequency with which the want to get notified on simulation progress (iterations). Additionally, the `IPlugin` interface defines methods that enable program-wide checkpoints required for restarting the simulation.
+Plugins in PIConGPU are based on the plugin management system of the underlying libPMacc. Hence, all plugins are ultimately derived from `PMacc::IPlugin`. libPMacc defines a registration/notification interface. Registered plugins can specify the period with which the want to get notified on simulation progress (iterations). Additionally, the `IPlugin` interface defines methods that enable program-wide checkpoints required for restarting the simulation.
 
 ### Developing a lightweight plugin
 
@@ -37,14 +37,14 @@ public:
   void notify(uint32_t currentStep)
   {
     /* notification callback for simulation step currentStep
-     * called every notifyFrequency steps */
+     * called every notifyPeriod steps */
   }
 
   void pluginRegisterHelp(po::options_description& desc)
   {
     /* register command line parameters for your plugin */
     desc.add_options()
-      ("myplugin.period", po::value<uint32_t > (&notifyFrequency)->default_value(0),
+      ("myplugin.period", po::value<uint32_t > (&notifyPeriod)->default_value(0),
        "Enable MyPlugin [for each n-th step]");
   }
 
@@ -53,13 +53,13 @@ public:
   }
 
 private:
-  uint32_t notifyFrequency;
+  uint32_t notifyPeriod;
 
   void pluginLoad()
   {
     /* called when plugin is loaded, command line flags are available here
-     * set notification frequency for our plugin at the PluginConnector */
-    Environment<>::get().PluginConnector().setNotificationFrequency(this, notifyFrequency);
+     * set notification period for our plugin at the PluginConnector */
+    Environment<>::get().PluginConnector().setNotificationPeriod(this, notifyPeriod);
   }
 
   void pluginUnload()
