@@ -1,6 +1,5 @@
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > Radiation
 
-
-## Radiation 
 
 ### What does this plugin compute?
 The spectrally resolved far field radiation of charged macro particles (usually only electrons).
