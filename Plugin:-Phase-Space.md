@@ -8,7 +8,7 @@ This plugin creates a 2D phase space image for a user-given spatial and momentum
 
 ## How to set it up
 
-Example for *y-pz* phase space (`.cfg file makro):
+Example for *y-pz* phase space for the *electron* species (`.cfg` file makro):
 ```bash
 # Calculate a 2D phase space
 # - momentum range in m_e c
@@ -25,7 +25,6 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 | `--ps_e.min <ValL>` | minimum of the momentum range in `m_species c`     |
 | `--ps_e.max <ValR>` | maximum of the momentum range in `m_species c`     |
 
-
 ***
 
 ## Dependencies:
@@ -38,7 +37,7 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 - only one range per selected space-momentum-pair possible right now (naming collisions)
 - charge deposition uses the counter shape for now (would need one more write to neighbours to get it correct to the shape)
 - the user has to define the momentum range in advance
-
+- the resolution is fixed to `1024 bins` in momentum and the number of cells in the selected spatial dimension
 
 ## Development Notes
 
