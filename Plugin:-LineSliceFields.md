@@ -2,6 +2,8 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ### What does this plugin compute?
 This plugin reads out the **electric field** along the y-dimension in the middle of the x- andz-extend of the simulated volume.
+This is e.g. useful to check the electric field of new laser implementations. 
+
 The cells selected are definded by:
 ```c++
 if ((globalCell.x() == globalNrOfCells.x() / 2))
