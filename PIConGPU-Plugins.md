@@ -3,7 +3,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | Plugin name | short description |
 | ------------ | ----------------- |
 | [ADIOS](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Plugin:-ADIOS) | stores simulation data as ADIOS files |
-| [BinEnergyParticles](PIConGPU-Plugins#wiki-binenergyparticles) | energy histograms for electrons and ions |
+| [BinEnergyParticles](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Plugin:-BinEnergyParticles) | energy histograms for electrons and ions |
 | [CountParticles](PIConGPU-Plugins#wiki-countparticles) | count macro particles |
 | [EnergyFields](PIConGPU-Plugins#wiki-energyfields) | electromagnetic field energy per time step |
 | [EnergyParticles](PIConGPU-Plugins#wiki-energyparticles) | kinetic and total energies summed over all electrons and/or ions |
