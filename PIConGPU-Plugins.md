@@ -22,7 +22,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | SliceFieldPrinter | *missing* |
 | SliceFieldPrinterMulti | *missing* |
 | [[SumCurrents|Plugin: SumCurrents]] | compute the total current summed over all cells |
-| TotalDivJ | *missing* @Heikman (will be deleted) |
+| TotalDivJ | *missing* @Heikman ~~(will be deleted)~~ no, its useful -> refactor |
 
 
 
