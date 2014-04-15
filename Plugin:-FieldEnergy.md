@@ -8,3 +8,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 ### Output
 
 ### Known Issues
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
