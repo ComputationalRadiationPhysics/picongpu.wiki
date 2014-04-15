@@ -72,7 +72,7 @@ In order to set up PIConGPU for the insitu 3D live visualization, the following 
 
 If the insituvolvis plugin is active and the server/client are running, PIConGPU will stop at the 0th time step and wait till the user `presses the play button`.
 
-> Currently, there are no default values for any of these falgs. Every single one has to be set by hand. This might be changed in the future. 
+> Currently, there are no default values for any of these flags. Every single one has to be set by hand. This might be changed in the future. 
 
 ### References
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
