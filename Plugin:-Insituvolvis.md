@@ -13,3 +13,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ### References
 - [In Situ Visualization of a Laser-Plasma Simulation](http://www.hzdr.de/db/Cms?pOid=40353)
+
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
