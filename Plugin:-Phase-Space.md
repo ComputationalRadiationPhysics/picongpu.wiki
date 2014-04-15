@@ -46,3 +46,6 @@ Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically map
 ## Development Notes
 
 The internal algorithm is explained in [pull request #347](https://github.com/ComputationalRadiationPhysics/picongpu/pull/347).
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
