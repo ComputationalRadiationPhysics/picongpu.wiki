@@ -2,9 +2,24 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 ### What does this plugin compute?
-
+Outputs a 2D slice of the **electric and/or magnetic field**. The slice position and the field can be specified by the user.
 
 ### How to set it up?
+The plugin workds both on **electric** and **magnetic** field. 
+For the electric field, the prefix `--FieldE_` for all command line arguments is used. 
+For the magnetic field, the prefix `--FieldB_` is used.
+
+The following table will describe the setup for the electric field. 
+The same applied to the magnetic field. 
+Only the prefix has to be adjusted.
+
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--FieldE_frequency ` | The peridocity of the slice print out. If set to a non-zero value, e.g. to `--FieldE_frequency 100`, the slices are generated for every 100th simulation time step. |
+| `--FieldE_fieldName` | Name of the output file. Setting `--FieldE_fieldName myName` will result in output files like `myName_100.dat`. |
+| `--FieldE_plane` | Defines the plane that the slice will be parallel to. The plane is defined by its orthogonal axis. By using `0` for the x-axis, `1`fot the y-axis and `2`for the z-axis, all standard planes can be selected. E.g. choosing the x-y-plane is done by setting the orthogonal axis to the z-axis by giving the command line argument `--FieldE_plane 2`. |
+| `--FieldE_slicePoint` | Defines the position of the slice on the orthogonal axis. E.g. when the x-y-plane was selected, the slice position in z-direction has to be set. This is done using a value betwween `0.0` and `1.0`. E.g. by setting `--FieldE_slicePoint 0.5`, the slice is centered. |
+
 
 ### Output
 
