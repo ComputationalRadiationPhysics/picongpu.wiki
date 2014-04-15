@@ -11,7 +11,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[FieldEnergy|Plugin: FieldEnergy]] | *missing* @Heikman |
 | [[HDF5|Plugin: HDF5]] | stores simulation data as libSplash-flavoured HDF5 files | 
-| [[Insituvolvis|Plugin: Insituvolvis]] | 3D live visualisation |
+| [[Insituvolvis|Plugin: Insituvolvis]] | interactiv 3D live visualisation *currently not available* |
 | [[Intensity|Plugin: Intensity]] | maximum and integrated electric field along the y-direction |
 | [[LineSliceFields|Plugin: LineSliceFields]] | Prints out the electric field along the y-direction for cells in the middle of the simulated volume. |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
