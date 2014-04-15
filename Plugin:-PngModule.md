@@ -194,6 +194,8 @@ The last part of the file name is a 6 digit number, specifing the simulation tim
 This naming convention allows to put all pngs in one directory and still be able to identify them correctly. 
 
 
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
 
 
