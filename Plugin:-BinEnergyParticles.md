@@ -53,5 +53,6 @@ It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnupl
 
 Currently, the files `BinEnergyElectrons.dat` and `BinEnergyIons.dat`  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
 
-
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
