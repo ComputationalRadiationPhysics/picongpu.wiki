@@ -27,7 +27,7 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 
 ## Out-of-Range Behavior
 
-Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically mapped to the lowest/highest bin respectively. Take care about that when setting your range and analysing the results.
+Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically mapped to the lowest/highest bin respectively. Take care about that when setting your range and during analysis of the results.
 
 ***
 
