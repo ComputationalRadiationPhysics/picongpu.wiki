@@ -31,8 +31,11 @@ The first slice is a cut along the x-y axis. It is printed avery 100th step. It 
 The second slice is a cut along the y-z axis. It is printed avery 50th step. It cuts through the first quarter of the x-axis and the data is stored in files like `slice2_100.dat`.
 
 ### Output
+> ToDo: the output is generated via a buffer dump to stream [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/fbe49c26d2c1e167d718dd8dbd49f64e076affab/src/picongpu/include/plugins/SliceFieldPrinter.tpp#L135). How does this look like?
 
 ### Known Issues
+> See [issue #348](https://github.com/ComputationalRadiationPhysics/picongpu/issues/348)
+
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
