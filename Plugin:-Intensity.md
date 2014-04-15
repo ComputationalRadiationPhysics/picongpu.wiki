@@ -36,3 +36,6 @@ Currently, the output file is overwritten after restart.
 Additionally, this plugin does not work with non-regular domains, see [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4a6d8ed0ea4a1bf54f55b4941461c6368df89b1c/src/picongpu/include/plugins/IntensityPlugin.hpp#L235). 
 This will be fixed in a future version. 
 > There might be an error in the units of the integrated output.
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
