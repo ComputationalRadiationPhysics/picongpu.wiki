@@ -39,3 +39,6 @@ The plugin data is then stored in `totalCurrent.dat`.
 ### Known Issues
 Currently, both `output` and `stdout`are overwritten at restart. 
 All data from the plugin is lost, if these file are not backuped manually. 
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
