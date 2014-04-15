@@ -33,7 +33,8 @@ The second slice is a cut along the y-z axis. It is printed avery 50th step. It 
 ### Output
 > ToDo: the output is generated via a buffer dump to stream [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/fbe49c26d2c1e167d718dd8dbd49f64e076affab/src/picongpu/include/plugins/SliceFieldPrinter.tpp#L135). How does this look like?
 
-> Is `picongpu / src / tools / bin / printField.py` a tool to show the result (absolute field values - it reads txt). If so, a `--help` and comments are missing.
+> Is `picongpu / src / tools / bin / printField.py` a tool to show the result (absolute field values - it reads txt). If so, a `--help` and comments are missing. 
+The license says, I (Richard Pausch) am the author, but I don't rember this tool. :confused: 
 
 
 ### Known Issues
