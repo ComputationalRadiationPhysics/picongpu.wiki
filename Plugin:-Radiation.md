@@ -228,3 +228,6 @@ This should be fixed with [issue #289](https://github.com/ComputationalRadiation
   Diploma thesis on the radiation plugin
 - [How to test and verify radiation diagnostics simulations within particle-in-cell frameworks](http://dx.doi.org/10.1016/j.nima.2013.10.073 ) <br>
   Some tests that have been performed to validate the code
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
