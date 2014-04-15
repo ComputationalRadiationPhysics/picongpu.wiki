@@ -21,3 +21,6 @@ And the third is the number of macro particles in scintific floating point notat
 
 Currently, the file `ElectronsCount.dat`  is overwritten when restarting the simulation. Therefore, all previously stored counts are lost.
 
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
