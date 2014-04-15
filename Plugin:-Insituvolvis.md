@@ -1,7 +1,7 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > Insituvolvis
 
 
-** This plugin is currently NOT part of PIConGPU due to license limitations with the clients to access the visualization stream.** We will change the libraries soon and then include the insitu 3D volume rendering plugin into to open source mainline of PIConGPU. 
+**This plugin is currently NOT part of PIConGPU due to license limitations with the clients to access the visualization stream.** We will change the libraries soon and then include the insitu 3D volume rendering plugin into to open source mainline of PIConGPU. 
 
 ### What does this plugin compute?
 This plugin provides a 3D live visulazization of field data im PIConGPU. 
