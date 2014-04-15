@@ -21,7 +21,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]] | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
 | [[Radiation|Plugin: Radiation]] | compute emitted electromagnetic spectra |
-| [[SliceFieldPrinter|Plugin: SliceFieldPrinter]] | *missing* |
+| [[SliceFieldPrinter|Plugin: SliceFieldPrinter]] | Print out a slice of the electric and/or magnetic field |
 | [[SumCurrents|Plugin: SumCurrents]] | compute the total current summed over all cells |
 | TotalDivJ | *missing* @Heikman ~~(will be deleted)~~ no, its useful -> refactor |
 
