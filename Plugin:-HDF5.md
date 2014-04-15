@@ -15,4 +15,6 @@ to files of the form `simData_0.h5, simData_128.h5` in the default simulation ou
 In order to restart a simulation from an existing hdf5 data dump (stored in the files specified by `--hdf5.file`), the user needs to set the flag `--hdf5.continue`.
 Note that this plugin will only be available if libSplash and HDF5 is found during compile configuration.
 
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
