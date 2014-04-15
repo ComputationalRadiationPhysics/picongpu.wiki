@@ -26,4 +26,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | TotalDivJ | *missing* @Heikman ~~(will be deleted)~~ no, its useful -> refactor |
 
 
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
+
 
