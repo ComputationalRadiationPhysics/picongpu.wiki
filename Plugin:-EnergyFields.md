@@ -24,3 +24,7 @@ The first row is a comment describing the columns:
 
 ### Known Issues
 Currently, the output file is overwritten after restart.
+
+
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
