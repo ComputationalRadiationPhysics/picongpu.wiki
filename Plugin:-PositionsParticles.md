@@ -61,4 +61,6 @@ If more than one particle is simulated, the output becomes random, because only 
 Currently, both `output` and `stdout`are overwritten at restart. 
 All data from the plugin is lost, if these file are not backuped manually.
 
+--------------------------
+>All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
