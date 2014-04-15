@@ -25,6 +25,10 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 | `--ps_e.min <ValL>` | minimum of the momentum range in `m_species c`     |
 | `--ps_e.max <ValR>` | maximum of the momentum range in `m_species c`     |
 
+## Out-of-Range Behavior
+
+Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically mapped to the lowest/highest bin respectively. Take care about that when setting your range and analysing the results.
+
 ***
 
 ## Dependencies:
