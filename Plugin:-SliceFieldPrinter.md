@@ -20,6 +20,15 @@ Only the prefix has to be adjusted.
 | `--FieldE_plane` | Defines the plane that the slice will be parallel to. The plane is defined by its orthogonal axis. By using `0` for the x-axis, `1` for the y-axis and `2` for the z-axis, all standard planes can be selected. E.g. choosing the x-y-plane is done by setting the orthogonal axis to the z-axis by giving the command line argument `--FieldE_plane 2`. |
 | `--FieldE_slicePoint` | Defines the position of the slice on the orthogonal axis. E.g. when the x-y-plane was selected, the slice position in z-direction has to be set. This is done using a value betwween `0.0` and `1.0`. E.g. by setting `--FieldE_slicePoint 0.5`, the slice is centered. |
 
+This plugin **supports using multiple slices**. By setting the command line arguments multiple times, mutiple slices are printed to file. 
+As an example, the following command line will create two slices:
+```bash
+picongpu ...  
+--FieldE_frequency 100 --FieldE_fieldName slice1 --FieldE_plane 2 --FieldE_slicePoint 0.5
+--FieldE_frequency  50 --FieldE_fieldName slice2 --FieldE_plane 0 --FieldE_slicePoint 0.25
+```
+The first slice is a cut along the x-y axis. It is printed avery 100th step. It cuts through the middle of the z-axis and the data is stored in files like `slice1_100.dat`.
+The second slice is a cut along the y-z axis. It is printed avery 50th step. It cuts through the first quarter of the x-axis and the data is stored in files like `slice2_100.dat`.
 
 ### Output
 
