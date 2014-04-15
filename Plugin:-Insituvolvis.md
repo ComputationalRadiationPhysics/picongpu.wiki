@@ -4,12 +4,12 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 ** This plugin is currently NOT part of PIConGPU due to license limitations with the clients to access the visualization stream.** We will change the libraries soon and then include the insitu 3D volume rendering plugin into to open source mainline of PIConGPU. 
 
 ### What does this plugin compute?
-This plugin provides a 3D live visulazization of field data im PIConGPU. The user can interact with the simualtion using the visulisation. 
+This plugin provides a 3D live visulazization of field data im PIConGPU. 
+The user can interact with the simualtion using the visulisation. 
+He/She can pause the simulation at any time and can dynamicly change the camera view using the mouse.
 Different data souces (e.g. magnitude electric field, magnetic field, current) can be visulazed.
 Two data sources can be visulazed at once. 
 Data can be clipped and the transfer function can be adjusted. 
-The camera can move freely in space. 
-The simulation can be stopped.
 Theoreticaly, visualization using *alpha blending* (working), *maximum intensity projection* (not working well) and *iso surface projection* (instable) can be selected.  
 
 
@@ -52,12 +52,15 @@ Now, by `pressing F12` the client view switches from selection mode to visualiza
 The buttoons `F1` to `F5` open and hide the boxes used to manipulate the visualization.
 
 
-Both the server and the client currently need the RIVlib. After this library is replaced, the insituvolvis viszualization will become an official part of PIConGPU.
-
+>Both the server and the client currently need the RIVLib by Sebastian Grottel (TU Dresden, Germany). After this library is replaced, the insituvolvis viszualization will become an official part of PIConGPU.
+The RIVLib depends on several other libraries like the [thelib](http://www.thelib.org). 
+Compiling is currently not easy.
 
 **PIConGPU**
 
 In order to set up PIConGPU for the insitu 3D live visualization, the following command line arguments can be used:
+
+
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
 | `--insituvolvis.period` | peridocity of the insitu volume rendering. It can be used to adjust the computational load. If set to `--insituvolvis.period 1` a picture is generated for every simulation time step. If set to zero (default), the insituvolvis plugin is not active. |
@@ -66,6 +69,8 @@ In order to set up PIConGPU for the insitu 3D live visualization, the following 
 | `--insituvolvis.imagewidth` | Sets the number of pixels to be rendered for the width of the image. E.g. `--insituvolvis.imagewidth 512`. |
 | `--insituvolvis.imageheight` | Sets the number of pixels to be rendered for the hight of the image. E.g. `--insituvolvis.imagehight 512` |
 | `--insituvolvis.name` | Sets the name of the simulation, which is used to identify the visulaization feed at the server. E.g.  `--insituvolvis.name VisualizationName1`. |
+
+If the insituvolvis plugin is active and the server/client are running, PIConGPU will stop at the 0th time step and wait till the user `presses the play button`.
 
 > Currently, there are no default values for any of these falgs. Every single one has to be set by hand. This might be changed in the future. 
 
