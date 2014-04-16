@@ -16,7 +16,7 @@ if ((globalCell.x() == globalNrOfCells.x() / 2))
 This means, that for a *PIConGPU* setup of `picongpu -g 256 512 256 ...`, the electric field is given vor all 512 cells in y-direction for the cells with "x-ID" eqaul 128 and "z-ID" equal 128. 
 > Currently, this is hard coded in the plugin.
 This is also true for writing only the e-field. 
-Adjustmens can easaly be performed by adjusting the [kernel](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4d1500a4e56e1be5bb7341a372a08b7da5dc111a/src/picongpu/include/plugins/LineSliceFields.hpp#L56-L96).
+Adjustmens can easily be performed by adjusting the [kernel](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4d1500a4e56e1be5bb7341a372a08b7da5dc111a/src/picongpu/include/plugins/LineSliceFields.hpp#L56-L96).
 
 ### How to set it up?
 
