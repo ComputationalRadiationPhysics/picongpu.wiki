@@ -29,7 +29,7 @@ Each GPU can have a subslice of the fields to be printed.
 Each of these GPUs is associated with am MPI rank.
 Therefore, each GPUs data is stored with its rank, to allow a parallel writing and avoid a gathering of the field data. 
 The data is stored in `lineSliceFields_???.txt` with `???` representing the MPI rank **without** leading zero. 
-Each of thes files has the following structure:
+Each of these files has the following structure:
 
 ```bash
 _currentStep _MPI-rank _yPos _E_x _E_y _E_z 
