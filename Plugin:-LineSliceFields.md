@@ -3,7 +3,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 ***
 
 ### What does this plugin compute?
-This plugin reads out the **electric field** along the y-dimension in the middle of the x- andz-extend of the simulated volume.
+This plugin reads out the **electric field** along the y-direction in the middle of the x- and z-extend of the volume simulated.
 This is e.g. useful to check the electric field of new laser implementations. 
 
 The cells selected are definded by:
@@ -13,20 +13,23 @@ if ((globalCell.x() == globalNrOfCells.x() / 2))
                 if(globalCell.z() == globalNrOfCells.z() / 2)
 #endif
 ```
-This means, that for a *PIConGPU* setup of `picongpu -g 256 512 256 ...`, the electric field is given vor all 512 cells in y-direction for the cells with "x-ID" eqaul 128 and "z-ID" equal 128. 
+This means, that for a *PIConGPU* setup of `picongpu -g 256 512 256 ...`, the electric field is given for all 512 cells in y-direction for the cells with "x-ID" eqaul 128 and "z-ID" equal 128. 
 > Currently, this is hard coded in the plugin.
-This is also true for writing only the e-field. 
-Adjustmens can easily be performed by adjusting the [kernel](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4d1500a4e56e1be5bb7341a372a08b7da5dc111a/src/picongpu/include/plugins/LineSliceFields.hpp#L56-L96).
+
+The output is currently limited to writing the electric field only.
+> This is hard coded to, but can be adjusted easily in the kernel.
+ 
+These adjustmens can be performed by editing the [kernel](https://github.com/ComputationalRadiationPhysics/picongpu/blob/4d1500a4e56e1be5bb7341a372a08b7da5dc111a/src/picongpu/include/plugins/LineSliceFields.hpp#L56-L96).
 
 ### How to set it up?
 
-The only command line argument for this plugin is `--lslice.period`. If the perioddicity is set to a non-zero value `X`, the field values are read out for each Xth time step. E.g. `--lslice.period` would result in output at time step *0, 100, 200, ...`.
+The only command line argument for this plugin is `--lslice.period`. If the periodicity is set to a non-zero value `X`, the field values are read out for every Xth time step. E.g. `--lslice.period 100` would result in output at time step *0, 100, 200, ...`.
 
 
 
 ### Output
 Each GPU can have a subslice of the fields to be printed.
-Each of these GPUs is associated with am MPI rank.
+Each of these GPUs is associated with an MPI rank.
 Therefore, each GPUs data is stored with its rank, to allow a parallel writing and avoid a gathering of the field data. 
 The data is stored in `lineSliceFields_???.txt` with `???` representing the MPI rank **without** leading zero. 
 Each of these files has the following structure:
