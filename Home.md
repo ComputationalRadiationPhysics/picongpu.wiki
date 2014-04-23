@@ -8,6 +8,7 @@ _Feel free to help improving this wiki!_
 * [[PIConGPU|PIConGPU User Documentation]]
   * [[Available plugins|PIConGPU-Plugins]]
 * [[libPMacc|libPMacc User Documentation]]
+  * cuSTL
 
 ## Developer Documentation
 
