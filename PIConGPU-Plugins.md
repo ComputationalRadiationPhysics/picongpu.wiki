@@ -6,7 +6,8 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ------------ | ----------------- |
 | [[ADIOS|Plugin: ADIOS]] | stores simulation data as ADIOS files |
 | [[BinEnergyParticles|Plugin: BinEnergyParticles]] | energy histograms for electrons and ions |
-| [[CountParticles|Plugin: CountParticles]] | count macro particles |
+| [[CountParticles|Plugin: CountParticles]] | count total number of macro particles |
+| CountPerSuperCell | count macro particles *per supercell* |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[FieldEnergy|Plugin: FieldEnergy]] | *missing* @Heikman |
