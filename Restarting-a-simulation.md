@@ -39,7 +39,7 @@ Run a simulation with 8 GPUs for 1024 steps, dumping results every 128 steps and
 ```
 
 Restart:
-Restart with the same GPU and grid configuration from the last checkpoint (1024). Since we uzsed the default file names during checkpointing, we do not need to provide any file prefixes. After restart, simulate another 1024 steps, up until timestep 2048. Here, neither output nor checkpoints are written.
+Restart with the same GPU and grid configuration from the last checkpoint (1024). Since we used the default file names during checkpointing, we do not need to provide any file prefixes. After restart, simulate another 1024 steps, up until timestep 2048. Here, neither output nor checkpoints are written.
 ```
 -d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 
 ```
