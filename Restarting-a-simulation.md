@@ -48,13 +48,13 @@ Restart with the same GPU and grid configuration from the last checkpoint (1024)
 
 By default, the `checkpoints` directory is created below `<run>/simOutput/`. This can be changed using
 ```
---checkpoint-directory <absolute or relative directory>
+--checkpoint-directory <absolute or relative path>
 ```
 which creates either `/my/absolute/directory` or `<run>/simOutput/<relative directory>`. Note that the creation of deep directory-structures is currently not supported.
 Optionally, the flag `hdf5.checkpoint-file <absolute or relative filename prefix>` may be set to specify a special filename for checkpoint files. If `hdf5.checkpoint-file` is set with an absolute path, HDF5Writer ignores the application-wide `--checkpoint-directory` setting.
 
 For restart, the default can be modified using
 ```
---restart-directory <absolute or relative directory>
+--restart-directory <absolute or relative path>
 ```
 and `hdf5.restart-file` for which the same as for checkpoints applies.
