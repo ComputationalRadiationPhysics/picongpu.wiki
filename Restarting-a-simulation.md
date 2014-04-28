@@ -33,15 +33,15 @@ Additional plugin-specific flags might be necessary to enable restarts.
 This example shows how to set flags to create checkpoints and restarts using the HDF5Writer plugin.
 
 Checkpointing:
-Run a simulation with 8 GPUs for 1024 steps, dumping results every 128 steps and checkpointing every 512 steps. Dumps and checkpoints use the same filename prefix ("simData").
+Run a simulation with 8 GPUs for 1024 steps, dumping results every 128 steps and checkpointing every 512 steps. Dumps are created with the filename prefix "simData", checkpoints use their default directory and filename prefix ("checkpoints/h5_checkpoint" for HDF5Writer checkpoints).
 ```
--d 2 2 2 -g 256 512 256 -s 1024 --hdf5.period 128 --hdf5.file simData --checkpoints 512
+-d 2 2 2 -g 256 512 256 -s 1024 --checkpoints 512 --hdf5.period 128 --hdf5.file simData 
 ```
 
 Restart:
-Restart with the same GPU and grid configuration from the last checkpoint (1024) using the "simData" fileset and simulate another 1024 steps, up until timestep 2048.
+Restart with the same GPU and grid configuration from the last checkpoint (1024). Since we uzsed the default file names during checkpointing, we do not need to provide any file prefixes. After restart, simulate another 1024 steps, up until timestep 2048. Here, neither output nor checkpoints are written.
 ```
--d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 --hdf5.restart-file simData
+-d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 
 ```
 
 ### Fine-tuning Checkpoints and Restarts
