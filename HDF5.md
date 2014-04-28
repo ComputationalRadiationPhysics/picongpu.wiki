@@ -50,4 +50,4 @@ Additional tools are:
 
   - **splash2txt** comes with PIConGPU and uses libSplash to convert PIConGPU output files to ASCII text. It can be used when simple text conversion is necessary but does not allow scalable analysis for very large datasets.
 
-  - **H5py** is a python module allowing access to hdf5 files. May also not be suited for very large datasets.
+  - **[H5py](http://docs.h5py.org/en/latest/index.html)** is a python module allowing access to hdf5 files. May also not be suited for very large datasets.
