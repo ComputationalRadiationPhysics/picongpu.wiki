@@ -25,7 +25,7 @@ Restarting PIConGPU requires that checkpoints are created as shown in the above 
 ```
 --restart --restart-step <checkpoint step>
 ```
-Additional plugin-specific flags are necessary to enable restarts. For HDF5Writer, the flag `--hdf5.restart-file <filename prefix>` is required to set the checkpoint fileset from which you want to restart. For information on other plugins, see their [[documentation|PIConGPU Plugins]].
+Additional plugin-specific flags might be necessary to enable restarts.
 
 
 ### Example
