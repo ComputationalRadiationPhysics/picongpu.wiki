@@ -10,13 +10,13 @@ Checkpoints are special dumps of the simulation data that contain all informatio
 This may include internal data that is not required/intended for post-processing or analysis.
 To enable checkpoints, add the
 ```
---checkpoints <frequency>
+--checkpoints <period>
 ```
-flag to the PIConGPU command line, specifying the frequency with which checkpoints should be created.
+flag to the PIConGPU command line, specifying the period with which checkpoints should be created.
 
-Plugins will receive a special notification for a checkpoint in addition to the standard notification, triggered every `<plugin>.period` steps. Note that some plugins might specify additional parameters for checkpoints which must be set to enable checkpointing for this plugin.
+Plugins will receive a special notification for a checkpoint every `--checkpoints` steps in addition to the standard notification, triggered every `<plugin>.period` steps. Note that some plugins might specify additional parameters for checkpoints which must be set to enable checkpointing for this plugin.
 
-Since restarts require most field and particle data, the *HDF5Writer* plugin must be enabled. Optionally, the flag `hdf5.checkpoint-file <filename prefix>` may be set to specify a special filename for checkpoint files. Whenever a standard output notification and a checkpoint notification are triggered for HDF5Writer for the same timestep, only the checkpoint will be written. For information on other plugins, see their [[documentation|PIConGPU Plugins]].
+Since restarts require most field and particle data, the *HDF5Writer* plugin must be enabled. Whenever a standard output notification and a checkpoint notification are triggered for HDF5Writer for the same timestep, both the checkpoint and the standard output are written. For information on other plugins, see their [[documentation|PIConGPU Plugins]].
 
 
 ### Restarts
@@ -43,3 +43,18 @@ Restart with the same GPU and grid configuration from the last checkpoint (1024)
 ```
 -d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 --hdf5.restart-file simData
 ```
+
+### Fine-tuning Checkpoints and Restarts
+
+By default, the `checkpoints` directory is created below `<run>/simOutput/`. This can be changed using
+```
+--checkpoint-directory <absolute or relative directory>
+```
+which creates either `/my/absolute/directory` or `<run>/simOutput/<relative directory>`. Note that the creation of deep directory-structures is currently not supported.
+Optionally, the flag `hdf5.checkpoint-file <absolute or relative filename prefix>` may be set to specify a special filename for checkpoint files. If `hdf5.checkpoint-file` is set with an absolute path, HDF5Writer ignores the application-wide `--checkpoint-directory` setting.
+
+For restart, the default can be modified using
+```
+--restart-directory <absolute or relative directory>
+```
+and `hdf5.restart-file` for which the same as for checkpoints applies.
