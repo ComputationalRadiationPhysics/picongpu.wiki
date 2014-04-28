@@ -44,7 +44,7 @@ Restart with the same GPU and grid configuration from the last checkpoint (1024)
 -d 2 2 2 -g 256 512 256 -s 2048 --restart --restart-step 1024 
 ```
 
-### Fine-tuning Checkpoints and Restarts
+### Modifying Defaults for Checkpoints and Restarts
 
 By default, the `checkpoints` directory is created below `<run>/simOutput/`. This can be changed using
 ```
