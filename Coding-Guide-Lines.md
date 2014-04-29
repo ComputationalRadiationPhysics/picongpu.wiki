@@ -65,10 +65,16 @@ if( a == b )
 ```
   - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
   - same for template arguments: `template< ... >`
-  - Template Arguments shall be prefixed with `T_`:
+  - Template Arguments shall be prefixed with `T_` followed by upper case letter camel case for types (class, struct and native C types):
 
 ```c++
 template<typename T_ValueType, class T_SomeOption>
+class XYZ;
+```
+  - Template Arguments shall be prefixed with `T_` followed by lower case letter camel case for values:
+
+```c++
+template<size_t T_size, bool T_isValid>
 class XYZ;
 ```
   - function types and members can become quite long, use newlines:
