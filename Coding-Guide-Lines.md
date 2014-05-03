@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-documentation]] > Coding Guide Lines
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > Coding Guide Lines
 
 **Help improving these guide lines!**
 
