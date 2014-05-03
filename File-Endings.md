@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-documentation]] > File Endings
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > File Endings
 
 This page provides an overview over the file types that are used in PIConGPU and libPMacc.
 
