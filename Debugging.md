@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[Developer Documentation|Home#wiki-developer-documentation]] > Debugging
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > Debugging
 
 ***
 
