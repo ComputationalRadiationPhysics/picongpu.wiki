@@ -1,8 +1,6 @@
 **Welcome to the PIConGPU Wiki!**
-We are trying to move all **user related** documentation here for easy editing.
-_Feel free to help improving this wiki!_
 
-## Quick Navigation
+## Quick Start
 
 | User Documentation | Developer Documentation | Maintainer Documentation |
 |:------------------:|:-----------------------:|:------------------------:|
