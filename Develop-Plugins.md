@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > Develop Plugins
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > Develop Plugins
 
 ***
 
