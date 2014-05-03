@@ -2,27 +2,10 @@
 We are trying to move all **user related** documentation here for easy editing.
 _Feel free to help improving this wiki!_
 
+## Quick Navigation
 
-## User Documentation
-
-* [[PIConGPU|PIConGPU User Documentation]]
-  * [[Available plugins|PIConGPU-Plugins]]
-* [[libPMacc|libPMacc User Documentation]]
-  * cuSTL
-
-## Developer Documentation
-
-* [[Coding Guide Lines|Coding Guide Lines]]
-* [GitHub Guides](http://guides.github.com/)
-* [[File endings and their usage|File endings]]
-* [Advanced - Write your own Plugin](Develop-Plugins)
-* Code Review: See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
-* [[PIConGPU domain definitions|PIConGPU domain definitions]]
-* Configure your IDE/Editor
-* [[Debugging|Debugging]]
-
-## Maintainer Documentation
-
-* (Again) Code Review: See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
-* Compile-Suite documentation
-* Release-Workflow
+| User Documentation | Developer Documentation | Maintainer Documentation |
+|:------------------:|:-----------------------:|:------------------------:|
+| [[images/einstein.png]] | [[images/gears.png]] | [[images/wizard.png]]  |
+| [[PIConGPU|PIConGPU User Documentation]] / [[Plugins|PIConGPU-Plugins]] | [[Developer Documentation|Developer Documentation]] | [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review) |
+| [[libPMacc|libPMacc User Documentation]] / cuSTL | [[Coding Guide Lines|Coding Guide Lines]] | Compile Suite / Release Workflow  |
