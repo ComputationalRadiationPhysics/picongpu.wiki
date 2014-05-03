@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[Developer Documentation|Home#developer-documentation]] > PIConGPU domain definitions
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > PIConGPU domain definitions
 
 ***
 
