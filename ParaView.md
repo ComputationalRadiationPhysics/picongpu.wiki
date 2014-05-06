@@ -22,17 +22,17 @@ Install `ssh-askpass`, e.g. with
 sudo apt-get install ssh-askpass
 ```
 
-Start the downloaded (and unzipped) `paraview` binary in `bin/` and go to
+Download the PIConGPU Paraview Server file
+```
+https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview.pvsc
+```
+
+Start the downloaded (and unzipped) `paraview` binary in `bin/`, go to
 
 [[images/connectServer.png]]
-`Connect`  -> `Fetch Servers` -> `Edit Sources`.
+`Connect`  -> `Load Servers` and select the `paraview.pvsc` file.
 
-Add the lines
-```
-# Selected PIConGPU ParaView Servers
-pvsc https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview.pvsc PIConGPU Rendering Queues
-```
-and `Save`. Select the new servers that show up and hit `Import Selected`.
+Select the new configuration and hit `Connect`. After a moment, the new connection should show up in Paraview's `Pipeline Browser` window. After you closed paraview, the established connection must be closed manually by killing the respective process.
 
 ### Simulation
 
