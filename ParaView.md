@@ -32,7 +32,7 @@ Start the downloaded (and unzipped) `paraview` binary in `bin/`, go to
 [[images/connectServer.png]]
 `Connect`  -> `Load Servers` and select the `paraview.pvsc` file.
 
-Select the new configuration and hit `Connect`. After a moment, the new connection should show up in Paraview's `Pipeline Browser` window. After you closed paraview, the established connection must be closed manually by killing the respective process.
+Select the new configuration and hit `Connect`. In the next window, adjust appropriate settings such as your username on `hypnos`. After a moment, the new connection should show up in Paraview's `Pipeline Browser` window. After you closed paraview, the established connection must be closed manually by killing the respective process.
 
 ### Simulation
 
