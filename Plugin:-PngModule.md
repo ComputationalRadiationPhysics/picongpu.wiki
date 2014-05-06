@@ -61,6 +61,12 @@ const bool scale_to_cellsize = true;
 In order to scale the image, `scale_to_cellsize`needs to be set tu `true` and `scale_image` needs to specify the x/y ratio of the image. 
 > not shure if  `scale_image` specifies x/y or y/x ratio
 
+It  is possible to draw the borders between the GPUs used as white lines. 
+This can be done by setting the parameter `white_box_per_GPU` in `visualization.param` to `true`
+```c++
+const bool white_box_per_GPU = true;
+```
+
 There are three field values that can be drawn: `CHANNEL1`, `CHANNEL2` and `CHANNEL3`.
 
 Since an adequate color scaling is essential, there several option the user can choose from. 
