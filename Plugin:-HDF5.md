@@ -12,8 +12,14 @@ It is used for post-simulation analysis and for **restarts** of the simulation a
 You can use `--hdf5.period` and `--hdf5.file` to specify the output period and path and name of
 the created fileset. For example, `--hdf5.period 128 --hdf5.file simData` will write the simulation data
 to files of the form `simData_0.h5, simData_128.h5` in the default simulation output directory every 128 steps.
-In order to restart a simulation from an existing hdf5 data dump (stored in the files specified by `--hdf5.file`), the user needs to set the flag `--hdf5.continue`.
 Note that this plugin will only be available if libSplash and HDF5 is found during compile configuration.
+
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--hdf5.period`| Period after which simulation data should be stored on disk. Default is `0`, which means that no data is stored. |
+| `--hdf5.file` | Relative or absolute fileset prefix for simulation data. If relative, files are stored under `simOutput`. Default is `h5`. |
+| `--hdf5.checkpoint-file` | Relative or absolute fileset prefix for writing checkpoints. If relative, checkpoint files are stored under `simOutput/<checkpoint-directory>`. Default is `h5_checkpoint`. |
+| `--hdf5.restart-file` | Relative or absolute fileset prefix for reading checkpoints. If relative, checkpoint files are searched under `simOutput/<checkpoint-directory>`. Default is `<checkpoint-file>`. |
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
