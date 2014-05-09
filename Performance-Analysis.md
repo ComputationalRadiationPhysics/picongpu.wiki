@@ -26,6 +26,8 @@ export SCOREP_TOTAL_MEMORY=1G
 export SCOREP_FILTERING_FILE=!TBG_dstPath/tbg/scorep.filter
 ```
 
+When successfull, a new directory called `scorep-*` is created which contains the trace file `trace.otf2`. The trace can than be visualized with [Vampir](http://www.vampir.eu/).
+
 Further information:
  - [Score-P website](http://www.score-p.org)
  - [Online documentation](https://silc.zih.tu-dresden.de/scorep-current/html/)
