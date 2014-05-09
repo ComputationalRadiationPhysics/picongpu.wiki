@@ -12,3 +12,4 @@ You are here: [[Home|Home]] > Developer Documentation
 * [[PIConGPU domain definitions|PIConGPU domain definitions]]
 * Configure your IDE/Editor
 * [[Debugging|Debugging]]
+* [[Performance analysis|Performance analysis]]
