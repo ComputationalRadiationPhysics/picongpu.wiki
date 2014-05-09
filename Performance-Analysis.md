@@ -10,11 +10,11 @@ Score-P is a measurement infrastructure combining several open-source performanc
 
 PIConGPU has cmake support for Score-P. When building and installing the measurement tool, be sure to enable support for MPI and CUDA (and CUPTI)
 ```
-<scorep-build-dir>/configure ... --enable-mpi --enable-cuda
+<scorep-build-dir>$ ./configure ... --enable-mpi --enable-cuda
 ```
 and set the `SCOREP_ROOT` environment variable to the Score-P installation directory. When configuring PIConGPU, pass the `-DSCOREP_ENABLE=ON` as a configuration flag:
 ```
-<pic-src-dir>/configure <pic-paramset> -c "-DSCOREP_ENABLE=ON"
+<pic-build-dir>$ <pic-src-dir>/configure <pic-paramset> -c "-DSCOREP_ENABLE=ON"
 ```
 
 Before executing PIConGPU, several Score-P environment variables must be set in your batch environment template script. Some template scripts already provide these environment variables, e.g. `jaguar/batch_scorep_profile.tpl`. For your own script, set at least the following (buffer sizes may vary):
