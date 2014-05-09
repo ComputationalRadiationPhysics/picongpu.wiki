@@ -1,0 +1,28 @@
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > Performance Analysis
+
+***
+
+This page presents information on using performance analysis tools with PIConGPU.
+
+### Score-P
+
+Score-P is a measurement infrastructure combining several open-source performance analysis tools. It enables to *trace* and *profile* massively-parallel applications, including hybrid MPI+CUDA programs.
+
+PIConGPU has cmake support for Score-P. After building and installing the measurement tool with support for MPI and CUDA enabled, set the `SCOREP_ROOT` environment variable to the Score-P installation directory. When configuring PIConGPU, pass the `-DSCOREP_ENABLE=ON` as a configuration flag:
+```
+<pic-src-dir>/configure <pic-paramset> -c "-DSCOREP_ENABLE=ON"
+```
+
+Before executing PIConGPU, several Score-P environment variables must be set in your batch environment template script. Some template scripts already provide these environment variables, e.g. `jaguar/batch_scorep_profile.tpl`. For your own script, set at least the following (buffer sizes may vary):
+```
+export SCOREP_ENABLE_TRACING=yes
+export SCOREP_CUDA_ENABLE=yes,flushatexit
+export SCOREP_CUDA_BUFFER=200M
+export SCOREP_TOTAL_MEMORY=1G
+export SCOREP_FILTERING_FILE=!TBG_dstPath/tbg/scorep.filter
+```
+
+Further information:
+ - [Score-P website](http://www.score-p.org)
+ - [Online documentation](https://silc.zih.tu-dresden.de/scorep-current/html/)
+ - [Score-P training material slides](http://www.vi-hps.org/upload/material/tw-score-p/vi-hps-tw-scorep-08_Score_P.pdf)
