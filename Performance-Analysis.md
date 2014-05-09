@@ -8,7 +8,11 @@ This page presents information on using performance analysis tools with PIConGPU
 
 Score-P is a measurement infrastructure combining several open-source performance analysis tools. It enables to *trace* and *profile* massively-parallel applications, including hybrid MPI+CUDA programs.
 
-PIConGPU has cmake support for Score-P. After building and installing the measurement tool with support for MPI and CUDA enabled, set the `SCOREP_ROOT` environment variable to the Score-P installation directory. When configuring PIConGPU, pass the `-DSCOREP_ENABLE=ON` as a configuration flag:
+PIConGPU has cmake support for Score-P. When building and installing the measurement tool, be sure to enable support for MPI and CUDA (and CUPTI)
+```
+<scorep-build-dir>/configure ... --enable-mpi --enable-cuda
+```
+and set the `SCOREP_ROOT` environment variable to the Score-P installation directory. When configuring PIConGPU, pass the `-DSCOREP_ENABLE=ON` as a configuration flag:
 ```
 <pic-src-dir>/configure <pic-paramset> -c "-DSCOREP_ENABLE=ON"
 ```
