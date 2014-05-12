@@ -12,7 +12,7 @@ Two data sources can be visulazed at once.
 Data can be clipped and the transfer function can be adjusted. 
 Theoreticaly, visualization using *alpha blending* (working), *maximum intensity projection* (not working well) and *iso surface projection* (instable) can be selected.  
 
-
+A talk on this plugin can be found at [GTC 2014 - ID S4140](http://on-demand-gtc.gputechconf.com/gtcnew/on-demand-gtc.php?searchByKeyword=S4140&searchItems=&sessionTopic=&sessionEvent=&sessionYear=&sessionFormat=&submit=&select=+).
 
 
 ### How to set it up?
