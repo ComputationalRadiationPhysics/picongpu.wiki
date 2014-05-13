@@ -8,25 +8,25 @@ This page describes the internal naming scheme for domain and window offsets and
 
 [[images/domains.png]]
 
-#### objects
+#### Selections
 - `domain` = contiguous volume on one or all GPUs
 - `window` = any part of a domain
 
-#### object attributes
+#### Selection members
 
-| *attribute* | *type* | *notes*           |
+| *member* | *type* | *notes*           |
 | ------------ | ------- | ------------------ | 
 |  `.size`     | `uint` |  size of an *object* |
 |  `.offset` | `int` |  offset of an *object* to its next higher hierarchy |
 
 - offsets are exclusive and always relative to *the element that is above it in the hierarchy*
 
-#### hierarchy
+#### Naming Hierarchy
 - `local` = the object is located on the current ("my") GPU, no guards
 - `global` =  the currently simulated volume over all GPUs, no guards
 - `total` =  takes parts into account that are not in the global volume, e.g. previous areas that have been gone due to the sliding window
 
-#### this results in
+#### Resulting semantics
  - *global*:
    - `globalDomain.size` = size of currently simulation volume on all GPUs
    - `globalDomain.offset` = offset caused due to slides: offset to the totalDomain
