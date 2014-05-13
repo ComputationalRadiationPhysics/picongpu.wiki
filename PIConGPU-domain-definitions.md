@@ -16,8 +16,8 @@ This page describes the internal naming scheme for domain and window offsets and
 
 | *member* | *type* | *notes*           |
 | ------------ | ------- | ------------------ | 
-|  `.size`     | `uint` |  size of an *object* |
-|  `.offset` | `int` |  offset of an *object* to its next higher hierarchy |
+|  `.size`     | `uint` |  size of a *Selection* |
+|  `.offset` | `int` |  offset of a *Selection* to its next higher hierarchy |
 
 - offsets are exclusive and always relative to *the element that is above it in the hierarchy*
 
