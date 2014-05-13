@@ -57,7 +57,7 @@ The moving window selects only a subvolume (in y-direction) of the complete glob
 (the y-size of one GPU is subtracted).
 During the simulation, GPUs slide from the top to the bottom of the simulation grid as the moving window progresses. The following image illustrates this behavior:
 
-[[moving_window.png]]
+[[images/moving_window.png]]
 
 The moving window is implemented as a `Window` selection (see *Current naming scheme* above).
 Developers can chose to apply algorithms either on the window covered by the moving window or on the window covering complete global domain. In the first case, use `MovingWindow::getInstance().getWindow(currentStep)` to obtain a window for the current moving window.
