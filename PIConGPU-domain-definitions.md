@@ -49,6 +49,23 @@ This page describes the internal naming scheme for domain and window offsets and
    - note: usually, as defined above, `localDomain` means `localDomainToGlobal` because `global` is the next higher hierarchy.
 
 
+### Moving Window
+
+PIConGPU uses a *moving window* when started with the `-m` command line parameter.
+It enables simulations that use a moving laser pulse to focus on the pulse for an infinite amount of timesteps while using a fixed simulation grid size.
+The moving window selects only a subvolume (in y-direction) of the complete global domain for simulation
+(the y-size of one GPU is subtracted).
+During the simulation, GPUs slide from the top to the bottom of the simulation grid as the moving window progresses. The following image illustrates this behavior:
+
+[[moving_window.png]]
+
+The moving window is implemented as a `Window` selection (see *Current naming scheme* above).
+Developers can chose to apply algorithms either on the window covered by the moving window or on the window covering complete global domain. In the first case, use `MovingWindow::getInstance().getWindow(currentStep)` to obtain a window for the current moving window.
+In the second case, use `MovingWindow::getInstance().getDomainAsWindow(currentStep)` to obtain a window for the complete global (and local) domain.
+
+Note: For simulations started without `-m`, the moving window is always equivilant to the global domain.
+
+
 ### Old naming scheme (deprecated)
 
  - *domainSize*: size of the simulation grid for a GPU
