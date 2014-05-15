@@ -105,13 +105,13 @@ class MyPlugin : public ISimulationPlugin
 {
 public:
   ...
-  void restart(uint32_t restartStep)
+  void restart(uint32_t restartStep, const std::string restartDirectory)
   {
     /* restart from a checkpoint here
      * will be called only once per simulation and before notify() */
   }
 
-  void checkpoint(uint32_t currentStep)
+  void checkpoint(uint32_t currentStep, const std::string restartDirectory)
   {
     /* create a persistent checkpoint here
      * will be called before notify() if both will be called for the same timestep */
