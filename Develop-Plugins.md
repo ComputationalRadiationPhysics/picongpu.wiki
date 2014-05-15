@@ -16,7 +16,7 @@ Assuming that your new plugin will be named `MyPlugin` create the following file
 ```c++
 #pragma once
 
-#include "plugins/ILightweightPlugin"
+#include "plugins/ILightweightPlugin.hpp"
 
 namespace picongpu
 {
