@@ -8,7 +8,7 @@ This page collects some useful hints about how to debug a hybrid (CUDA + device)
 
 Use the [OpenMPI supressions list](https://www.open-mpi.org/faq/?category=debugging#valgrind_clean)
 ```bash
-mpiexec valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp picongpu ...
+mpiexec <mpi flags> valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp picongpu ...
 ```
 
 ### MPI + GDB
@@ -16,7 +16,7 @@ mpiexec valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp pi
 Login into an interactive shell/batch session with X-forwarding `ssh -X`.
 Launch PIConGPU with `gdb` and trigger start and back trace automatically:
 ```bash
-mpiexec xterm -e gdb -ex r -ex tb --args picongpu ...
+mpiexec <mpi flags> xterm -e gdb -ex r -ex tb --args picongpu ...
 ```
 
 ### CUDA + Valgrind
