@@ -2,7 +2,9 @@ You are here: [[Home|Home]] > Developer Documentation
 
 ***
 
-## Developer Documentation
+If you want to contribute to the development of PIConGPU - this chapters is for you! Thank you already in advance and let us know if we can help you.
+
+## Contents
 
 * [[Coding Guide Lines|Coding Guide Lines]]
 * [GitHub Guides](http://guides.github.com/)
