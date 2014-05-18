@@ -19,6 +19,8 @@ Launch PIConGPU with `gdb` and trigger start and back trace automatically:
 mpiexec <mpi flags> xterm -e gdb -ex r -ex tb --args picongpu ...
 ```
 
-### CUDA + Valgrind
+### MPI + CUDA-MEMCHECK
 
-Check this [thread](https://devtalk.nvidia.com/default/topic/404607/valgrind-3-4-suppressions-a-little-howto/) (cuda 2.0) and [cudagrind](http://www.hlrs.de/organization/av/spmt/research/cudagrind/) (-> `cuda-memcheck`)
+```bash
+mpiexec <mpi flags> cuda-memcheck --tool <memcheck|racecheck> picongpu ...
+```
