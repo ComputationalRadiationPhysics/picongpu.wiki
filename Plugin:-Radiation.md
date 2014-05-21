@@ -11,7 +11,7 @@ Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.o
 >$$
 >![equation](http://latex.codecogs.com/gif.latex?1%2Bsin%28mc%5E2%29%0D%0A)
 
-<img src="http://latex.codecogs.com/svg.latex?1+sin(x)" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}\Omega \operatorname{d} \omega} \left( \omega, \vec n  \right)" border="0"/>
 
 Currently this allows to predict the emitted radiation from plasmas if it can be described by classical means.
 Not considered are emissions from ionization, Compton scattering or any bremsstrahlung that originate from scattering on scales smaler than the PIC cell size. 
