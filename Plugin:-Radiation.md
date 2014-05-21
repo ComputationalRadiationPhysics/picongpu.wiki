@@ -6,18 +6,18 @@ The spectrally resolved far field radiation of charged macro particles (currentl
 
 Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential) to calculate the emitted electromagnetic spectra for different observation directions using the far field approximation.
 
-<img src="http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}{\Omega}\operatorname{d}\omega}\left(\omega,\vec{n}\right)=\left|\sum\limits_{k=1}^{N}\int\limits_{-\infty}^{+\infty}\frac{\vec{n}\times\left[\left(\vec{n}-\vec{\beta}_k\right)\times\dot{\vec{\beta}}_k\right]}{\left(1-\vec{\beta}_k\cdot\vec{n}\right)^2}\cdot\operatorname{e}^{\operatorname{i}\omega\left(t-\vec{n}\cdot\vec{r}_k(t)/c\right)}\operatorname{d}t\right|^2" border="0"/>
+<img src="http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}{\Omega}\operatorname{d}\omega}\left(\omega,\vec{n}\right)=\left|\sum\limits_{k=1}^{N}\int\limits_{-\infty}^{+\infty}\frac{\vec{n}\times\left[\left(\vec{n}-\vec{\beta}_k(t)\right)\times\dot{\vec{\beta}}_k(t)\right]}{\left(1-\vec{\beta}_k(t)\cdot\vec{n}\right)^2}\cdot\operatorname{e}^{\operatorname{i}\omega\left(t-\vec{n}\cdot\vec{r}_k(t)/c\right)}\operatorname{d}t\right|^2" border="0"/>
 
 | variable | meaning |
 |----------|---------|
 | <img src="http://latex.codecogs.com/svg.latex?\vec{r}_k(t)" border="0"/> | The position of particle *k* at time *t*. |
-| <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k" border="0"/> | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
-| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Speed devided by the speed of light) |
+| <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/> | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
+| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Speed devided by the speed of light) |
 | <img src="http://latex.codecogs.com/svg.latex?t" border="0"/> | Time |
 | <img src="http://latex.codecogs.com/svg.latex?\vec{n}" border="0"/> | Unit vector pointing in the direction where the far field radiation is observed. |
 | <img src="http://latex.codecogs.com/svg.latex?\omega" border="0"/> | The circular frequency of the radiation that is observed. |
-| <img src="http://latex.codecogs.com/svg.latex?N" border="0"/> | Number of all (macro) particles that are used for computing the radiation. |
-| <img src="http://latex.codecogs.com/svg.latex?k" border="0"/> | Running index of the particles. |
+|*N* | Number of all (macro) particles that are used for computing the radiation. |
+| *k* | Running index of the particles. |
 
 Currently this allows to predict the emitted radiation from plasmas if it can be described by classical means.
 Not considered are emissions from ionization, Compton scattering or any bremsstrahlung that originate from scattering on scales smaler than the PIC cell size. 
