@@ -12,7 +12,7 @@ Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.o
 |----------|---------|
 | <img src="http://latex.codecogs.com/svg.latex?\vec{r}_k(t)" border="0"/> | The position of particle *k* at time *t*. |
 | <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/> | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
-| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Speed devided by the speed of light) |
+| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Time derivative of <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/>) |
 | <img src="http://latex.codecogs.com/svg.latex?t" border="0"/> | Time |
 | <img src="http://latex.codecogs.com/svg.latex?\vec{n}" border="0"/> | Unit vector pointing in the direction where the far field radiation is observed. |
 | <img src="http://latex.codecogs.com/svg.latex?\omega" border="0"/> | The circular frequency of the radiation that is observed. |
@@ -125,7 +125,7 @@ The fraction of particles that contribute to the radiation can be specified by s
 ```
 > The reduction of the total intensity is not considered in the output. The intensity will be (in the incoherent case) by 1/`RAD_MARK_PARTICLE` smaler than in the case of selecting all particles.
 
-> The radiation flag is only added to particles, if `RAD_MARK_PARTICLE` ≠ 1. Adding the radiation falg costs memory.
+> The radiation flag is only added to particles, if `RAD_MARK_PARTICLE` ≠ 1. Adding the radiation flag costs memory.
 
 > In future updates, the radiation will only be computed using an extra particle species. Therefore, this setup will be subject to further changes.
 
