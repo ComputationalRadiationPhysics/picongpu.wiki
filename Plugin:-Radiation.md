@@ -12,7 +12,7 @@ Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.o
 |----------|---------|
 | <img src="http://latex.codecogs.com/svg.latex?\vec{r}_k(t)" border="0"/> | The position of particle *k* at time *t*. |
 | <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/> | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
-| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Time derivative of <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/>) |
+| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Time derivative of the normalized speed.) |
 | <img src="http://latex.codecogs.com/svg.latex?t" border="0"/> | Time |
 | <img src="http://latex.codecogs.com/svg.latex?\vec{n}" border="0"/> | Unit vector pointing in the direction where the far field radiation is observed. |
 | <img src="http://latex.codecogs.com/svg.latex?\omega" border="0"/> | The circular frequency of the radiation that is observed. |
