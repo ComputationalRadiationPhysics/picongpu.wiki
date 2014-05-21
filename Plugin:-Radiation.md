@@ -6,12 +6,7 @@ The spectrally resolved far field radiation of charged macro particles (usually 
 
 Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential) to calculate the emitted electromagnetic spectra for different observation directions.
 
->$$
->\frac{\operatorname{d}^2I}{\operatorname{d}\Omega \operatorname{d} \omega} \left( \omega, \vec n  \right)
->$$
->![equation](http://latex.codecogs.com/gif.latex?1%2Bsin%28mc%5E2%29%0D%0A)
-
-> <img src="http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}{\Omega}\operatorname{d}\omega}\left(\omega,\vec{n}\right)=\frac{a}{b}" border="0"/>
+> <img src="http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}{\Omega}\operatorname{d}\omega}\left(\omega,\vec{n}\right)=\left|\sum\limits_{k=1}^{N}\int\limits_{-\infty}^{+\infty}\frac{\vec{n}\times\left[\left(\vec{n}-\vec{\beta}\right)\times\dot{\vec{\beta}}\right]}{\left(1-\vec{\beta}\cdot\vec{n}\right)^2}{right|^2" border="0"/>
 
 Currently this allows to predict the emitted radiation from plasmas if it can be described by classical means.
 Not considered are emissions from ionization, Compton scattering or any bremsstrahlung that originate from scattering on scales smaler than the PIC cell size. 
