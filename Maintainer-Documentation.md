@@ -13,6 +13,20 @@ We collect administrative tasks and policies here.
 
 ### How to Draft a new Release
 
-- how to collect & write the change log
-- version names
-- back porting bug fixes
+**how to collect & write the change log**
+
+  - create a release branch from `dev`: `git checkout -b release-<to-be-tag-name>`
+  - get all logs from `git log --oneline --graph --decorate --first-parent` in `dev`
+  - read the issues related to it and group bugs/features/misc
+  - now compare the changes in `.param` and `.unitless` files *again*, make sure they are highlighted in the change log: `cd src/picongpu/include/simulation_defines/ ; git diff master.. .`
+  - commit the change log
+  - publish the release branch and "wait" for further bug fixes only
+  - start a pull request to `master` (ideally, this should be a fast-forward)
+  - **tag** the new commit in `master` (see below)
+  - sync back the change log and version changes to `dev` with a new pull request from `master`
+
+**version names**
+
+to do
+
+**back porting bug fixes**
