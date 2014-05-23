@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > Developer Documentation
 
 ***
 
-If you want to contribute to the development of PIConGPU - this chapters is for you! Thank you already in advance and let us know if we can help you.
+If you want to contribute to the development of PIConGPU - this chapter is for you! Thank you already in advance and let us know if we can help you.
 
 ## Contents
 
