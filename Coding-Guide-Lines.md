@@ -102,7 +102,7 @@ functionName( ... )  /* name params */
 **this section will be moved somewhere else!**
 - `master` -> `tags`: `alpha`, `beta`, `1.0`
 - `dev` -> `release-...` -> `master` (tagged commit)
-- `topic-myNewFeature` or `feature-myNewFeature` ?
+- `topic-myNewFeature`
 - `fix-aHotfixName`
 
 # Auto-Testing via ?
