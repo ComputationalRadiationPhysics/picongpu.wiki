@@ -19,7 +19,7 @@ We collect administrative tasks and policies here.
   - get all logs from `git log --oneline --graph --decorate --first-parent` in `dev`
   - read the issues related to it and group bugs/features/misc
   - now compare the changes in `.param` and `.unitless` files *again*, make sure they are highlighted in the change log: `cd src/picongpu/include/simulation_defines/ ; git diff master.. .`
-  - find related issues with `git blame <pathToParam-File>` - use the commits sha to search for the issue on GitHub (use the top row search bar)
+  - find related issues with `git blame <pathToParam-File>` - use the commits sha to search for the issue on GitHub (use the top row search bar) or via `git log <sha>` **todo:** write a script that finds the associated pulls itself
   - commit the change log
   - publish the release branch and "wait" for further bug fixes only
   - start a pull request to `master` (ideally, this should be a fast-forward)
