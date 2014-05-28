@@ -26,6 +26,10 @@ We collect administrative tasks and policies here.
   - **tag** the new commit in `master` (see below)
   - sync back the change log and version changes to `dev` with a new pull request from `master`
 
+**port the pre-release wiki changes**
+
+Port the wiki changes from the [[Pre-Release-Content]] pages in the wiki.
+
 **version names**
 
 to do
