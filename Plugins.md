@@ -25,7 +25,7 @@ This section introduces PIConGPUs plugin system and will show you how to setup a
                --elec_cnt.period 100"
   ```
     
-  - The variable defines that you want to use the `png` plugin for electron densities (`png_e`) to create an image of the simulation area's `yz` axis, at slice point 0.5 (50%) in the directory `pngElectronsYZ` every `64`timesteps.
+  - The variable defines that you want to use the `png` plugin for electron densities (`png_e`) to create an image of the simulation area's `yz` axis, at slice point 0.5 (50%) in the directory `pngElectronsYZ` every `64` timesteps.
 
   - When you start a new simulation run, PIConGPU will recognize this plugin setting and create png images in the simOutput directory of your `lw_test_01` simulation run: `$PIC_RUNS/lw_test_01/simOutput/pngElectronsYZ`.
 
