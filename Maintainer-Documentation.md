@@ -29,6 +29,7 @@ We collect administrative tasks and policies here.
 **port the pre-release wiki changes**
 
 Port the wiki changes from the [[Pre-Release-Content]] pages in the wiki.
+Remember to fix the title, i.e. remove any `PR:` prefix.
 
 **version names**
 
