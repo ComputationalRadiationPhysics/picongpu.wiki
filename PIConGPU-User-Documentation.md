@@ -16,4 +16,5 @@ The material below can be seen as a tutorial on using PIConGPU and should be fol
 
 Further material:
 
+ - [[Troubleshooting|Troubleshooting]]
  - [[Available configuration flags|Configuration flags]]
