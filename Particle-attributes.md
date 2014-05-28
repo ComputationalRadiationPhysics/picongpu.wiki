@@ -8,7 +8,7 @@ From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142
 
 ***
 ### Available Particle Attributes
-The attributes of all particles can be found in '$PICSRC/src/picongpu/include/simulation_defines/param/particleDefinition.param'
+The attributes of all particles can be found in `$PICSRC/src/picongpu/include/simulation_defines/param/particleDefinition.param`.
 
 Those are:
 - position_pic
