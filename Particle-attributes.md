@@ -5,13 +5,14 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 ### Available Particle Attributes
 The attributes of all particles can be found in `$PICSRC/src/picongpu/include/simulation_defines/param/particleDefinition.param`.
 
-Those are:
-- position_pic
-- momentum
-- momentumPrev (only with the Radiation plugin)
-- weighting
-- radiationFlag (only with the Radiation plugin)
-- globalCellIdx_pic
+| Attribute name | Description |
+| ------------ | ----------------- |
+| position_pic | |
+| momentum | |
+| momentumPrev | (only with the Radiation plugin) |
+| weighting | |
+| radiationFlag | (only with the Radiation plugin) |
+| globalCellIdx_pic | |
 
 Continue with "[[Plugins|Plugins]]".
 
