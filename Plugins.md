@@ -15,7 +15,7 @@ This section introduces PIConGPUs plugin system and will show you how to setup a
 
   - Which plugins are used at runtime can be configured in your simulation's `.cfg` file. Let us assume you installed your LaserWakefield simulation in `$PIC_PARAM/lw/` as described [here](PIConGPU-User-Documentation#wiki-Starting-a-Simulation), the configuration file would be `$PIC_PARAM/lw/submit/0001gpus.cfg`.
 
-  - Open the file and go to the `Optional Variables` section. Here you can modify or define new TBG variables for plugins. Directly below the existing `TBG_pngYX`, define a new variable: `TBG_pngXZ="--png_e.period 64 --png_e.axis yz --png_e.slicePoint 0.5 --png_e.folder pngElectronsYZ"`.
+  - Open the file and go to the `Optional Variables` section. Here you can modify or define new TBG variables for plugins. Directly below the existing `TBG_pngYX`, define a new variable: `TBG_pngYZ="--png_e.period 64 --png_e.axis yz --png_e.slicePoint 0.5 --png_e.folder pngElectronsYZ"`.
 
   - Now, we need to tell PIConGPU to actually use our new variable. To do this, add it to the `TBG_plugins` variable in the same file like this:
   ```
