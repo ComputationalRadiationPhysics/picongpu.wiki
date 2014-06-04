@@ -64,19 +64,3 @@ Developers can chose to apply algorithms either on the window covered by the mov
 In the second case, use `MovingWindow::getInstance().getDomainAsWindow(currentStep)` to obtain a window for the complete global (and local) domain.
 
 Note: For simulations started without `-m`, the moving window is always equivilant to the global domain.
-
-
-### Old naming scheme (deprecated)
-
- - *domainSize*: size of the simulation grid for a GPU
- - *domainOffset*: offset of the simulation grid of a GPU within the total simulation grid
-
- - *globalDomainSize*: size of the currently computed part of the simulation grid (moving window)
- - *globalDomainOffset*: offset of the currently computed part of the simulation grid (moving window) within the total simulation grid
-
- - *localDomainOffset*: offset of the simulation grid of a GPU from the start of the currently computed part (moving window). 0 for all GPUs for which *domainOffset > globalDomainOffset* 
-
-
-In the below image, the currently computed part of the simulation grid (moving window) is marked as a hatched area.
-Note that for simulations which do not use moving window, the currently computed part of the simulation grid always spans the total simulation grid.
-[[https://github.com/ComputationalRadiationPhysics/picongpu/raw/master/doc/images/domains.png]]
