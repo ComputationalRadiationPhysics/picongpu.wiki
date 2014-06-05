@@ -24,7 +24,6 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 
 ----particles/          <-- all particle species
 ------e/                <-- electrons
---------_ghosts         <-- internal ghost cell information for moving window
 --------globalCellIdx/  <-- group of global cell IDs
 ----------x             <-- x-dimension component of cell IDs
 ----------y
@@ -36,9 +35,7 @@ The HDF5Writer plugin produces one parallel HDF5 file per timestep (depending on
 
 ### Restarts and Moving Window
 
-PIConGPU allows to [[restart simulations|Restarting a simulation]] from *checkpoint* data. Considering HDF5Writer, checkpoint files contain *ghost* information when *moving window* is enabled for the simulation run.
-
-Ghost datasets are stored in the special `_ghosts` group in the HDF5 file and contain the guard cells of the simulation grid (recall that the simulation grid is split in *core*, *border* and *guard* cells). They are called ghosts as they do not exist in the physical domain and should not be used for visualization or analysis. However, they are required to enable restarts.
+PIConGPU allows to [[restart simulations|Restarting a simulation]] from *checkpoint* data. Considering HDF5Writer, checkpoint files can contain different data than standard simulation dumps, especially if *moving window* is activated. Note that the data to be stored in dumps can be configured by the user while the checkpoint data cannot not be modified. As a result, you should not base any of your data analysis on checkpoint files but always create dumps using `--hdf5.period` if output data is required.
 
 
 ### Accessing HDF5 Files
