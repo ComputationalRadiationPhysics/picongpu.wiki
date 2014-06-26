@@ -1,12 +1,22 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > HDF5
 
 
-
-
 ### What does this plugin do?
 Stores simulation data such as fields and particles along with domain information,
 conversion units etc. as [HDF5](http://www.hdfgroup.org/HDF5/) files. It uses [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for writing HDF5 data. 
 It is used for post-simulation analysis and for **restarts** of the simulation after a crash or an intended stop. 
+
+### Corresponding .param file
+
+The corresponding `.param` file is `fileOutput.param` (**before beta-rc6**: `unitless/fileOutput.unitless`).
+
+One can e.g. disable the output of particles by setting:
+```c++
+/* output all species */
+typedef VectorAllSpecies FileOutputParticles;
+/* disable */
+typedef bmpl::vector0< > FileOutputParticles;
+```
 
 ### How to set it up?
 You can use `--hdf5.period` and `--hdf5.file` to specify the output period and path and name of
