@@ -29,7 +29,7 @@ namespace Alice /* no spaces */
 } // namespace Clair
 ```
 ## 2. Pre-Compiler
-  - Makros are written `ALL_UPPERCASE` and can use `_`
+  - Macros are written `ALL_UPPERCASE` and can use `_`
   - Align nested pre-compiler commands
 
 ```c++
@@ -39,7 +39,7 @@ namespace Alice /* no spaces */
 #    endif
 #endif
 ```
-  - Makros with newlines: align `\` symbol to column 80
+  - Macros with newlines: align `\` symbol to column 80
   - Describe how PreProcessor Macros are unrolled ([excellent example](https://github.com/psychocoderHPC/picongpu/blob/0930b85113477777a908ac04829ae5cb82c2adc5/src/libPMacc/include/algorithms/ForEach.hpp#L63-L80))
   
 ```c++
