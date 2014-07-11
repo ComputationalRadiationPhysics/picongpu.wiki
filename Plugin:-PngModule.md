@@ -7,7 +7,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 ### What does this plugin compute?
 This plugin generates **images in the png format** for slices through the simulated volume.
 It allows to draw either **ion or electron density** togeter with electric, magnetic and/or current field values. The exact field values, their coloring und their normalization can be set using `*.param` files.
-It is a very rudimental and useful tool to get a first impression on what happens in the simulation and to verify that the parameter set choosen leads to  the desired physics. 
+It is a very rudimentary and useful tool to get a first impression on what happens in the simulation and to verify that the parameter set chosen leads to  the desired physics. 
 > In the near future, this plugin might be replaced by the *insituvolvis* live and interactive 3D visualization. 
 
 
@@ -22,13 +22,13 @@ Next to the command line arguments, the two param files ` visualization.param` a
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
 | `--png_e.period` | This flag requires an integer value that specifies at what periodicity the png pictures should be created. E.g. setting `--png_e.period 100` generates images for the *0th, 100th, 200th, ...* time step. There is no default. If flags are not set, no pngs are created. |
-| `--png_e.axis` | Set 2D slice through 3D volume that will be drawn. Combine two of the three diemsion `x`, `y`and `z`, the define a slice. E.g. setting `--png_e.axis yz` draws both the y and z dimesion and performes a slice in x-direction. |
-| `--png_e.slicePoint` | Specifies at what ratio of the totel depth of the remaining dimenson, the slice should be performed. The value given shoulf lie between `0.0`and `1.0`.  |
+| `--png_e.axis` | Set 2D slice through 3D volume that will be drawn. Combine two of the three dimensions `x`, `y`and `z`, the define a slice. E.g. setting `--png_e.axis yz` draws both the y and z dimension and performes a slice in x-direction. |
+| `--png_e.slicePoint` | Specifies at what ratio of the total depth of the remaining dimension, the slice should be performed. The value given should lie between `0.0`and `1.0`.  |
 | `--png_e.folder` | Name of the folder, where all pngs for the above setup should be stored. |
 
 These flags use `boost::program_options`'s `multitoken()`. Therefore, **several setups** can be specified e.g. to draw different slices. 
-The order of the flags is imporant in this case.
-E.g. in the following example, two diffent slices are visualized and stored in different directories:
+The order of the flags is important in this case.
+E.g. in the following example, two different slices are visualized and stored in different directories:
 ```bash
 picongpu [more args]
 --png_e.period 100  # first 
@@ -42,11 +42,11 @@ picongpu [more args]
 ```
 
 
-**Specifing the field values using** `visualization.param` 
+**Specifying the field values using** `visualization.param` 
 
-Depending on the used pefix in the command line flags, electron and/or ion density is drawn. 
+Depending on the used prefix in the command line flags, electron and/or ion density is drawn. 
 Additionally to that, three field values can be visualized together with the particle density.
-In order to set up the visulzed field values, the `visualization.param` needs to be changed.
+In order to set up the visualized field values, the `visualization.param` needs to be changed.
 In this file, a variety of other parameters used for the PngModule can be specified. 
 
 The ratio of the image can be set. 
@@ -58,8 +58,8 @@ const double scale_image = 1.0;
 /*if true image is scaled if cellsize is not quadratic, else no scale*/
 const bool scale_to_cellsize = true;
 ```
-In order to scale the image, `scale_to_cellsize`needs to be set tu `true` and `scale_image` needs to specify the x/y ratio of the image. 
-> not shure if  `scale_image` specifies x/y or y/x ratio
+In order to scale the image, `scale_to_cellsize`needs to be set to `true` and `scale_image` needs to specify the x/y ratio of the image. 
+> not sure if  `scale_image` specifies x/y or y/x ratio
 
 It  is possible to draw the borders between the GPUs used as white lines. 
 This can be done by setting the parameter `white_box_per_GPU` in `visualization.param` to `true`
@@ -87,7 +87,7 @@ Since an adequate color scaling is essential, there several option the user can 
 #define EM_FIELD_SCALE_CHANNEL3 -1
 ```  
 In the above example, all channels are set to **auto scale**.
-**Be careful**, when using other narmalizations than auto scale, because depending on your set up, the normalization might fail due to parameters not set by PIConGPU. *Use the other normalization options only in case of the specified scenarios or if you know, how the scaling is computed. *
+**Be careful**, when using other normalizations than auto scale, because depending on your set up, the normalization might fail due to parameters not set by PIConGPU. *Use the other normalization options only in case of the specified scenarios or if you know, how the scaling is computed. *
 
 
 You can also add opacity to the particle density and the three field values:
@@ -136,18 +136,18 @@ DINLINE float_X preChannel3(const float3_X& field_B, const float3_X& field_E, co
 {
     /* Channel3
      * computes the negative values of the y-component of the electric field
-     * positiv field_E.y() return as negative values and are NOT drawn */
+     * positive field_E.y() return as negative values and are NOT drawn */
     return -float_X(1.0) * field_E.y();
 }
 ```
 
-Only positiv values are drawn. Negative values are clipped to zero. 
+Only positive values are drawn. Negative values are clipped to zero. 
 In the above example, this feature is used for `preChannel3`. 
 
 
 **Defining coloring schemes in** `visColorScales.param` 
 
-There are several predifined color schemes available:
+There are several predefined color schemes available:
 
 - none (do not draw anything)
 - gray
@@ -187,7 +187,7 @@ For most cases, using the predefined colors should be enough.
 
 
 ### Output
-The ouput of this plugin are pngs stored in the directories specified by `--png_e.folder` or `--png_i.folder`.
+The output of this plugin are pngs stored in the directories specified by `--png_e.folder` or `--png_i.folder`.
 There can be as many of these folders as the user wants.
 The pngs follow a naming convention:
 ```c++
@@ -196,7 +196,7 @@ PngImageElectrons_yx_0.5_002000.png
 First, either `PngImageElectrons` or `PngImageIons` specify the particle type. 
 Following the underscore, the drawn dimensions are given.
 Then the slice ratio, specified by `--png_e.slicePoint`or `--png_i.slicePoint`, is stated in the file name.
-The last part of the file name is a 6 digit number, specifing the simulation time step, at which the picture was created. 
+The last part of the file name is a 6 digit number, specifying the simulation time step, at which the picture was created. 
 This naming convention allows to put all pngs in one directory and still be able to identify them correctly. 
 
 
