@@ -6,7 +6,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ### What does this plugin compute?
 This plugin generates **images in the png format** for slices through the simulated volume.
-It allows to draw either **ion or electron density** togeter with electric, magnetic and/or current field values. The exact field values, their coloring und their normalization can be set using `*.param` files.
+It allows to draw either **ion or electron density** together with electric, magnetic and/or current field values. The exact field values, their coloring and their normalization can be set using `*.param` files.
 It is a very rudimentary and useful tool to get a first impression on what happens in the simulation and to verify that the parameter set chosen leads to  the desired physics. 
 > In the near future, this plugin might be replaced by the *insituvolvis* live and interactive 3D visualization. 
 
