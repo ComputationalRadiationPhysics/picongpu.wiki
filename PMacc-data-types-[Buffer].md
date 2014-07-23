@@ -2,15 +2,15 @@ You are here: [[Home|Home]] > Developer Documentation
 
 ***
 
-This page give an overview of the most impotent data types in PMacc.
+This page give an overview of the container in PMacc.
 
 ### Naming
 
 `Buffer` = is a container that point or holds memory
 
 ### array based buffers
-- Buffers are located in `libPMacc/include/memory/buffers`
-- Buffers can be container of real memory those are located on an accelerator/host or container those were a combination real memory buffers.
+- array buffers are located in `libPMacc/include/memory/buffers`
+- buffers can be container of real memory those are located on an accelerator/host or container those were a combination real memory buffers
 
 #### buffers with real memory
 
@@ -47,3 +47,16 @@ In the most cases this buffer types are a combination of `[memory location]Buffe
   - every `GridBuffer` can accessed by a enum
   - exchanges can be set separate for on `GridBuffer` or for all
   - the used iterator `MultiBox` has a small memory footprint in contrast to multiple `GridBuffers`
+
+### Particle buffers
+
+Particle buffer are located in `libPMacc/include/particles/memory/buffers`
+
+- `HeapBuffer`
+  - not longer needed and supported after we switched to the memory controller `mallocMC`
+- `RingBuffer`
+  - not longer needed and supported after we switched to the memory controller `mallocMC`
+- `StackExchangeBuffer`
+  - ???
+- `ParticleBuffer`
+  - cool stuff
