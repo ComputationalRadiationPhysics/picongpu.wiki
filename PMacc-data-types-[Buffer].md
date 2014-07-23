@@ -6,7 +6,7 @@ This page give an overview of the most impotent data types in PMacc.
 
 ### Naming
 
-`*Buffer` = is a container that holds memory
+`Buffer` = is a container that point or holds memory
 
 ### array based buffers
 - Buffers are located in `libPMacc/include/memory/buffers`
