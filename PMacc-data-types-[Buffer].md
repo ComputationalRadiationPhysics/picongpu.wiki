@@ -6,7 +6,7 @@ This page gives an overview of the data containers in PMacc.
 
 ### Naming
 
-`Buffer` is a container that point or holds memory
+`Buffer` is a container that holds or points to memory
 
 ### Array Based Buffers
 - array buffers are located in `libPMacc/include/memory/buffers`
