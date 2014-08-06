@@ -42,6 +42,13 @@ In the most cases buffer types are a combination of `[memory location]Buffer` (t
   - complex buffer that contains a `DeviceBuffer` and a `HostBuffer` 
   - `ExchangeBuffer` can be added at runtime for every surface of the memory (1D -- <=2 exchanges, 2D -- <= 8 exchanges, 3D -- <=26 exchanges)
   - contains methods for asynchronous communication of the exchanges
+  - definition: `GridBuffer<DataType, DIM1> *myGridBuffer;`
+  - initialization: `myGridBuffer = new GridBuffer<DataType, DIM1 > (DataSpace<DIM1 > (NumberOfElements));`
+  - copy to host: `myGridBuffer->deviceToHost();`
+  - get pointer to memory on host: `myGridBuffer->getHostBuffer().getBasePointer()`
+  - get pointer to memory on the device: `myGridBuffer->getDeviceBuffer().getDataBox()`
+  - free buffer: `__delete(myGridBuffer);`
+  - delete data on device: `myGridBuffer->getDeviceBuffer().reset(false);`
 - `MultiGridBuffer`
   - creates multiple `GridBuffer`s of the same native data type and size in one big memory chunk
   - every `GridBuffer` can be accessed by an enum
