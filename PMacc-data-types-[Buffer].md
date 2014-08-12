@@ -10,7 +10,8 @@ This page gives an overview of the data containers in PMacc.
 
 ### Array Based Buffers
 - array buffers are located in `libPMacc/include/memory/buffers`
-- buffers can be a container of real memory, those are located on an accelerator/host or container those were a combination real memory buffers _(axl: that sentence is not clear to me)_
+- buffers can be a container of real memory, which is located on either an accelerator/host or both 
+- buffers can can be constructed from a combination of other buffers 
 
 #### Buffers with Real Memory
 
