@@ -13,3 +13,7 @@ The keyword `auto` is only available since C++11. BOOST_AUTO does exactly that a
 *Syntax:*
 - first argument: variable name that you want to use
 - second argument: initialization
+
+***
+**Usage of `[...]` brackets**  
+*What does that do exactly and when is it used?*
