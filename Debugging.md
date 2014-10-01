@@ -33,6 +33,8 @@ mpiexec <mpi flags> cuda-memcheck --tool <memcheck|racecheck> picongpu ...
 
 [Manual](http://docs.nvidia.com/cuda/cuda-gdb/).
 
+(!) Compile with `nvcc -g -G <...>` if you want to set device-side breakpoints.
+
 ```bash
 cd <path>/simOutput
 cuda-gdb --args <path2picongpu> -d 1 1 1 -g <...> -s 100 <...> 
