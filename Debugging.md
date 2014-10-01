@@ -32,3 +32,13 @@ mpiexec <mpi flags> cuda-memcheck --tool <memcheck|racecheck> picongpu ...
 *Single-Node device-side*
 
 [Manual](http://docs.nvidia.com/cuda/cuda-gdb/).
+
+```bash
+cd <path>/simOutput
+cuda-gdb --args <path2picongpu> -d 1 1 1 -g <...> -s 100 <...> 
+```
+in `cuda-gdb`:
+```gdb
+b <FileName>:<LineNumber>
+r
+```
