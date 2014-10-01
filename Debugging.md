@@ -13,6 +13,8 @@ mpiexec <mpi flags> valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valg
 
 ### MPI + GDB
 
+*Multi-Node Host-Side*
+
 Login into an interactive shell/batch session with X-forwarding `ssh -X`.
 Launch PIConGPU with `gdb` and trigger start and back trace automatically:
 ```bash
@@ -24,3 +26,9 @@ mpiexec <mpi flags> xterm -e gdb -ex r -ex tb --args picongpu ...
 ```bash
 mpiexec <mpi flags> cuda-memcheck --tool <memcheck|racecheck> picongpu ...
 ```
+
+### CUDA-GDB
+
+*Single-Node device-side*
+
+[Manual](http://docs.nvidia.com/cuda/cuda-gdb/).
