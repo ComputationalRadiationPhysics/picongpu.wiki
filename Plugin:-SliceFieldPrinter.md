@@ -32,7 +32,7 @@ The first slice is a cut along the x-y axis. It is printed avery 100th step. It 
 The second slice is a cut along the y-z axis. It is printed avery 50th step. It cuts through the first quarter of the x-axis and the data is stored in files like `slice2_100.dat`.
 
 ### Output
-The output is stored in an ASCII file for every time step selected by `.frequency`, see *How to set it up?*).
+The output is stored in an ASCII file for every time step selected by `.frequency` (see *How to set it up?*).
 The 2D slice is stored as lines and rows of the ASCII file.
 Spaces seperate rows and newlines seperate lines.
 Each entry is of the format `{1.1e-1,2.2e-2,3.3e.3}` giving each value of the evctor field seperatly e.g. `{E_x,E_y,E_z}`.
