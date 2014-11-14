@@ -25,7 +25,7 @@ This plugin **supports using multiple slices**. By setting the command line argu
 As an example, the following command line will create two slices:
 ```bash
 picongpu ...  
---FieldE.frequency 100 --FieldEfileName slice1 --FieldE.plane 2 --FieldE.slicePoint 0.5
+--FieldE.frequency 100 --FieldE.fileName slice1 --FieldE.plane 2 --FieldE.slicePoint 0.5
 --FieldE.frequency  50 --FieldE.fileName slice2 --FieldE.plane 0 --FieldE.slicePoint 0.25
 ```
 The first slice is a cut along the x-y axis. It is printed avery 100th step. It cuts through the middle of the z-axis and the data is stored in files like `slice1_100.dat`.
