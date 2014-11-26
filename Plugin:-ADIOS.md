@@ -6,7 +6,7 @@ Stores simulation data such as fields and particles as [ADIOS](https://www.olcf.
 
 ### Corresponding .param file
 
-The corresponding `.param` file is `fileOutput.param` (**before beta-rc6**: `unitless/fileOutput.unitless`).
+The corresponding `.param` file is `fileOutput.param`.
 
 One can e.g. disable the output of particles by setting:
 ```c++
@@ -21,6 +21,14 @@ You can use `--adios.period` and `--adios.file` to specify the output period and
 the created fileset. For example, `--adios.period 128 --adios.file simData` will write the simulation data
 to files of the form `simData_0.bp, simData_128.bp` in the default simulation output directory every 128 steps.
 Note that this plugin will only be available if ADIOS is found during compile configuration.
+
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--adios.period`| Period after which simulation data should be stored on disk. Default is `0`, which means that no data is stored. |
+| `--adios.file` | Relative or absolute fileset prefix for simulation data. If relative, files are stored under `simOutput`. Default is `simDataAdios`. |
+| `--adios.compression` | For ADIOS 1.7.0+, set data transform compression method. See `adios_config -m` for which compression methods are available. |
+| `--adios.aggregators` | Set number of I/O aggregator nodes for ADIOS `MPI_AGGREGATE` transport method. |
+| `--adios.ost` | Set number of I/O OSTs for ADIOS `MPI_AGGREGATE` transport method. |
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
