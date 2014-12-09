@@ -6,6 +6,8 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 This page describes the internal naming scheme for domain and window offsets and sizes in PIConGPU as described in this [issue](https://github.com/ComputationalRadiationPhysics/picongpu/issues/128).
 
+Domains in PIConGPU are always for grid-based quantities and are due to that measured in **number of cells**.
+
 [[images/domains.png]]
 
 #### Selections
