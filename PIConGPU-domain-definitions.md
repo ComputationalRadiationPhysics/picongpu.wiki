@@ -55,6 +55,9 @@ PIConGPU uses a *moving window* when started with the `-m` command line paramete
 It enables simulations that use a moving laser pulse to focus on the pulse for an infinite amount of timesteps while using a fixed simulation grid size.
 The moving window selects only a subvolume (in y-direction) of the complete global domain for simulation
 (the y-size of one GPU is subtracted).
+
+After the slide, the global domain offset is increased by the y-size of one GPU while the global domain size stays constant.
+
 During the simulation, GPUs slide from the top to the bottom of the simulation grid as the moving window progresses. The following image illustrates this behavior:
 
 [[images/moving_window.png]]
