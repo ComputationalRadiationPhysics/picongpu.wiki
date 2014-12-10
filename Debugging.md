@@ -44,3 +44,5 @@ in `cuda-gdb`:
 b <FileName>:<LineNumber>
 r
 ```
+
+Another nice method to set the debug flags for PIConGPU can be used after [configuring](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Configure-an-example) an example. Just use `ccmake .` in your `build` directory and a GUI with a list of flags pops up. Press `t` for this toggles the advanced mode. Useful flags to set on are `SHOW_CODELINES` , `CUDA_BLOCKING_KERNELS` and most importantly the value of `CUDA_NVCC_DEBUG_FLAGS` should be set to `-g;-G`. After manipulating the flags press `c` to configure the make files and generate them by pressing `g`.
