@@ -10,13 +10,13 @@ This section shows you how to modify example configurations to fit your own simu
   - Modify any of the existing `.cfg` files in `$PIC_PARAM/lw/submit`, e.g. `0008gpus.cfg` to create a configuration for the desired number of GPUs to use.
 
   - cfg files consist of three sections, *Required Variables*, *Optional Variables* and *Program Parameters*.
-   A detailled description of all used and possible variables for this file can be found in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg). Here, only a some important variables are described. These variables are passed as command line parameters to PIConGPU (as described in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg)).
+   A detailed description of all used and possible variables for this file can be found in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg). Here, only some important variables are described. These variables are passed as command line parameters to PIConGPU (as described in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg)).
 
   - `TBG_gpu_x/y/z` set the number of GPUs in each dimension.
   - `TBG_gridSize` sets the dimensions of the simulation grid.
   - `TBG_steps` sets the number of timesteps/iterations to simulate.
 
-  - Besides required variables, any number of existing or user-specified optional variables can be used to pass additional parameters. For example, you should create a new variable for each plugin to want to use which declares all command line parameters for that plugin. This variable than needs to be added to `TBG_plugins` which tells TBG to add it to the PIConGPU command line.
+  - Besides required variables, any number of existing or user-specified optional variables can be used to pass additional parameters. For example, you should create a new variable for each plugin to want to use which declares all command line parameters for that plugin. This variable then needs to be added to `TBG_plugins` which tells TBG to add it to the PIConGPU command line.
 
   - For example, to use the HDF5/libSplash plugin, declare the following variable and add it to `TBG_plugins`:
     `TBG_hdf5="--hdf5.period 100 --hdf5.file simData"`.
