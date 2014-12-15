@@ -55,6 +55,14 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
   - References and Pointers are part of the Type (no space), e.g. `foo( int* i, float& b )`
 
 ## 4. Functions, Functors, Members, ...
+  - omit curly braces for one-liners
+
+```c++
+if( a == b )
+     do(c);
+do(d);
+```
+  
   - braces on new lines (*Yeah, East Coast Style!*)
 
 ```c++
