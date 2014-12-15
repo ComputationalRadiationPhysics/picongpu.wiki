@@ -59,8 +59,9 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 
 ```c++
 if( a == b )
-     do(c);
-do(d);
+     myFunction(c);
+
+somethingElse();
 ```
   
   - braces on new lines (*Yeah, East Coast Style!*)
