@@ -2,6 +2,44 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 ***
 
+## Add Additional Log Information
+
+You can add additional information to your output by adding `-DPIC_VERBOSE_LVL=<N>` and `-DPMACC_VERBOSE_LVL=<M>` to your `cmake` options during compile time (or use `ccmake .` afte `$PICSRC/configure [...]`).
+
+To activate multiple levels, simply **add them**.
+
+### PIConGPU Log Levels
+
+From [src/picongpu/include/debug/PIConGPUVerbose.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/f9c0a0ae9341710cddd1ab902d6a68e7152aba37/src/picongpu/include/debug/PIConGPUVerbose.hpp#L38-L44):
+
+```c++
+DEFINE_LOGLVL(0,NOTHING);
+DEFINE_LOGLVL(1,PHYSICS);
+DEFINE_LOGLVL(2,DOMAINS);
+DEFINE_LOGLVL(4,CRITICAL);
+DEFINE_LOGLVL(8,MEMORY);
+DEFINE_LOGLVL(16,SIMULATION_STATE);
+DEFINE_LOGLVL(32,INPUT_OUTPUT);
+```
+
+### libPMacc Log Levels
+
+From [src/libPMacc/include/debug/PMaccVerbose.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/776026b12f2a327a01836fd6c636da05f65086df/src/libPMacc/include/debug/PMaccVerbose.hpp#L40-L46):
+
+```c++
+DEFINE_LOGLVL(0,NOTHING);
+DEFINE_LOGLVL(1,MEMORY);
+DEFINE_LOGLVL(2,INFO);
+DEFINE_LOGLVL(4,CRITICAL);
+DEFINE_LOGLVL(8,MPI);
+DEFINE_LOGLVL(16,CUDA_RT);
+DEFINE_LOGLVL(32,COMMUNICATION);
+```
+
+***
+
+## Parallel Debugging
+
 This page collects some useful hints about how to debug a hybrid (CUDA + device) parallel (MPI) application.
 
 ### MPI + Valgrind
