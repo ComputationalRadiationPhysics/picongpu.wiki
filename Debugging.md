@@ -55,7 +55,7 @@ Consider activating at least the following [cmake flags](https://github.com/Comp
 
 On more information on the flags or how to use `ccmake`, see our [documentation on available cmake flags](Configuration-flags).
 
-*A warning on debug flags:* using `-g`/`-G` usually implies *no code optimization* or `-O0`. That might *alter* your code which could make it hard to track down a *race condition*.
+*A warning on debug flags:* using `-g`/`-G` usually implies *no code optimization* or `-O0`. That might *alter* your code and can make it hard to track down a *race conditions*.
 
 ***
 
