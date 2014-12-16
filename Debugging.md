@@ -2,13 +2,20 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 ***
 
-## Add Additional Log Information
+# Add Additional Log Information
 
-You can add additional information to your output by adding `-DPIC_VERBOSE_LVL=<N>` and `-DPMACC_VERBOSE_LVL=<M>` to your `cmake` options during compile time (or use `ccmake .` afte `$PICSRC/configure [...]`).
+You can add additional information to your output by adding `-DPIC_VERBOSE_LVL=<N>` and `-DPMACC_VERBOSE_LVL=<M>` to your `cmake` options during compile time (or use `ccmake .` after `$PICSRC/configure [...]`).
 
 To activate multiple levels, simply **add them**.
 
-### PIConGPU Log Levels
+**Example:**
+
+```bash
+# PHYSICS (1) + CRITICAL(4) + SIMULATION_STATE(16)
+$PICSRC/configure -c "-DPIC_VERBOSE_LVL=21" ../paramSets/lwfa
+```
+
+## PIConGPU Log Levels
 
 From [src/picongpu/include/debug/PIConGPUVerbose.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/f9c0a0ae9341710cddd1ab902d6a68e7152aba37/src/picongpu/include/debug/PIConGPUVerbose.hpp#L38-L44):
 
@@ -22,7 +29,7 @@ DEFINE_LOGLVL(16,SIMULATION_STATE);
 DEFINE_LOGLVL(32,INPUT_OUTPUT);
 ```
 
-### libPMacc Log Levels
+## libPMacc Log Levels
 
 From [src/libPMacc/include/debug/PMaccVerbose.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/776026b12f2a327a01836fd6c636da05f65086df/src/libPMacc/include/debug/PMaccVerbose.hpp#L40-L46):
 
@@ -38,18 +45,18 @@ DEFINE_LOGLVL(32,COMMUNICATION);
 
 ***
 
-## Parallel Debugging
+# Parallel Debugging
 
 This page collects some useful hints about how to debug a hybrid (CUDA + device) parallel (MPI) application.
 
-### MPI + Valgrind
+## MPI + Valgrind
 
 Use the [OpenMPI supressions list](https://www.open-mpi.org/faq/?category=debugging#valgrind_clean)
 ```bash
 mpiexec <mpi flags> valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp picongpu ...
 ```
 
-### MPI + GDB
+## MPI + GDB
 
 *Multi-Node Host-Side*
 
@@ -59,13 +66,13 @@ Launch PIConGPU with `gdb` and trigger start and back trace automatically:
 mpiexec <mpi flags> xterm -e gdb -ex r -ex tb --args picongpu ...
 ```
 
-### MPI + CUDA-MEMCHECK
+## MPI + CUDA-MEMCHECK
 
 ```bash
 mpiexec <mpi flags> cuda-memcheck --tool <memcheck|racecheck> picongpu ...
 ```
 
-### CUDA-GDB
+## CUDA-GDB
 
 *Single-Node device-side*
 
