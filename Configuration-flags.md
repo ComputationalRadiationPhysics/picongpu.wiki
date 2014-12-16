@@ -7,7 +7,7 @@ To set a flag, pass it during the configuration of your parameter set:
 ```
 <pic-src-dir>/configure <parameter-set> -c "-D<FLAG>=<VALUE> -D..."
 ``` 
-Your can also use [ccmake](http://linux.die.net/man/1/ccmake) to query and set the current configuration from your CMake cache in your build directory. Some of the flags are marked as *advanced*, press `t` to toggle those.
+Your can also use [ccmake .](http://linux.die.net/man/1/ccmake) to query and set the current configuration from your CMake cache in your build directory. Some of the flags are marked as *advanced*, press `t` to toggle those.
 
 After you made your changes, *reconfigure* by pressing `c` and *regenerate* the make files by pressing `g`.
 
