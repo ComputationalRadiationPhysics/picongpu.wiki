@@ -42,6 +42,25 @@ DEFINE_LOGLVL(8,MPI);
 DEFINE_LOGLVL(16,CUDA_RT);
 DEFINE_LOGLVL(32,COMMUNICATION);
 ```
+## Show types during compile time
+
+A very useful tool to find out the resolved type of an object that produces a compile time error is:
+`PMACC_CASSERT_MSG_TYPE(pmacc_msg,pmacc_typeInfo,...)`, defined in `libPMacc/include/static_assert.hpp`   
+Therein: 
+- `pmacc_msg` can be a self-defined message but must be a valid C++ class name
+- `pmacc_typeInfo` is the type to be resolved
+- `...` must be a condition that returns `true` or `false`
+The static assert will fail if the condition is false and return the message and the resolved type.   
+*Example:*
+```c++
+PMACC_CASSERT_MSG_TYPE(
+                        This_is_the_resolved_type_of_MyObjectType,
+                        MyObjectType,
+                        1==2
+                      );
+MyObjectType myObject; // this declaration crashed for you previously
+myObject(arg1,arg2,...)
+```
 
 ## Add Debug Flags to the Code
 
