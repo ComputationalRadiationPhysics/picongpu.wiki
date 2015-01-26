@@ -29,8 +29,3 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 <sup>1</sup> Restart: Output of previous runs is overwritten.
              **Save** its files before restarting in the same directory.
-
---------------------------
->All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
-
-
