@@ -1,3 +1,7 @@
+> All wiki entries describe the dev branch. Features may be different in the current master branch. 
+
+***
+
 Before you start please read our [[README|https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/README.md]]!
 
 PIConGPU is a *scientific project*. If you **present and/or publish** scientific results that used PIConGPU, you should set a **reference** to show your support.
