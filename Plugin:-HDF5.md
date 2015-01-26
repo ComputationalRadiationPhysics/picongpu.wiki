@@ -31,6 +31,10 @@ Note that this plugin will only be available if libSplash and HDF5 is found duri
 | `--hdf5.checkpoint-file` | Relative or absolute fileset prefix for writing checkpoints. If relative, checkpoint files are stored under `simOutput/<checkpoint-directory>`. Default is `h5_checkpoint`. |
 | `--hdf5.restart-file` | Relative or absolute fileset prefix for reading checkpoints. If relative, checkpoint files are searched under `simOutput/<checkpoint-directory>`. Default is `<checkpoint-file>`. |
 
+### Additional tools
+
+To work with the produced files, a variety of tools is available, see [this article](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/HDF5).
+
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
