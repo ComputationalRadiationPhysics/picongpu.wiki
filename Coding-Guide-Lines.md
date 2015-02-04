@@ -105,7 +105,7 @@ or in a real-world example
  *
  * \tparam T_A is our first template parameter
  * \param a is our first parameter
- * \param b is our first parameter
+ * \param b is our second parameter
  */
 template<class T_A>
 HDINLINE void
