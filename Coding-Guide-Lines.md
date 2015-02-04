@@ -59,7 +59,7 @@ HDINLINE void operator()( BOOST_PP_ENUM_PARAMS(N, const T)) const
 
 ```c++
 if( a == b )
-     myFunction(c);
+     myFunction( c );
 
 somethingElse();
 ```
@@ -92,6 +92,25 @@ class XYZ;
 template<class T_A>  /* templates */
 HDINLINE void        /* compiler hints [optional newline] return type */
 functionName( ... )  /* name params */
+{
+    /* ... */
+}
+```
+
+or in a real-world example
+```c++
+/** brief description
+ *
+ * long description
+ *
+ * \tparam T_A is our first template parameter
+ * \param a is our first parameter
+ * \param b is our first parameter
+ */
+template<class T_A>
+HDINLINE void
+functionName( int a,
+              double b )
 {
     /* ... */
 }
