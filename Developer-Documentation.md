@@ -15,3 +15,9 @@ If you want to contribute to the development of PIConGPU - this chapter is for y
 * Configure your IDE/Editor
 * [[Debugging|Debugging]]
 * [[Performance analysis|Performance analysis]]
+
+## Current projects
+
+Used for private documentation by some developers:
+
+* [Ionization](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Ionization-in-PIConGPU)
