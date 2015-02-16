@@ -15,7 +15,7 @@ To enable checkpoints, add the
 flag to the PIConGPU command line, specifying the period with which checkpoints should be created.
 Each checkpoint step is added to a central checkpoint file.
 
-Plugins will receive a special notification for a checkpoint every `--checkpoints` steps in addition to the standard notification, triggered every `<plugin>.period` steps. Note that some plugins might specify additional parameters for checkpoints which must be set to enable checkpointing for this plugin.
+Plugins will receive a special notification for a checkpoint every `--checkpoints` steps in addition to the standard notification, triggered every `<plugin>.period` steps.
 
 Since restarts require most field and particle data, the HDF5Writer plugin must be enabled. Whenever a standard output notification and a checkpoint notification are triggered for HDF5Writer for the same timestep, both the checkpoint and the standard output are written. For information on other plugins, see their [[documentation|PIConGPU Plugins]].
 
@@ -44,7 +44,6 @@ Restart with the same GPU and grid configuration from the last checkpoint (1024)
 ```
 -d 2 2 2 -g 256 512 256 -s 2048 --restart 
 ```
-Note that additional plugin-specific flags might be necessary to enable restarts.
 
 
 ### Modifying Defaults for Checkpoints and Restarts
