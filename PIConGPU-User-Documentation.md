@@ -8,11 +8,12 @@ Hence, interfaces can not be expected be be stable nor is their documentation co
 The material below can be seen as a tutorial on using PIConGPU and should be followed in the proposed order.
 
 1. [[Starting a simulation|Starting-a-simulation]]
-2. [[Configure an example|Configure-an-example]]
-3. [[Particle Attributes|Particle-attributes]]
-4. Plugins: [[Introduction|Plugins]] and full [[Plugin List|PIConGPU-Plugins]]
-5. [[Post-Processing and Visualization|Post-Processing-and-visualization]]
-6. [[Restarting a simulation|Restarting-a-simulation]]
+2. [[Examples | Examples]]
+3. [[Configure an example|Configure-an-example]]
+4. [[Particle Attributes|Particle-attributes]]
+5. Plugins: [[Introduction|Plugins]] and full [[Plugin List|PIConGPU-Plugins]]
+6. [[Post-Processing and Visualization|Post-Processing-and-visualization]]
+7. [[Restarting a simulation|Restarting-a-simulation]]
 
 Further material:
 
