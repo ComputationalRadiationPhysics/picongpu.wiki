@@ -29,3 +29,7 @@ Note that this plugin will only be available if ADIOS is found during compile co
 | `--adios.compression` | For ADIOS 1.7.0+, set data transform compression method. See `adios_config -m` for which compression methods are available. This flag also influences compression for checkpoints. |
 | `--adios.aggregators` | Set number of I/O aggregator nodes for ADIOS `MPI_AGGREGATE` transport method. |
 | `--adios.ost` | Set number of I/O OSTs for ADIOS `MPI_AGGREGATE` transport method. |
+
+### Additional tools
+
+To work with the produced files, a variety of tools is available, see [this article on our HDF5 tools](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/HDF5).
