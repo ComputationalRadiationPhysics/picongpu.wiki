@@ -26,7 +26,7 @@ Note that this plugin will only be available if ADIOS is found during compile co
 | ---------------------------- | ----------- |
 | `--adios.period`| Period after which simulation data should be stored on disk. Default is `0`, which means that no data is stored. |
 | `--adios.file` | Relative or absolute fileset prefix for simulation data. If relative, files are stored under `simOutput`. Default is `simDataAdios`. |
-| `--adios.compression` | For ADIOS 1.7.0+, set data transform compression method. See `adios_config -m` for which compression methods are available. |
+| `--adios.compression` | For ADIOS 1.7.0+, set data transform compression method. See `adios_config -m` for which compression methods are available. This flag also influences compression for checkpoints. |
 | `--adios.aggregators` | Set number of I/O aggregator nodes for ADIOS `MPI_AGGREGATE` transport method. |
 | `--adios.ost` | Set number of I/O OSTs for ADIOS `MPI_AGGREGATE` transport method. |
 
