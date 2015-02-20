@@ -4,14 +4,14 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 | Plugin name | short description |
 | ------------ | ----------------- |
-| [[ADIOS|Plugin: ADIOS]] | stores simulation data as ADIOS files |
+| [[ADIOS|Plugin: ADIOS]]<sup>2</sup> | stores simulation data as ADIOS files |
 | [[BinEnergyParticles|Plugin: BinEnergyParticles]] | energy histograms for electrons and ions |
 | [[CountParticles|Plugin: CountParticles]] | count total number of macro particles |
 | CountPerSuperCell | count macro particles *per supercell* |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[FieldEnergy|Plugin: FieldEnergy]]<sup>1</sup> | *missing* @Heikman |
-| [[HDF5|Plugin: HDF5]] | stores simulation data as libSplash-flavoured HDF5 files |
+| [[HDF5|Plugin: HDF5]]<sup>2</sup> | stores simulation data as libSplash-flavoured HDF5 files |
 | [[Insituvolvis|Plugin: Insituvolvis]] | interactive 3D live visualization *currently not available* |
 | [[Intensity|Plugin: Intensity]]<sup>1?</sup> | maximum and integrated electric field along the y-direction |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
@@ -27,5 +27,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ### Notes
 
-<sup>1</sup> Restart: Output of previous runs is overwritten.
-             **Save** its files before restarting in the same directory.
+<sup>1</sup> Restart: Plugins with that flag overwrite their output of previous runs.
+             **Save** the created files of these plugins before restarting in the same directory.
+
+<sup>2</sup> Either **ADIOS** or **HDF5** is required for simulation restarts. If both are available, writing checkpoints with ADIOS is automatically preferred by the simulation.
