@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 ### What does this plugin do?
-Stores simulation data such as fields and particles as [ADIOS](https://www.olcf.ornl.gov/center-projects/adios) files. Files can be used for post-mortem analysis of the simulation data. It is used for post-simulation analysis and for restarts of the simulation after a crash or an intended stop. 
+Stores simulation data such as fields and particles as [ADIOS](https://www.olcf.ornl.gov/center-projects/adios) files. Files can be used for post-mortem analysis of the simulation data and for restarts of the simulation after a crash or an intended stop. 
 
 ### Corresponding .param file
 
