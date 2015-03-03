@@ -11,6 +11,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 # General C++ Style Guide
 ## 1. Spaces and Indentation
+  - use spaces around assignment operators, e.g., `a = b / c;`
   - **no TABS**, use **4** spaces per level
     - a new `namespace` does not get spaces in front since we sometimes nest them 4 to 5 times:
 
