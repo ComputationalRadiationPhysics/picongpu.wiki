@@ -48,7 +48,7 @@ Restart with the same GPU and grid configuration from the last checkpoint (1024)
 
 ### Modifying Defaults for Checkpoints and Restarts
 
-By default, the `checkpoints` directory is created below `<run>/simOutput/`. This can be changed using
+By default, the checkpoint files are created below `<run>/simOutput/checkpoints`. This can be changed using
 ```
 --checkpoint-directory <absolute or relative path>
 ```
