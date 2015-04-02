@@ -11,13 +11,10 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | CountPerSuperCell | count macro particles *per supercell* |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
-| [[FieldEnergy|Plugin: FieldEnergy]]<sup>1</sup> | *missing* @Heikman |
 | [[HDF5|Plugin: HDF5]]<sup>2</sup> | stores simulation data as libSplash-flavoured HDF5 files |
 | [[Insituvolvis|Plugin: Insituvolvis]] | interactive 3D live visualization *currently not available* |
 | [[Intensity|Plugin: Intensity]]<sup>1?</sup> | maximum and integrated electric field along the y-direction |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
-| ParticleDensity | @Heikman |
-| ParticleSpectrum<sup>1?</sup> | *same as BinEnergyParticles - remove?* @Heikman |
 | [[Phase Space|Plugin: Phase Space]]<sup>2</sup> | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]]<sup>1?</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
