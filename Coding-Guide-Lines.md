@@ -8,6 +8,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
   - type traits should either define a `::result` or `::type` (the literature is not very unified in that)
   - what is necessary for a `resultOf` (Rene?)
   - other common type defs in PIConGPU: borders/margins
+- doxygen: `\cmd` or `@cmd` style? `/** ... */` style (not `//` or `/*!`)
 
 # General C++ Style Guide
 ## 1. Spaces and Indentation
