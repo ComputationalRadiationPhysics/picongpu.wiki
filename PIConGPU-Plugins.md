@@ -6,7 +6,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | ------------ | ----------------- |
 | [[ADIOS|Plugin: ADIOS]]<sup>2</sup> | stores simulation data as ADIOS files |
 | [[BinEnergyParticles|Plugin: BinEnergyParticles]] | energy histograms for electrons and ions |
-| [[ChargeConservation|Plugin: ChargeConservation]] | maximum gap between electron charge density and div E |
+| [[ChargeConservation|Plugin: ChargeConservation]] | maximum difference between electron charge density and div E |
 | [[CountParticles|Plugin: CountParticles]] | count total number of macro particles |
 | CountPerSuperCell | count macro particles *per supercell* |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
