@@ -3,7 +3,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ### What does this plugin compute?
 
-First the charge density of the electrons with respect to their shape function is computed and written to ``fieldTmp``. Then this charge density is compared to the charge density coming from the divergence of the E field (*div E*). The maximum derivation value is printed.
+First the charge density of the electrons with respect to their shape function is computed. Then this charge density is compared to the charge density computed from the divergence of the electric field (*div E*). The maximum derivation value is printed.
 
 ### How to set it up?
 
@@ -21,6 +21,8 @@ step: 100, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
 step: 150, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
 step: 200, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
 ```
+It gives the maximum differenve between charge density based on *div E* and the macro-particles in SI-units.
+
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
