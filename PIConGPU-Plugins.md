@@ -21,7 +21,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[Radiation|Plugin: Radiation]]<sup>2</sup> | compute emitted electromagnetic spectra |
 | [[SliceFieldPrinter|Plugin: SliceFieldPrinter]] | Print out a slice of the electric and/or magnetic and/or current field |
 | [[SumCurrents|Plugin: SumCurrents]] | compute the total current summed over all cells |
-| TotalDivJ | *missing* @Heikman ~~(will be deleted)~~ no, its useful -> refactor |
 
 ### Notes
 
