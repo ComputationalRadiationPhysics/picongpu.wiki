@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > BinEnergyParticles
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > energyHistogram
 
 
 ### What does this plugin compute?
@@ -10,20 +10,20 @@ There are several command line parameters that can be used to set up this analyz
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--bin_e.period` | The ouput periodicity of the **electron** histogram. A value of `100` would mean aoutput at simulation time step *0, 100, 200, ...*. If set to a non-zero value, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
-| `--bin_e.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
-| `--bin_e.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0`, meaning *0 keV*. |
-| `--bin_e.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
-| `--bin_e.distanceToDetector` | Distance in *meter* of a **electron** detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
-| `--bin_e.slitDetectorX` | Width of the **electron** detector in *meter*. If not set, all particles are counted. |
-| `--bin_e.slitDetectorZ` | Hight of the **electron** detector in *meter*. If not set, all particles are counted. |
+| `--e_energyHistogram.period` | The ouput periodicity of the **electron** histogram. A value of `100` would mean aoutput at simulation time step *0, 100, 200, ...*. If set to a non-zero value, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
+| `--e_energyHistogram.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
+| `--e_energyHistogram.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0`, meaning *0 keV*. |
+| `--e_energyHistogram.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
+| `--e_energyHistogram.distanceToDetector` | Distance in *meter* of a **electron** detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
+| `--e_energyHistogram.slitDetectorX` | Width of the **electron** detector in *meter*. If not set, all particles are counted. |
+| `--e_energyHistogram.slitDetectorZ` | Hight of the **electron** detector in *meter*. If not set, all particles are counted. |
 
 ### Output and analysis tools 
 
 **Output**
 
 The histograms are stored in ASCII files in the `simOutput` directory. 
-The file for the electron histogram is named `BinEnergyElectrons.dat` and the file for the ion histogram is named `BinEnergyIons.dat`. 
+The file for the electron histogram is named `e_energyHistogram.dat` and the file for the ion histogram is named `i_energyHistogram.dat`. 
 The first line of these files does not contain histogram data and is commented-out using `#`.
 It describes the energy binning that needed to interpret the following data. 
 It can be seen as the head of the following data table. 
@@ -45,13 +45,13 @@ It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnupl
 
 | Argument | Value |
 | -------- | ----- |
-| 1st | Path and filename to `BinEnergyElectrons.dat` or `BinEnergyIons.dat` file. |
+| 1st | Path and filename to `e_energyHistogram.dat` or `i_energyHistogram.dat` file. |
 | 2nd | Simulation time step (needs to exist) |
 | 3rd | Label for particle count used in the graph that this tool produces. |
 
 ### Known Issues
 
-Currently, the files `BinEnergyElectrons.dat` and `BinEnergyIons.dat`  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
+Currently, the files `e_energyHistogram.dat` and `i_energyHistogram.dat  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
