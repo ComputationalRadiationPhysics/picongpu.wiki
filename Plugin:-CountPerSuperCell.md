@@ -11,7 +11,7 @@ Setting `--e_macroParticlesPerSuperCell.period  100` adds the number of all elec
 
 
 ### Output
-The output is stores as hdf5 file in a sepearte directory. 
+The output is stores as hdf5 file in a separate directory. 
 
 
 ### Known Issues
