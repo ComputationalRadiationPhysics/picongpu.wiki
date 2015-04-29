@@ -1,13 +1,13 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > CountParticles
 
 ### What does this plugin compute?
-This plugin counts the total number of *macro particles associated with electrons* and writes them to a file for specified time steps. 
+This plugin counts the total number of *macro particles associated with a species* and writes them to a file for specified time steps. 
 It is used mainly for debugging purposes. 
 Only in case of constant particle density, where each macro particle describes the same number of real particles (weighting), conclusions on the plasma density can be drawn.
 
 ### How to set it up?
-The *CountParticles* plugin is always complied for electron-like macro particles.
-By specifying the perodicity of the output using the comand line argument `--e_macroParticlesCount.period` with picongpu, the plugin is enabled.
+The *CountParticles* plugin is always complied for all species.
+By specifying the perodicity of the output using the comand line argument `--e_macroParticlesCount.period` (here for an electron species called `e`)with picongpu, the plugin is enabled.
 Setting `--e_macroParticlesCount.period 100` adds the number of all electron like macro particles to the file `ElectronsCount.dat` for every 100th time step of the simulation.
 
 
