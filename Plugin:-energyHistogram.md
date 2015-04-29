@@ -6,14 +6,14 @@ This plugin computes the energy histogram of both electrons and ions simulated w
 
 
 ### How to set it up?
-There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags for the **electron species** used in PIConGPU can be found below. All parameters apply also for the **ion species**. For setting up the ion histogram `--bin_e.` has to be replaced by `--bin_i.`.
+There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags for the **electron species** used in PIConGPU can be found below. All parameters apply also for the **ion species**. For setting up the ion histogram `--e_energyHistogram.` has to be replaced by `--i_energyHistogram.`.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
 | `--e_energyHistogram.period` | The ouput periodicity of the **electron** histogram. A value of `100` would mean aoutput at simulation time step *0, 100, 200, ...*. If set to a non-zero value, the energy histogram of all **electrons** is computed. By default, the value is `0` and no histogram for the electrons is computed. |
 | `--e_energyHistogram.binCount` | Specifies the number of bins used for the **electron** histogram. Default is `1024`. |
 | `--e_energyHistogram.minEnergy` | Set the minimum energy for the **electron** histogram in *keV*. Default is `0`, meaning *0 keV*. |
-| `--e_energyHistogram.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--bin_e.period 1` is set. |
+| `--e_energyHistogram.maxEnergy` | Set the maximum energy for the **electron** histogram in *keV*. There is **no default value**. This has to be set by the user if `--e_energyHistogram.period 1` is set. |
 | `--e_energyHistogram.distanceToDetector` | Distance in *meter* of a **electron** detector located far away in y direction with slit opening in x and z direction. If set to *non-zero* value, only particles that would reach the detector are considered in the histogram. Default `0`, meaning all particles are considered in the **electron** histogram and no detector is assumed. |
 | `--e_energyHistogram.slitDetectorX` | Width of the **electron** detector in *meter*. If not set, all particles are counted. |
 | `--e_energyHistogram.slitDetectorZ` | Hight of the **electron** detector in *meter*. If not set, all particles are counted. |
