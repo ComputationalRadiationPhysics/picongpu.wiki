@@ -8,7 +8,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[energyHistogram|Plugin: energyHistogram]] | energy histograms for electrons and ions |
 | [[ChargeConservation|Plugin: ChargeConservation]] | maximum difference between electron charge density and div E |
 | [[CountParticles|Plugin: CountParticles]] | count total number of macro particles |
-| CountPerSuperCell | count macro particles *per supercell* |
+| [[CountPerSuperCell|Plugin: CountPerSuperCell]] | count macro particles *per supercell* |
 | [[EnergyFields|Plugin: EnergyFields]] | electromagnetic field energy per time step |
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[HDF5|Plugin: HDF5]]<sup>2</sup> | stores simulation data as libSplash-flavoured HDF5 files |
