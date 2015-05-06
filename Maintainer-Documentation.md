@@ -13,6 +13,10 @@ We collect administrative tasks and policies here.
 
 ### How to Draft a new Release
 
+**update version numbers**
+
+  - PIConGPU: `src/picongpu/include/version.hpp`
+
 **how to collect & write the change log**
 
   - create a release branch from `dev`: `git checkout -b release-<to-be-tag-name>`
