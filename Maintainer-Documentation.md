@@ -13,9 +13,11 @@ We collect administrative tasks and policies here.
 
 ### How to Draft a new Release
 
-**update version numbers**
+**update version names/numbers**
 
   - PIConGPU: `src/picongpu/include/version.hpp`
+
+see [semver.org](http://semver.org/)
 
 **how to collect & write the change log**
 
@@ -35,8 +37,7 @@ We collect administrative tasks and policies here.
 Port the wiki changes from the [[Pre-Release-Content]] pages in the wiki.
 Remember to fix the title, i.e. remove any `PR:` prefix.
 
-**version names**
-
-to do
-
 **back porting bug fixes**
+
+- minimal changes (no API/.param changes)
+- create a revision for 1 to N combined fixes (the `Z` in the `X.Y.Z` version number)
