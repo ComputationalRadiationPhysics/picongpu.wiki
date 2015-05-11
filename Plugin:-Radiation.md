@@ -188,16 +188,16 @@ By setting `radWindowFunction` a specific window function is selected.
 | ---------------------------- | ----------- |
 | `--radiation_e.period`| Gives the number of time steps between which the radiation should be calculated. Default is `0`, which means that the radiation in never calculated and therfore off. Using `1` calculates the radiation constantly. Any value `≥2` is currently producing nonsense. |
 | `--radiation_e.dump` | Period, after which the calculated radiation data should be dumped to the file system. Default is `0`, therfore never. In order to store the radiation data, a value `≥1` should be used. |
-| `--radiation_e.lastRadiation` | If set to `1`, the radiation spectra summed between the last and the current dump-time-step are stored. Default `0`. Used for a better evaluation of the temporal evolution of the emitted radiation. |
+| `--radiation_e.lastRadiation` | If set, the radiation spectra summed between the last and the current dump-time-step are stored. Used for a better evaluation of the temporal evolution of the emitted radiation. |
 | `--radiation_e.folderLastRad` | Name of the folder, in which the summed spectra for the simulation time between the last dump and the current dump are stored. Default is `lastRad`. |
-| `--radiation_e.totalRadiation` | If set to `1` the spectra summed from simulation start till current time step are stored. Default: `0`, no integrated (totalRad) spectra are stored. |
+| `--radiation_e.totalRadiation` | If set the spectra summed from simulation start till current time step are stored. |
 | `--radiation_e.folderTotalRad` | Folder name in which the total radiation spectra, integrated from the beginning of the simulation, are stored. Default `totalRad`. |
 | `--radiation_e.start` | Time step, at which PIConGPU starts calculating the radition. Default is `2`in order to get enough history of the particles. |
 | `--radiation_e.end` | Time step, at which the radiation calculation should end. Default: `0`(stopps right away). |
 | `--radiation_e.omegaList` | In case the frequencies for the spectrum are comming from a list stored in a file, this gives the path to this list. Default: `_noPath_` throws an error. *This does not switch on the frequency calculation via list.* |
-| `--radiation_e.radPerGPU` | If set to `1`, each GPU additionally stores its own spectra without summing over the entire simulation area. This allows for a localisation of specific spectral features. Default: `0`.|
+| `--radiation_e.radPerGPU` | If set, each GPU additionally stores its own spectra without summing over the entire simulation area. This allows for a localisation of specific spectral features.|
 | `--radiation_e.folderRadPerGPU` | Name of the folder, where the GPU specific spectras are stored. Default: `radPerGPU` |
-| `--radiation_e.restart` | If set to `1`, the amplitudes stored for restart are used to inizalised the spectra in order to continue a stopped/crashed simulation. Default is `0`, which means the amplitudes are iniziled with zero. |
+| `--radiation_e.compression` | If set, the hdf5 output is compressed. |
 
 
 ### Output and analysis tools 
@@ -209,10 +209,10 @@ Depending on the comand line options used, there are different output files.
 
 | Command line flag | Output description |
 |-------------------|--------------------|
-| `--radiation_e.totalRadiation 1` | Conatins *ASCII* files that have the total spectral intensity until the timestep specified by the filename. Each row gives data for one observation direction (same order as specified in the `observer.py`). The values for each frequency are seperated by *tabs* and have the same order as specified in `radiationConfig.param`. The spectral intensity is stored in the units **[J·s]**. | 
-| `--radiation_e.lastRadiation 1` | has the same format as the output of *totalRadiation*. The spectral intensity is only summed over the last radiation `dump` period. |
-| `--radiation_e.radPerGPU 1` | Same output as *totalRadiation* but only summed over each GPU. Because each GPU specifies a spatial region, the origin of radiation signatures can be distinguished. |
-| *Restart data* | In the folder  `radRestart`, binary data for each radiation dump are stored. These are complex amplitudes in units used by *PIConGPU*. These are for restart purposes. But can be used to analyse the phase of the emited radiation as well. Tools for this are developed in *gbAnalysis*. |  
+| `--radiation_e.totalRadiation` | Conatins *ASCII* files that have the total spectral intensity until the timestep specified by the filename. Each row gives data for one observation direction (same order as specified in the `observer.py`). The values for each frequency are seperated by *tabs* and have the same order as specified in `radiationConfig.param`. The spectral intensity is stored in the units **[J·s]**. | 
+| `--radiation_e.lastRadiation` | has the same format as the output of *totalRadiation*. The spectral intensity is only summed over the last radiation `dump` period. |
+| `--radiation_e.radPerGPU` | Same output as *totalRadiation* but only summed over each GPU. Because each GPU specifies a spatial region, the origin of radiation signatures can be distinguished. |
+| *radiationHDF5* | In the folder  `radiationHDF5`, hdf5 files for each radiation dump are stored. These are complex amplitudes in units used by *PIConGPU*. These are for restart purposes and for more complex data analysis. |  
 
 
 **Analysing tools**
