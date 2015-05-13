@@ -31,6 +31,10 @@ picongpu ...
 The first slice is a cut along the x-y axis. It is printed avery 100th step. It cuts through the middle of the z-axis and the data is stored in files like `slice1_100.dat`.
 The second slice is a cut along the y-z axis. It is printed avery 50th step. It cuts through the first quarter of the x-axis and the data is stored in files like `slice2_100.dat`.
 
+### 2D fields
+
+In the case of 2D fields, the plugin outputs a 1D slice. Be aware that `--FieldE.plane` still refers to the orthogonal axis, i.e. `--FieldE.plane 1` outputs a line along the **x-axis** and `--FieldE.plane 0` along the **y-axis**.
+
 ### Output
 The output is stored in an ASCII file for every time step selected by `.frequency` (see *How to set it up?*).
 The 2D slice is stored as lines and rows of the ASCII file.
