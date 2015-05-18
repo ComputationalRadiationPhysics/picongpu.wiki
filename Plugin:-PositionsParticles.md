@@ -50,6 +50,10 @@ grep e_position stdout > trajectory.dat
 
 The particle data is then stored in `trajectory.dat`.
 
+In order to extract e.g. the position from this line the following can be used:
+```bash
+cat trajectory.dat | awk '{print $7}' | sed -e "s/{//g" | sed -e 's/}//g' | sed -e 's/,/\t/g' > position.dat
+```
 
 ### Warning
 This plugin only works correctly if a single particle is simulated.
