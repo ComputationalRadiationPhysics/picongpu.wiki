@@ -45,7 +45,7 @@ It has the following format:
 
 In order to extract only the trajectory informations from the total output stored in `stdout`, the following command on a bash command line could be used:
 ```bash
-grep PositionsElectrons stdout > trajectory.dat
+grep e_position stdout > trajectory.dat
 ```
 
 The particle data is then stored in `trajectory.dat`.
