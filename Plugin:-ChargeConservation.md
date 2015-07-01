@@ -18,13 +18,13 @@ picongpu parameter:
 
 a new file named **chargeConservation.dat** is generated:
 ```
-step: 0, max charge derivation: {0.038736} * 1.11432e-15 Coulomb 
-step: 50, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
-step: 100, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
-step: 150, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
-step: 200, max charge derivation: {0.038736} * 1.11432e-15 Coulomb
+step: 0, max charge deviation: {0.038736} * 1.11432e-15 Coulomb 
+step: 50, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
+step: 100, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
+step: 150, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
+step: 200, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
 ```
-It gives the maximum difference between charge density based on *div E* and the macro-particles in SI-units.
+It prints the maximum deviation between charge density based on *div E* and macro-particle charge density in SI-units. The number in brackets is normalized to `UNIT_CHARGE` respectively to the typical charge of *one* macro-particle.
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
