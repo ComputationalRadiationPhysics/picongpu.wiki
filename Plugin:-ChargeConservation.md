@@ -24,7 +24,7 @@ step: 100, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
 step: 150, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
 step: 200, max charge deviation: {0.038736} * 1.11432e-15 Coulomb
 ```
-The number in brackets is normalized to `UNIT_CHARGE` respectively to the typical charge of *one* macro-particle.
+The number in brackets is normalized to `UNIT_CHARGE` which is the typical charge of *one* macro-particle.
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
