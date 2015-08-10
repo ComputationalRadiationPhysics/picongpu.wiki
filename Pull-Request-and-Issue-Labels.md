@@ -27,3 +27,15 @@ These are the meaning so labels that should be used to work with issues and pull
 - `feature`: new functionality
 - `refactoring`: code change to improve performance or to unify a concept
 - `tools`: scripts and CMake
+
+### Compatibility
+
+Especially for pull requests, review is faster and focused when some elements are not combined.
+
+The general idea for pull requests is: change one thing at a time and let your patch fit "naturally" into the "surrounding code" in the file. (See more information on reviewing and code style in the other guides.)
+
+The following list is a best-practice to allow fast reviews, possibility for efficient regressions, easy backports and writing of the change log:
+
+Especially `feature`, `refactoring` and `bug` should be avoided where possible for all pull requests. `Bug` and `warning` can sometimes show up if it's the same code, but if it's affecting independent code it should be separated.
+Changes in the PIConGPU `core`, `plugin` and `libPMacc` should be, if not ridiculous, made in separate pulls (`tools` can always be independent pull requests).
+If `examples` are changed, ideally the functionality from it's `feature` is put in a separeate pull request followed by the "user interface" change that exposes it `examples` (always make sure that the reference fill in `src/picongpu/include/simulation_defines/` are updated, too).
