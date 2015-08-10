@@ -8,6 +8,7 @@ We collect administrative tasks and policies here.
 ### General Topics and To Do's
 
 - How to "Code Review": See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
+- [[Labels for pull requests and issues|Pull Request and Issue Labels]]
 - Compile Suite Documentation
 - Policies for acknowledgements and co-authors in PIConGPU releated publications
 
