@@ -69,7 +69,7 @@ The following tools will profit from additional information in your compiled bin
 Consider activating at least the following [cmake flags](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Configuration-flags) with `ccmake .` after the [configure](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Configure-an-example) step:
 
 - `-DCUDA_SHOW_CODELINES=ON`
-- `-DCUDA_BLOCKING_KERNEL=ON`
+- `-DPMACC_BLOCKING_KERNEL=ON`
 - `-DCUDA_NVCC_DEBUG_FLAGS="-g;-G"`
 
 On more information on the flags or how to use `ccmake`, see our [documentation on available cmake flags](Configuration-flags).
