@@ -76,6 +76,7 @@ if( a == b )
 ```
   - `( ... )` are part of the *caller* (see above), no space to that caller but spaces to arguments inside
   - same for template arguments: `template< ... >`
+  - object members are pre-fixed with an `m_` (allows to fulfil `-Wshadow` in constructors, see below)
   - Template Arguments shall be prefixed with `T_` followed by upper case letter camel case for types (class, struct and native C types):
 
 ```c++
@@ -86,7 +87,17 @@ class XYZ;
 
 ```c++
 template<size_t T_size, bool T_isValid>
-class XYZ;
+class XYZ
+{
+  private:
+    int m_myInt;
+
+  public:
+    XYZ( int myInt ) : m_myInt( myInt )
+    {
+        /* ... */
+    }
+};
 ```
   - function types and members can become quite long, use newlines:
 
