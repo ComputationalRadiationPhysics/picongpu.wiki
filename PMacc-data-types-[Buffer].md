@@ -4,6 +4,8 @@ You are here: [[Home|Home]] > Developer Documentation
 
 This page gives an overview of the data containers in PMacc.
 
+Their according *iterators* are called *Box*(es) in PMacc.
+
 ### Naming
 
 `Buffer` is a container that holds or points to memory
