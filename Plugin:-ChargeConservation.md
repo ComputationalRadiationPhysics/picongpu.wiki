@@ -5,12 +5,12 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 First the charge density of all species with respect to their shape function is computed. Then this charge density is compared to the charge density computed from the divergence of the electric field (*div E*). The maximum deviation value multiplied by the cell's volume is printed.
 
-**WARNING**: This plugin assumes a Yee-cell!
-Do not use it together with other field solvers like `directional splitting` or `Lehe`
+**WARNING**: This plugin assumes a Yee-like divergence E stencil!
+Do not use it together with other field solvers like `directional splitting` (for the `Lehe` solver it is still correct).
 
 ### How to set it up?
 
-picongpu parameter:
+PIConGPU command line argument (for `.cfg` files):
 ```
 --ChargeConservation_frequency <frequency>
 ```
