@@ -12,7 +12,7 @@ Do not use it together with other field solvers like `directional splitting` (fo
 
 PIConGPU command line argument (for `.cfg` files):
 ```
---ChargeConservation_frequency <frequency>
+--chargeConservation.period <periodOfSteps>
 ```
 ### Output and analysis tools 
 
