@@ -29,6 +29,21 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 
 Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically mapped to the lowest/highest bin respectively. Take care about that when setting your range and during analysis of the results.
 
+## Spatial Offset
+
+To retrieve the offset of the spatial dimension due to a moving window additional attributes are provided.
+
+See this python example:
+```python
+ps = ... # get data set from h5py
+
+mv_start = ps.attrs['movingWindowOffset']
+mv_end = mvStart + ps.attrs['movingWindowSize']
+spatial_offset = ps.attrs['_global_start'][0] # 2D data set: 0 (r_i); 1 (p_i)
+
+spatial_extend = np.array([mv_start, mv_end]) + spatial_offset
+```
+
 ***
 
 ## Dependencies:
