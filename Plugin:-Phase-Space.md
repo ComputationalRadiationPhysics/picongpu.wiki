@@ -25,6 +25,19 @@ The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 | `--ps_e.min <ValL>`          | minimum of the momentum range      | `m_species c` |
 | `--ps_e.max <ValR>`          | maximum of the momentum range      | `m_species c` |
 
+## Output
+
+The output per bin is given in `charge density`.
+To get a *charge of particles per dr_i and dp_i bin* multiply by:
+
+```python
+ps = ... # get data set from h5py
+
+# 3D3V example
+dV = ps.attrs['dV'] * ps.attrs['dr_unit']**3
+particles_per_bin = ps[:,:] * ps.attrs['sim_unit'] * dV
+```
+
 ## Out-of-Range Behavior
 
 Particles that are *not* in the range of `<ValL>`/`<ValR>` get automatically mapped to the lowest/highest bin respectively. Take care about that when setting your range and during analysis of the results.
@@ -39,9 +52,15 @@ ps = ... # get data set from h5py
 
 mv_start = ps.attrs['movingWindowOffset']
 mv_end = mvStart + ps.attrs['movingWindowSize']
-spatial_offset = ps.attrs['_global_start'][0] # 2D data set: 0 (r_i); 1 (p_i)
+spatial_offset = ps.attrs['_global_start'][1] # 2D data set: 0 (r_i); 1 (p_i)
 
-spatial_extend = np.array([mv_start, mv_end]) + spatial_offset
+dr = ps.attrs['dr'] * ps.attrs['dr_unit']
+
+spatial_extend_cells = np.array([mv_start, mv_end]) + spatial_offset
+spatial_extend = spatial_extend_cells * dr
+
+# Cut out the current window
+ps_cut = ps[mv_start:mv_end, :]
 ```
 
 ***
