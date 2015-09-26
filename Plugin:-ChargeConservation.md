@@ -18,12 +18,13 @@ PIConGPU command line argument (for `.cfg` files):
 
 a new file named **chargeConservation.dat** is generated:
 ```
-#timestep max-charge-deviation[unitless charge]
-0 7.59718e-06
-100 9.29121e-05
-200 0.000109571
-300 0.000145964
-400 0.000158826
+#timestep max-charge-deviation unit[As]
+0 7.59718e-06 5.23234e-17
+100 8.99187e-05 5.23234e-17
+200 0.000113926 5.23234e-17
+300 0.00014836 5.23234e-17
+400 0.000154502 5.23234e-17
+500 0.000164952 5.23234e-17
 ```
 The charge is normalized to `UNIT_CHARGE` which is the typical charge of *one* macro-particle.
 
