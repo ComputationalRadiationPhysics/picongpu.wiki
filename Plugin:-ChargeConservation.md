@@ -26,7 +26,7 @@ a new file named **chargeConservation.dat** is generated:
 400 0.000154502 5.23234e-17
 500 0.000164952 5.23234e-17
 ```
-The charge is normalized to `UNIT_CHARGE` which is the typical charge of *one* macro-particle.
+The charge is normalized to `UNIT_CHARGE` (third coloumn) which is the typical charge of *one* macro-particle.
 
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
