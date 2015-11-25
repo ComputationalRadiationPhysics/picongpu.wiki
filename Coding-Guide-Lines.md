@@ -157,3 +157,4 @@ functionName( int a,
 - [clang-format](http://clang.llvm.org/docs/ClangFormat.html)
 - [flint](https://github.com/facebookarchive/flint), [flint++](https://github.com/L2Program/FlintPlusPlus)
 - [cpplint](https://github.com/TheOstrichIO/cpplint/tree/google-upstream-svn)
+- [nsiqcppstyle](https://github.com/kunaltyagi/nsiqcppstyle)
