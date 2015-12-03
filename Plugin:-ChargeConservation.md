@@ -28,6 +28,8 @@ a new file named **chargeConservation.dat** is generated:
 ```
 The charge is normalized to `UNIT_CHARGE` (third coloumn) which is the typical charge of *one* macro-particle.
 
+There is a up 5% difference to a native hdf5 post-processing based implementation of the charge conversation check due to a different order of subtraction. 
+
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
 
