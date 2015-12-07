@@ -12,18 +12,18 @@ Example for *y-pz* phase space for the *electron* species (`.cfg` file makro):
 ```bash
 # Calculate a 2D phase space
 # - momentum range in m_e c
-TGB_ePSypz="--ps_e.period 10 --ps_e.space y --ps_e.momentum pz --ps_e.min -1.0 --ps_e.max 1.0"
+TGB_ePSypz="--e_phaseSpace.period 10 --e_phaseSpace.space y --e_phaseSpace.momentum pz --e_phaseSpace.min -1.0 --e_phaseSpace.max 1.0"
 ```
 
 The distinct options are (`ps_e` for electrons, `ps_i` for ions):
 
 | Option                       | Usage                                     | Unit   |
 | ---------------------------- | ----------------------------------------- |:------:|
-| `--ps_e.period <N>`          | calculate each N steps                    | *none* |
-| `--ps_e.space <x/y/z>`       | spatial coordinate of the 2D phase space  | *none* |
-| `--ps_e.momentum <px/py/pz>` | momentum coordinate of the 2D phase space | *none* |
-| `--ps_e.min <ValL>`          | minimum of the momentum range      | `m_species c` |
-| `--ps_e.max <ValR>`          | maximum of the momentum range      | `m_species c` |
+| `--e_phaseSpace.period <N>`          | calculate each N steps                    | *none* |
+| `--e_phaseSpace.space <x/y/z>`       | spatial coordinate of the 2D phase space  | *none* |
+| `--e_phaseSpace.momentum <px/py/pz>` | momentum coordinate of the 2D phase space | *none* |
+| `--e_phaseSpace.min <ValL>`          | minimum of the momentum range      | `m_species c` |
+| `--e_phaseSpace.max <ValR>`          | maximum of the momentum range      | `m_species c` |
 
 ## Output
 
