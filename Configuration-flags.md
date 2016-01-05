@@ -20,6 +20,6 @@ After you made your changes, *reconfigure* by pressing `c` and *regenerate* the 
 | VAMPIR_ENABLE | Enable VampirTrace support | OFF |
 | SCOREP_ENABLE | Enable Score-P support | OFF |
 | PIC_RELEASE | Create release version without debug asserts | OFF |
-| PIC_VERBOSE | Runtime verbosity level (bit-wise combination). See `PIConGPUVerbose.hpp` for available options. | 0 (none) |
+| [PIC_VERBOSE](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Debugging#picongpu-log-levels) | Runtime verbosity level (bit-wise combination). See `PIConGPUVerbose.hpp` for available options. | 0 (none) |
 | PMACC_BLOCKING_KERNEL | Enable synchronization and error checking after each kernel call | OFF |
 | PIC_ENABLE_INSITU_VOLVIS | Enable in-situ volume visualization (live visualization) | OFF |
