@@ -10,12 +10,12 @@ Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.o
 
 | variable | meaning |
 |----------|---------|
-| <img src="http://latex.codecogs.com/svg.latex?\vec{r}_k(t)" border="0"/> | The position of particle *k* at time *t*. |
-| <img src="http://latex.codecogs.com/svg.latex?\vec{\beta}_k(t)" border="0"/> | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
-| <img src="http://latex.codecogs.com/svg.latex?\dot{\vec{\beta}}_k(t)" border="0"/> | The normalized acceleration of particle *k* at time *t*. (Time derivative of the normalized speed.) |
-| <img src="http://latex.codecogs.com/svg.latex?t" border="0"/> | Time |
-| <img src="http://latex.codecogs.com/svg.latex?\vec{n}" border="0"/> | Unit vector pointing in the direction where the far field radiation is observed. |
-| <img src="http://latex.codecogs.com/svg.latex?\omega" border="0"/> | The circular frequency of the radiation that is observed. |
+| ![vec r_k](http://latex.codecogs.com/gif.latex?%5Cvec%7Br%7D_k%28t%29) | The position of particle *k* at time *t*. |
+| ![vec beta_k](http://latex.codecogs.com/gif.latex?%5Cvec%7B%5Cbeta%7D_k%28t%29) | The normalized speed of particle *k* at time *t*. (Speed devided by the speed of light) |
+| ![vec beta dot_k](http://latex.codecogs.com/gif.latex?%5Cdot%7B%5Cvec%7B%5Cbeta%7D%7D_k%28t%29) | The normalized acceleration of particle *k* at time *t*. (Time derivative of the normalized speed.) |
+| ![t](http://latex.codecogs.com/svg.latex?t) | Time |
+| ![vec n](http://latex.codecogs.com/gif.latex?%5Cvec%7Bn%7D) | Unit vector pointing in the direction where the far field radiation is observed. |
+| ![omega](http://latex.codecogs.com/gif.latex?%5Comega) | The circular frequency of the radiation that is observed. |
 |*N* | Number of all (macro) particles that are used for computing the radiation. |
 | *k* | Running index of the particles. |
 
