@@ -6,7 +6,7 @@ The spectrally resolved far field radiation of charged macro particles (currentl
 
 Our simulation computes the [Liénard Wiechert potentials](http://en.wikipedia.org/wiki/Li%C3%A9nard%E2%80%93Wiechert_potential) to calculate the emitted electromagnetic spectra for different observation directions using the far field approximation.
 
-![lw](http://latex.codecogs.com/svg.latex?\frac{\operatorname{d}^2I}{\operatorname{d}{\Omega}\operatorname{d}\omega}\left(\omega,\vec{n}\right)=\left|\sum\limits_{k=1}^{N}\int\limits_{-\infty}^{+\infty}\frac{\vec{n}\times\left[\left(\vec{n}-\vec{\beta}_k(t)\right)\times\dot{\vec{\beta}}_k(t)\right]}{\left(1-\vec{\beta}_k(t)\cdot\vec{n}\right)^2}\cdot\operatorname{e}^{\operatorname{i}\omega\left(t-\vec{n}\cdot\vec{r}_k(t)/c\right)}\operatorname{d}t\right|^2)
+![lw](http://latex.codecogs.com/svg.latex?%5Cfrac%7B%5Coperatorname%7Bd%7D%5E2I%7D%7B%5Coperatorname%7Bd%7D%7B%5COmega%7D%5Coperatorname%7Bd%7D%5Comega%7D%5Cleft(%5Comega%2C%5Cvec%7Bn%7D%5Cright)%3D%5Cleft%7C%5Csum%5Climits_%7Bk%3D1%7D%5E%7BN%7D%5Cint%5Climits_%7B-%5Cinfty%7D%5E%7B%2B%5Cinfty%7D%5Cfrac%7B%5Cvec%7Bn%7D%5Ctimes%5Cleft%5B%5Cleft(%5Cvec%7Bn%7D-%5Cvec%7B%5Cbeta%7D_k(t)%5Cright)%5Ctimes%5Cdot%7B%5Cvec%7B%5Cbeta%7D%7D_k(t)%5Cright%5D%7D%7B%5Cleft(1-%5Cvec%7B%5Cbeta%7D_k(t)%5Ccdot%5Cvec%7Bn%7D%5Cright)%5E2%7D%5Ccdot%5Coperatorname%7Be%7D%5E%7B%5Coperatorname%7Bi%7D%5Comega%5Cleft(t-%5Cvec%7Bn%7D%5Ccdot%5Cvec%7Br%7D_k(t)%2Fc%5Cright)%7D%5Coperatorname%7Bd%7Dt%5Cright%7C%5E2)
 
 | variable | meaning |
 |----------|---------|
