@@ -158,3 +158,4 @@ functionName( int a,
 - [flint](https://github.com/facebookarchive/flint), [flint++](https://github.com/L2Program/FlintPlusPlus)
 - [cpplint](https://github.com/TheOstrichIO/cpplint/tree/google-upstream-svn)
 - [nsiqcppstyle](https://github.com/kunaltyagi/nsiqcppstyle)
+- [KWStyle](https://kitware.github.io/KWStyle/)
