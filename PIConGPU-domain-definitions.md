@@ -70,6 +70,6 @@ In the second case, use `MovingWindow::getInstance().getDomainAsWindow(currentSt
 
 Note: For simulations started without `-m`, the moving window is always equivilant to the global domain.
 
-**Precision of `offset` annotation:** for the description of the simulation domain, e.g., in output files, the `offset` is always a discrete number of cells. Since the cell size is for most solvers and setups <= speed of light * time step the offset will not increase continuously. This is how it our moving window is propagated, if one only considers the hatched area above (e.g., see the HDF5/ADIOS/png plugins):
+**Precision of `offset` annotation:** for the description of the simulation domain, e.g., in output files, the `offset` is always a discrete number of cells. Since the cell size is for most solvers and setups <= speed of light * time step the offset will not increase continuously in each time step. This is how it our moving window offset is propagated, if one only considers the hatched from area above (e.g., see the HDF5/ADIOS/png plugins):
 
 [[images/movingWindowOffsetEvolution.png]]
