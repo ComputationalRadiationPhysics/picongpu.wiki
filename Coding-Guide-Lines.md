@@ -151,10 +151,10 @@ functionName( int a,
 - `fix-aHotfixName`
 
 # Auto-Testing via ?
+- [clang-format](http://clang.llvm.org/docs/ClangFormat.html) ([docs](http://clang.llvm.org/docs/ClangFormat.html), [options](http://clang.llvm.org/docs/ClangFormatStyleOptions.html))
 - [vera++](https://bitbucket.org/verateam/vera/wiki/Screenshots) (supports transformations -> auto-create pull request to pull request branch with *proposed changes*?)
 - [uncrustify](http://uncrustify.sourceforge.net/)
 - [cppcheck](http://sourceforge.net/apps/mediawiki/cppcheck/index.php?title=Main_Page)
-- [clang-format](http://clang.llvm.org/docs/ClangFormat.html)
 - [flint](https://github.com/facebookarchive/flint), [flint++](https://github.com/L2Program/FlintPlusPlus)
 - [cpplint](https://github.com/TheOstrichIO/cpplint/tree/google-upstream-svn)
 - [nsiqcppstyle](https://github.com/kunaltyagi/nsiqcppstyle)
