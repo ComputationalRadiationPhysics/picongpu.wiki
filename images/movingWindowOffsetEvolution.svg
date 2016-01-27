@@ -9,12 +9,12 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="1508.4153"
-   height="840.12573"
+   width="1564.4153"
+   height="875.04773"
    id="svg2"
    version="1.1"
    inkscape:version="0.48.5 r10040"
-   sodipodi:docname="movingWindowOffsetEvolution.svg">
+   sodipodi:docname="movingWindowOffsetEvolution.png">
   <defs
      id="defs4">
     <marker
@@ -110,8 +110,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.7"
-     inkscape:cx="866.09979"
-     inkscape:cy="285.36583"
+     inkscape:cx="944.59303"
+     inkscape:cy="488.71238"
      inkscape:document-units="px"
      inkscape:current-layer="layer3"
      showgrid="false"
@@ -120,10 +120,10 @@
      inkscape:window-x="1600"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     fit-margin-top="0"
-     fit-margin-left="0"
-     fit-margin-right="0"
-     fit-margin-bottom="0"
+     fit-margin-top="8"
+     fit-margin-left="8"
+     fit-margin-right="8"
+     fit-margin-bottom="8"
      showguides="true"
      inkscape:guide-bbox="true" />
   <metadata
@@ -134,7 +134,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -143,19 +143,7 @@
      inkscape:groupmode="layer"
      id="layer1"
      style="display:inline"
-     transform="translate(63.678696,-256.04004)">
-    <path
-       d="m 100,400 0,598.3622 M 100,400 100,998.3622 M 200,400 l 0,600.3622 M 300,400 l 0,600.3622 M 400,400 l 0,600.3622 M 500,400 l 0,600.3622 M 600,400 600.04724,1000.1811 100,1000 m 0,-600 498.09448,0 M 100,400 598.09448,400 M 100,500 598.09448,500 M 100,600 598.09448,600 M 100,700 598.09448,700 M 100,800 l 498.09448,0"
-       style="fill:none;stroke:#acacac;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       id="path2987"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccccccccccccccccccccc" />
-    <path
-       sodipodi:nodetypes="ccccccccccccccccccccccccccc"
-       inkscape:connector-curvature="0"
-       id="path5390"
-       style="fill:none;stroke:#acacac;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
-       d="m 800,400 0,598.3622 M 800,400 800,998.3622 M 900,400 l 0,600.3622 M 1000,400 l 0,600.3622 M 1100,400 l 0,600.3622 M 1200,400 l 0,600.3622 M 1300,400 1300.047,1000.1811 800,1000 m 0,-600 498.0945,0 M 800,400 l 498.0945,0 M 800,500 l 498.0945,0 M 800,600 l 498.0945,0 M 800,700 l 498.0945,0 M 800,800 l 498.0945,0" />
+     transform="translate(111.6787,-269.11804)">
     <path
        style="opacity:0.45;fill:#cacaca;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;display:inline"
        d="m 82.5,743.41408 100.01849,0.29587 0.007,-100.10716 100.0118,0.40302 -0.17091,-100.59173 99.95536,0 0.0213,-99.50003 99.90006,0 -0.0219,-99.9924 100.16396,0.14995 -0.24202,-200.65752 -100.35714,0 0,100.71428 -100.00001,0 0,99.28572 -99.64285,0 0,100.71429 -99.64286,0 0,98.92857 -99.642857,0 z"
@@ -169,7 +157,7 @@
        width="100.70754"
        height="31.428572"
        x="616.9187"
-       y="1055.5969" />
+       y="1095.5969" />
     <path
        style="opacity:0.45;fill:#cacaca;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 781.85807,644.18018 0.13138,100 100.13139,0 0.13138,-100 300.13138,0 0,-101.01525 100.0051,0 0,-199.50513 -200.5153,0 0,100.51018 -200.01023,0 0,98.99495 -99.50002,0 z"
@@ -177,43 +165,74 @@
        inkscape:connector-curvature="0"
        transform="translate(17.626255,256.04004)"
        sodipodi:nodetypes="cccccccccccccc" />
+    <g
+       id="g3185">
+      <path
+         sodipodi:nodetypes="ccccccccccccccccccccccccccc"
+         inkscape:connector-curvature="0"
+         id="path2987"
+         style="fill:none;stroke:#acacac;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+         d="m 100,400 0,598.3622 M 100,400 100,998.3622 M 200,400 l 0,600.3622 M 300,400 l 0,600.3622 M 400,400 l 0,600.3622 M 500,400 l 0,600.3622 M 600,400 600.04724,1000.1811 100,1000 m 0,-600 498.09448,0 M 100,400 598.09448,400 M 100,500 598.09448,500 M 100,600 598.09448,600 M 100,700 598.09448,700 M 100,800 l 498.09448,0" />
+      <path
+         d="m 100.0005,900.3618 498.19408,0"
+         style="fill:none;stroke:#acacac;stroke-width:2.00020003;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;display:inline"
+         id="path3155"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <g
+       id="g3181">
+      <path
+         d="m 800,400 0,598.3622 M 800,400 800,998.3622 M 900,400 l 0,600.3622 M 1000,400 l 0,600.3622 M 1100,400 l 0,600.3622 M 1200,400 l 0,600.3622 M 1300,400 1300.047,1000.1811 800,1000 m 0,-600 498.0945,0 M 800,400 l 498.0945,0 M 800,500 l 498.0945,0 M 800,600 l 498.0945,0 M 800,700 l 498.0945,0 M 800,800 l 498.0945,0"
+         style="fill:none;stroke:#acacac;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+         id="path5390"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccccccccccccccccccccccccc" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path3179"
+         style="fill:none;stroke:#acacac;stroke-width:2.00020003;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;display:inline"
+         d="m 800.0005,900.3618 498.1941,0" />
+    </g>
   </g>
   <g
      inkscape:groupmode="layer"
      id="layer2"
      inkscape:label="Axes"
      style="display:inline"
-     transform="translate(63.678696,-256.04004)">
+     transform="translate(111.6787,-269.11804)">
     <path
        style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-start:url(#Arrow2Mstart);marker-end:none;display:inline"
-       d="m 100,339.50504 0,662.85716"
+       d="m 100,339.50504 0,672.85716"
        id="path2989"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow2Mend);display:inline"
-       d="m 64.285714,899.50504 615.714286,0"
+       d="m 84.285714,999.50504 595.714286,0"
        id="path4941"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline"
-       d="m 200,886.6479 0,31.42857"
+       d="m 200,986.6479 0,31.4286"
        id="path5164"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path5166"
-       d="m 300,886.6479 0,31.42857"
+       d="m 300,986.6479 0,31.4286"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline"
-       d="m 400,886.6479 0,31.42857"
+       d="m 400,986.6479 0,31.4286"
        id="path5168"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path5170"
-       d="m 500,886.6479 0,31.42857"
+       d="m 500,986.6479 0,31.4286"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
     <path
        inkscape:connector-curvature="0"
@@ -239,31 +258,32 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path5448"
-       d="m 800,339.50504 0,662.85716"
+       d="m 800,339.50504 0,672.85716"
        style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-start:url(#Arrow2Mstart);marker-end:none;display:inline" />
     <path
        inkscape:connector-curvature="0"
        id="path5450"
-       d="m 764.28571,899.50504 615.71429,0"
-       style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow2Mend);display:inline" />
+       d="m 784.28571,999.50504 595.71429,0"
+       style="fill:none;stroke:#000000;stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow2Mend);display:inline"
+       sodipodi:nodetypes="cc" />
     <path
        inkscape:connector-curvature="0"
        id="path5452"
-       d="m 900,886.6479 0,31.42857"
+       d="m 900,986.6479 0,31.4286"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline"
-       d="m 1000,886.6479 0,31.42857"
+       d="m 1000,986.6479 0,31.4286"
        id="path5454"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path5456"
-       d="m 1100,886.6479 0,31.42857"
+       d="m 1100,986.6479 0,31.4286"
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
     <path
        style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline"
-       d="m 1200,886.6479 0,31.42857"
+       d="m 1200,986.6479 0,31.4286"
        id="path5458"
        inkscape:connector-curvature="0" />
     <path
@@ -338,59 +358,58 @@
     </g>
     <path
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)"
-       d="m 199.00005,677.01014 61.61931,0"
+       d="m 216.6263,1033.0502 61.61931,0"
        id="path6101"
-       inkscape:connector-curvature="0"
-       transform="translate(17.626255,256.04004)" />
+       inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path6679"
-       d="m 316.6263,933.05018 61.61931,0"
+       d="m 316.6263,1033.0502 61.61931,0"
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)" />
     <path
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)"
-       d="m 416.6263,933.05018 61.61931,0"
+       d="m 416.6263,1033.0502 61.61931,0"
        id="path6681"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path6683"
-       d="m 916.6263,933.05018 61.61931,0"
+       d="m 916.6263,1033.0502 61.61931,0"
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)" />
     <path
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)"
-       d="m 1016.6263,933.05018 61.6193,0"
+       d="m 1016.6263,1033.0502 61.6193,0"
        id="path6685"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
        id="path6687"
-       d="m 1116.6263,933.05018 61.6193,0"
+       d="m 1116.6263,1033.0502 61.6193,0"
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)" />
     <path
        inkscape:connector-curvature="0"
        id="path6691"
-       d="m 116.6263,933.05018 61.61931,0"
+       d="m 116.6263,1033.0502 61.61931,0"
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)" />
     <path
        style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;marker-end:url(#Arrow1Send)"
-       d="m 816.6263,933.05018 61.61931,0"
+       d="m 816.6263,1033.0502 61.61931,0"
        id="path6693"
        inkscape:connector-curvature="0" />
     <g
-       transform="matrix(-1,0,0,1,551.8199,200.0153)"
+       transform="matrix(-1,0,0,1,511.8199,200.0153)"
        id="g3946"
        style="display:inline">
       <path
          inkscape:connector-curvature="0"
          id="path3948"
-         d="m 498.37447,600.16413 62.14717,0"
+         d="m 458.37447,600.16413 102.14717,0"
          style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
          sodipodi:nodetypes="cc" />
       <path
          sodipodi:nodetypes="cc"
          style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         d="m 455.82878,798.66921 104.69286,0"
+         d="m 459.82878,798.66921 100.69286,0"
          id="path3950"
          inkscape:connector-curvature="0" />
       <path
@@ -403,28 +422,28 @@
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#008aab;fill-opacity:1;stroke:none;font-family:Serif;-inkscape-font-specification:Sans Bold"
-       x="46.487259"
-       y="920.31885"
+       x="24.304514"
+       y="908.19702"
        id="text3963"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan3965"
-         x="46.487259"
-         y="920.31885"
+         x="24.304514"
+         y="908.19702"
          style="font-size:20px;text-align:center;text-anchor:middle;fill:#008aab;fill-opacity:1">slide</tspan><tspan
          sodipodi:role="line"
-         x="46.487259"
-         y="945.31885"
+         x="24.304514"
+         y="933.19702"
          style="font-size:20px;text-align:center;text-anchor:middle;fill:#008aab;fill-opacity:1"
          id="tspan3973">point</tspan><tspan
          sodipodi:role="line"
-         x="46.487259"
-         y="970.31885"
+         x="24.304514"
+         y="958.19702"
          style="font-size:20px;text-align:center;text-anchor:middle;fill:#008aab;fill-opacity:1"
          id="tspan3975">in</tspan><tspan
          sodipodi:role="line"
-         x="46.487259"
-         y="995.31885"
+         x="24.304514"
+         y="983.19702"
          style="font-size:20px;text-align:center;text-anchor:middle;fill:#008aab;fill-opacity:1"
          id="tspan3977">window</tspan></text>
     <path
@@ -437,13 +456,23 @@
        id="path4179"
        d="m 811.71428,854.36219 -31.42857,0"
        style="fill:none;stroke:#008aab;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline"
+       d="m 111.71428,900.36219 -31.42857,0"
+       id="path3189"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path3191"
+       d="m 811.71428,900.36219 -31.42857,0"
+       style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
   </g>
   <g
      inkscape:groupmode="layer"
      id="layer4"
      inkscape:label="Lines"
      style="display:inline"
-     transform="translate(81.304951,1.8749998e-6)">
+     transform="translate(129.30495,-13.078004)">
     <g
        id="g6697"
        transform="translate(0,-100)">
@@ -657,7 +686,7 @@
      id="layer3"
      inkscape:label="Labels"
      style="display:inline"
-     transform="translate(63.678696,-256.04004)">
+     transform="translate(111.6787,-269.11804)">
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#008aab;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
@@ -681,13 +710,13 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="555.71429"
-       y="942.36218"
+       y="1042.3622"
        id="text5152"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5154"
          x="555.71429"
-         y="942.36218">t  [iteration]</tspan></text>
+         y="1042.3622">t  [iteration]</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
@@ -713,21 +742,21 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="188.85715"
-       y="942.93359"
+       y="1042.9336"
        id="text5188"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5190"
          x="188.85715"
-         y="942.93359">1</tspan></text>
+         y="1042.9336">1</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5192"
-       y="942.93359"
+       y="1042.9336"
        x="288.85715"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="942.93359"
+         y="1042.9336"
          x="288.85715"
          id="tspan5194"
          sodipodi:role="line">2</tspan></text>
@@ -735,32 +764,32 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="388.85715"
-       y="942.93359"
+       y="1042.9336"
        id="text5196"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5198"
          x="388.85715"
-         y="942.93359">3</tspan></text>
+         y="1042.9336">3</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5200"
-       y="942.93359"
+       y="1042.9336"
        x="488.85715"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="942.93359"
+         y="1042.9336"
          x="488.85715"
          id="tspan5202"
          sodipodi:role="line">4</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5372"
-       y="808.93359"
+       y="1008.9336"
        x="58.857147"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="808.93359"
+         y="1008.9336"
          x="58.857147"
          id="tspan5374"
          sodipodi:role="line">0</tspan></text>
@@ -768,21 +797,21 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="58.857147"
-       y="708.93359"
+       y="908.93359"
        id="text5376"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5378"
          x="58.857147"
-         y="708.93359">1</tspan></text>
+         y="908.93359">1</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5380"
-       y="608.93359"
+       y="808.93359"
        x="58.857147"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="608.93359"
+         y="808.93359"
          x="58.857147"
          id="tspan5382"
          sodipodi:role="line">2</tspan></text>
@@ -790,21 +819,21 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="58.857147"
-       y="508.93359"
+       y="708.93359"
        id="text5384"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5386"
          x="58.857147"
-         y="508.93359">3</tspan></text>
+         y="708.93359">3</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5482"
-       y="942.93359"
+       y="1042.9336"
        x="888.85718"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="942.93359"
+         y="1042.9336"
          x="888.85718"
          id="tspan5484"
          sodipodi:role="line">1</tspan></text>
@@ -812,21 +841,21 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="988.85718"
-       y="942.93359"
+       y="1042.9336"
        id="text5486"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5488"
          x="988.85718"
-         y="942.93359">2</tspan></text>
+         y="1042.9336">2</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5490"
-       y="942.93359"
+       y="1042.9336"
        x="1088.8572"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="942.93359"
+         y="1042.9336"
          x="1088.8572"
          id="tspan5492"
          sodipodi:role="line">3</tspan></text>
@@ -834,32 +863,32 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="1188.8572"
-       y="942.93359"
+       y="1042.9336"
        id="text5494"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5496"
          x="1188.8572"
-         y="942.93359">4</tspan></text>
+         y="1042.9336">4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="758.85718"
-       y="808.93359"
+       y="1008.9336"
        id="text5498"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5500"
          x="758.85718"
-         y="808.93359">0</tspan></text>
+         y="1008.9336">0</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5502"
-       y="708.93359"
+       y="908.93359"
        x="758.85718"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="708.93359"
+         y="908.93359"
          x="758.85718"
          id="tspan5504"
          sodipodi:role="line">1</tspan></text>
@@ -867,48 +896,48 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="758.85718"
-       y="608.93359"
+       y="808.93359"
        id="text5506"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5508"
          x="758.85718"
-         y="608.93359">2</tspan></text>
+         y="808.93359">2</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5510"
-       y="508.93359"
+       y="708.93359"
        x="758.85718"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="508.93359"
+         y="708.93359"
          x="758.85718"
          id="tspan5512"
          sodipodi:role="line">3</tspan></text>
     <text
        sodipodi:linespacing="125%"
        id="text5543"
-       y="942.36218"
+       y="1042.3622"
        x="1255.7144"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
-         y="942.36218"
+         y="1042.3622"
          x="1255.7144"
          id="tspan5545"
          sodipodi:role="line">t  [iteration]</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#cd3727;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
-       x="101.91533"
+       x="102.51537"
        y="560.41791"
        id="text5334"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5336"
-         x="101.91533"
+         x="102.51537"
          y="560.41791">discrete movement</tspan><tspan
          sodipodi:role="line"
-         x="101.91533"
+         x="102.51537"
          y="594.79291"
          id="tspan5338">of window</tspan></text>
     <text
@@ -935,7 +964,7 @@
          sodipodi:role="line"
          id="tspan5444"
          x="735.53046"
-         y="321.2193">offset</tspan><tspan
+         y="321.2193">cells</tspan><tspan
          style="text-align:center;text-anchor:middle"
          sodipodi:role="line"
          x="735.53046"
@@ -950,26 +979,26 @@
        sodipodi:rx="9.2857141"
        sodipodi:ry="9.2857141"
        d="m 271.42857,151.6479 c 0,5.12836 -4.15736,9.28572 -9.28572,9.28572 -5.12836,0 -9.28571,-4.15736 -9.28571,-9.28572 0,-5.12835 4.15735,-9.28571 9.28571,-9.28571 5.12836,0 9.28572,4.15736 9.28572,9.28571 z"
-       transform="translate(96.89285,920.10714)" />
+       transform="translate(96.89285,960.10714)" />
     <text
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="380.21326"
-       y="1066.7224"
+       y="1106.7224"
        id="text5312"
        sodipodi:linespacing="125%"><tspan
          sodipodi:role="line"
          id="tspan5314"
          x="380.21326"
-         y="1066.7224"
+         y="1106.7224"
          style="font-size:20px">offset at discrete</tspan><tspan
          sodipodi:role="line"
          x="380.21326"
-         y="1091.7224"
+         y="1131.7224"
          style="font-size:20px"
          id="tspan5316">time steps in sim</tspan></text>
     <path
-       transform="translate(65.17857,920.10714)"
+       transform="translate(65.17857,960.10714)"
        d="m 271.42857,151.6479 c 0,5.12836 -4.15736,9.28572 -9.28572,9.28572 -5.12836,0 -9.28571,-4.15736 -9.28571,-9.28572 0,-5.12835 4.15735,-9.28571 9.28571,-9.28571 5.12836,0 9.28572,4.15736 9.28572,9.28571 z"
        sodipodi:ry="9.2857141"
        sodipodi:rx="9.2857141"
@@ -995,17 +1024,17 @@
     <text
        sodipodi:linespacing="125%"
        id="text8169"
-       y="1066.7224"
+       y="1106.7224"
        x="740.21326"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        xml:space="preserve"><tspan
          id="tspan8173"
          style="font-size:20px"
-         y="1066.7224"
+         y="1106.7224"
          x="740.21326"
          sodipodi:role="line">window position in number of cells in y that is</tspan><tspan
          style="font-size:20px"
-         y="1091.7224"
+         y="1131.7224"
          x="740.21326"
          sodipodi:role="line"
          id="tspan8177">necessary to keep particles that are moving with c = c<tspan
@@ -1036,18 +1065,18 @@
        xml:space="preserve"
        style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
        x="-899.729"
-       y="-48.483383"
+       y="-88.483383"
        id="text3955"
        sodipodi:linespacing="125%"
        transform="matrix(0,-1,1,0,0,0)"><tspan
          sodipodi:role="line"
          x="-899.729"
-         y="-48.483383"
+         y="-88.483383"
          id="tspan3957"
          style="font-size:20px;text-align:center;text-anchor:middle">global size in y of</tspan><tspan
          sodipodi:role="line"
          x="-899.729"
-         y="-23.483383"
+         y="-63.483383"
          style="font-size:20px;text-align:center;text-anchor:middle"
          id="tspan3961">moving window (N<tspan
    style="font-size:65.00091553%;baseline-shift:sub"
@@ -1070,11 +1099,66 @@
          x="35.530457"
          id="tspan4185"
          sodipodi:role="line"
-         style="text-align:center;text-anchor:middle">offset</tspan><tspan
+         style="text-align:center;text-anchor:middle">cells</tspan><tspan
          id="tspan4187"
          y="355.5943"
          x="35.530457"
          sodipodi:role="line"
          style="text-align:center;text-anchor:middle">[Δy]</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3193"
+       y="1008.9336"
+       x="758.85718"
+       style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
+       xml:space="preserve"><tspan
+         y="1008.9336"
+         x="758.85718"
+         id="tspan3195"
+         sodipodi:role="line">0</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
+       x="758.85718"
+       y="608.93359"
+       id="text3197"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3199"
+         x="758.85718"
+         y="608.93359">4</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3201"
+       y="508.93359"
+       x="758.85718"
+       style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
+       xml:space="preserve"><tspan
+         y="508.93359"
+         x="758.85718"
+         id="tspan3203"
+         sodipodi:role="line">5</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3205"
+       y="608.93359"
+       x="58.857178"
+       style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
+       xml:space="preserve"><tspan
+         y="608.93359"
+         x="58.857178"
+         id="tspan3207"
+         sodipodi:role="line">4</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:27.5px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;display:inline;font-family:Serif;-inkscape-font-specification:Sans Bold"
+       x="58.857178"
+       y="508.93359"
+       id="text3209"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3211"
+         x="58.857178"
+         y="508.93359">5</tspan></text>
   </g>
 </svg>
