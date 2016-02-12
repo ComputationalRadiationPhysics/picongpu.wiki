@@ -18,7 +18,7 @@ After you made your changes, *reconfigure* by pressing `c` and *regenerate* the 
 | CUDA_KEEP_FILES | Keep all intermediate files that are generated during internal compilation steps (folder: nvcc_tmp) | OFF |
 | CUDA_SHOW_CODELINES | Show kernel lines in cuda-gdb and cuda-memcheck | OFF |
 | VAMPIR_ENABLE | Enable VampirTrace support | OFF |
-| SCOREP_ENABLE | Enable Score-P support | OFF |
+| [SCOREP_ENABLE](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Performance-Analysis) | Enable Score-P support | OFF |
 | PIC_RELEASE | Create release version without debug asserts | OFF |
 | [PIC_VERBOSE](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Debugging#picongpu-log-levels) | Runtime verbosity level (bit-wise combination). See `PIConGPUVerbose.hpp` for available options. | 0 (none) |
 | PMACC_BLOCKING_KERNEL | Enable synchronization and error checking after each kernel call | OFF |
