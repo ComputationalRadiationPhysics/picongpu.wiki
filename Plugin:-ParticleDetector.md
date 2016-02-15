@@ -32,7 +32,7 @@ All options are denoted for the photon species here.
 **Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In the vicinity of the origin, theta points to `+x` and phi to `+z`.
 
 #### Tuning the spatial resolution
-By default, the spatial bin size is chosen by dividing the opening angle to the number of bins. In order to tune the bin size, the mapping function in [particleDetector.param]() can be customized.
+By default, the spatial bin size is chosen by dividing the opening angle by the number of bins. In order to tune the bin size, the mapping function in [particleDetector.param]() can be customized.
 
 #### Detection of outgoing particles
 In order to detect particles which are leaving the global simulation volume, the detector plugin has to be triggered whenever this happens. This is established by adding the `DetectGuardParticles` template argument to `ParticleDescription` (see [speciesDefinition.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/speciesDefinition.param)):
