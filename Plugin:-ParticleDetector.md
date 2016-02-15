@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 ### What does this plugin compute?
-A histogram of the amount of energy for a **massless** (WIP for arbitrary species) particle species per solid angle and energy-per-particle.
+A histogram of the amount of energy for a **massless** (WIP for arbitrary species) particle species per solid angle and energy-per-particle. The term *histogram* may be a bit misleading here, because it's not counting particles but collecting energy, so a bin holds a certain *amount of energy*.
 
 The solid angle bin is solely determined by the particle's momentum vector and not by its position, so we are emulating a detector at infinite distance.
 
@@ -68,8 +68,7 @@ The histograms are stored in hdf5-files in the `simOutput/<species>_detector` di
 
 #### Analysis Tools
 
-The first bin of the energy histogram contains all particle energy less than the minimal detectable energy whereas the last bin contains all particle energy greater than the maximal detectable energy.
-Be aware that a bin holds the amount of collected energy and not the number of particles.
+The first bin of the energy histogram contains all particle energy less than the minimal detectable energy whereas the last bin contains all particle energy greater than the maximal detectable energy. The inner bins map to the actual energy range of the detector.
 
 Sample script for plotting the spatial distribution and the energy histogram.
 ```python
