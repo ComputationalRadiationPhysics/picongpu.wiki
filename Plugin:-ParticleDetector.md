@@ -47,12 +47,12 @@ typedef Particles<
     >
 > PIC_Photons;
 ```
-Please make sure to include [DetectGuardParticles.def]().
+Please make sure to have [DetectGuardParticles.def]() included.
 
 ### Output and analysis tools
 
 #### Output
-The histograms are stored in hdf5-files in the `simOutput/<species>_detector` directory. The dataset within the hdf5-file is located in `/data/<timestep>/detector`. Depending on whether energy binning is enabled the dataset is two or three dimensional. The dataset has the following attributes:
+The histograms are stored in hdf5-files in the `simOutput/<species>_detector` directory. The dataset within the hdf5-file is located at `/data/<timestep>/detector`. Depending on whether energy binning is enabled the dataset is two or three dimensional. The dataset has the following attributes:
 
 | Attribute | description |
 | --------- | ----------- |
