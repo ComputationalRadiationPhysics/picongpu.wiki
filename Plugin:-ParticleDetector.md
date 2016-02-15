@@ -47,6 +47,7 @@ typedef Particles<
     >
 > PIC_Photons;
 ```
+Please make sure to include [DetectGuardParticles.def]().
 
 ### Output and analysis tools
 
