@@ -21,9 +21,9 @@ All options are denoted for the photon species here.
 | `--ph_detector.numBinsTheta` | Specifies the number of bins used for the theta axis of the histogram. Defaults to `64`. |
 | `--ph_detector.numBinsPhi` | Specifies the number of bins used for the theta axis of the histogram. Defaults to `64`. |
 | `--ph_detector.numBinsEnergy` | Specifies the number of bins used for the energy axis of the histogram. Defaults to `1`, i.e. there is no energy binning. |
-| ``--ph_detector.minEnergy`` | minimal detectable energy in keV. Disabled if `numBinsEnergy` is `1`. Defaults to `0`. |
-| ``--ph_detector.maxEnergy`` | maximal detectable energy in keV. Disabled if `numBinsEnergy` is `1`. Defaults to `1000`. |
-| ``--ph_detector.logScale`` | if set to `1` the energy binning is logarithmic to the base of 10. Disabled if `numBinsEnergy` is `1`. Defaults to `0`. |
+| ``--ph_detector.minEnergy`` | minimal detectable energy in keV. Ignored if `numBinsEnergy` is `1`. Defaults to `0`. |
+| ``--ph_detector.maxEnergy`` | maximal detectable energy in keV. Ignored if `numBinsEnergy` is `1`. Defaults to `1000`. |
+| ``--ph_detector.logScale`` | if set to `1` the energy binning is logarithmic to the base of 10. Ignored if `numBinsEnergy` is `1`. Defaults to `0`. |
 | ``--ph_detector.openingTheta`` | opening angle theta of the detector in degrees. Defaults to the maximum value: `360`.
 | ``--ph_detector.openingPhi`` | opening angle phi of the detector in degrees. Defaults to the maximum value: `360`.
 | ``--ph_detector.posTheta`` | theta coordinate of the detector position in degrees. Defaults to the +y direction: `0`. |
