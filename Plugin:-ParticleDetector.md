@@ -29,7 +29,7 @@ All options are denoted for the photon species here.
 | ``--ph_detector.posTheta`` | theta coordinate of the detector position in degrees. Defaults to the +y direction: `0`. |
 | ``--ph_detector.posPhi`` | phi coordinate of the detector position in degrees. Defaults to the +y direction: `0`. |
 
-**Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In the vicinity of the origin, theta points to `+x` and phi to `+z`.
+**Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In vicinity of the origin, theta points to `+x` and phi to `+z`.
 
 #### Tuning the spatial resolution
 By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for theta and phi respectively. In order to tune the bin size, the mapping function in [particleDetector.param]() can be customized.
