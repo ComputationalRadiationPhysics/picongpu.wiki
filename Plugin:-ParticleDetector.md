@@ -4,7 +4,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 ### What does this plugin compute?
 A histogram of the amount of energy for a **massless** (WIP for arbitrary species) particle species per solid angle bin and energy-per-particle bin.
 
-The solid angle bin is solely determined from the particle's momentum vector and not by its position, so we are emulating a detector at infinite distance.
+The solid angle bin is solely determined by the particle's momentum vector and not by its position, so we are emulating a detector at infinite distance.
 
 The detector takes into account all existing particles as well as optionally all particles which have already left the global simulation volume.
 
