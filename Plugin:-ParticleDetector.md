@@ -72,15 +72,17 @@ The first bin of the energy histogram contains all particle energy less than the
 Be aware that each bin holds the amount of collected energy and not the number of particles.
 
 Sample script for plotting the spatial distribution and the energy histogram.
-```
+```python
 f = h5.File("<path-to-hdf5-file>")
 detector = np.array(f["/data/<timestep>/detector"])
 
 # spatial energy distribution
 # sum up the energy spectrum
 plt.imshow(np.sum(detector, axis=0))
+plt.show()
 
 # energy spectrum
 # sum up all solid angles
 plt.plot(np.sum(detector, axis=(1,2)))
+plt.show()
 ```
