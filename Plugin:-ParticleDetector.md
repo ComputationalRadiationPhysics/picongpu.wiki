@@ -61,7 +61,7 @@ The histograms are stored in hdf5-files in the `simOutput/<species>_detector` di
 | `maxPhi[deg]` | half of the opening angle phi. |
 | `posTheta[deg]` | theta coordinate of the detector. |
 | `posPhi[deg]` | phi coordinate of the detector. |
-| **If energy binning is enabled:** |
+| If energy binning is enabled: |
 | `minEnergy[keV]` | minimal detectable energy. |
 | `maxEnergy[keV]` | maximal detectable energy. |
 | `logScale` | boolean indicating logarithmic scale. |
