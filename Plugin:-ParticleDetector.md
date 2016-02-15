@@ -69,7 +69,7 @@ The histograms are stored in hdf5-files in the `simOutput/<species>_detector` di
 #### Analysis Tools
 
 The first bin of the energy histogram contains all particle energy less than the minimal detectable energy whereas the last bin contains all particle energy greater than the maximal detectable energy.
-Be aware that each bin holds the amount of collected energy and not the number of particles.
+Be aware that a bin holds the amount of collected energy and not the number of particles.
 
 Sample script for plotting the spatial distribution and the energy histogram.
 ```python
