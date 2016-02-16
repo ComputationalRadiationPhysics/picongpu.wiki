@@ -32,7 +32,7 @@ All options are denoted for the photon species here.
 **Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In vicinity of the origin, theta points to `+x` and phi to `+z`.
 
 #### Tuning the spatial resolution
-By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for theta and phi respectively. In order to tune the bin size, the mapping function in [particleDetector.param]() can be customized.
+By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for theta and phi respectively. The bin size can be tuned by customizing the mapping function in [particleDetector.param]().
 
 #### Detection of outgoing particles
 In order to detect particles which are leaving the global simulation volume, the detector plugin has to be triggered whenever this happens. This is established by adding the `DetectGuardParticles` template argument to `ParticleDescription` (see [speciesDefinition.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/speciesDefinition.param)):
@@ -70,7 +70,7 @@ The histograms are stored in hdf5-files in the `simOutput/<species>_detector` di
 
 The first bin of the energy histogram contains all particle energy less than the minimal detectable energy whereas the last bin contains all particle energy greater than the maximal detectable energy. The inner bins map to the actual energy range of the detector.
 
-Sample script for plotting the spatial distribution and the energy histogram.
+Sample script for plotting the spatial distribution and the energy histogram:
 ```python
 f = h5.File("<path-to-hdf5-file>")
 detector = np.array(f["/data/<timestep>/detector"])
