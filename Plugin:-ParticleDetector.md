@@ -17,7 +17,7 @@ All options are denoted for the photon species here.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--ph_detector.period` | The ouput periodicity of the calorimeter. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
+| `--ph_detector.period` | The ouput periodicity of the plugin. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
 | `--ph_detector.numBinsTheta` | Specifies the number of bins used for the theta axis of the calorimeter. Defaults to `64`. |
 | `--ph_detector.numBinsPhi` | Specifies the number of bins used for the theta axis of the calorimeter. Defaults to `64`. |
 | `--ph_detector.numBinsEnergy` | Specifies the number of bins used for the energy axis of the calorimeter. Defaults to `1`, i.e. there is no energy binning. |
