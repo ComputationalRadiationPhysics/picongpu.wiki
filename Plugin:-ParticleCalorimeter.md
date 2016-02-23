@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > ParticleDetector
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > ParticleCalorimeter
 
 
 ### What does this plugin compute?
@@ -30,6 +30,8 @@ All options are denoted for the photon species here.
 | ``--ph_calorimeter.posPhi`` | phi coordinate of the calorimeter position in degrees. Defaults to the +y direction: `0`. |
 
 **Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In vicinity of the origin, theta points to `+x` and phi to `+z`.
+
+
 
 #### Tuning the spatial resolution
 By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for theta and phi respectively. The bin size can be tuned by customizing the mapping function in [particleCalorimeter.param]().
