@@ -35,7 +35,7 @@ ps = ... # get data set from h5py
 
 # 3D3V example
 dV = ps.attrs['dV'] * ps.attrs['dr_unit']**3
-particles_per_bin = ps[:,:] * ps.attrs['sim_unit'] * dV
+charge_per_bin = ps[:,:] * ps.attrs['sim_unit'] * dV
 ```
 
 ## Out-of-Range Behavior
