@@ -31,7 +31,7 @@ All options are denoted for the photon species here.
 
 **Coordinate System:** Theta and phi are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In vicinity of the origin, theta points to `+x` and phi to `+z`.
 
-
+**Orientation detail:** Since the calorimeters's 3D orientation is given by two parameters (`posTheta` and `posPhi`) there is one degree of freedom left which has to be fixed. Here, this is achieved by eliminating the roll in terms of Euler angles. However, when `posPhi` is exactly `+90` or `-90` degrees, ...
 
 #### Tuning the spatial resolution
 By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for theta and phi respectively. The bin size can be tuned by customizing the mapping function in [particleCalorimeter.param]().
