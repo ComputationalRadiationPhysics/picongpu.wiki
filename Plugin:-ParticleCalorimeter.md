@@ -25,13 +25,13 @@ All options are denoted for the photon species here.
 | ``--ph_calorimeter.maxEnergy`` | maximal detectable energy in keV. Ignored if `numBinsEnergy` is `1`. Defaults to `1000`. |
 | ``--ph_calorimeter.logScale`` | if given the energy binning is logarithmic. |
 | ``--ph_calorimeter.openingYaw`` | opening angle yaw of the calorimeter in degrees. Defaults to the maximum value: `360`.
-| ``--ph_calorimeter.openingPitch`` | opening angle pitch of the calorimeter in degrees. Defaults to the maximum value: `360`.
+| ``--ph_calorimeter.openingPitch`` | opening angle pitch of the calorimeter in degrees. Defaults to the maximum value: `180`.
 | ``--ph_calorimeter.posYaw`` | yaw coordinate of the calorimeter position in degrees. Defaults to the +y direction: `0`. |
 | ``--ph_calorimeter.posPitch`` | pitch coordinate of the calorimeter position in degrees. Defaults to the +y direction: `0`. |
 
-**Coordinate System:** Yaw and pitch are orthogonal ordinates on a sphere's surface reaching both from `-180...+180` where the origin `(0,0)` points along the `+y` direction. In vicinity of the origin, yaw points to `+x` and pitch to `+z`.
+**Coordinate System:** Yaw and pitch are [Euler angles](https://en.wikipedia.org/wiki/Euler_angles) defining a point on a sphere's surface, where `(0,0)` points to the `+y` direction here. In the vicinity of `(0,0)`, yaw points to `+x` and pitch to `+z`.
 
-**Orientation detail:** Since the calorimeters's 3D orientation is given by two parameters (`posYaw` and `posPitch`) there is one degree of freedom left which has to be fixed. Here, this is achieved by eliminating the roll in terms of Euler angles. However, when `posPitch` is exactly `+90` or `-90` degrees, ...
+**Orientation detail:** Since the calorimeters's 3D orientation is given by two parameters (`posYaw` and `posPitch`) there is one degree of freedom left which has to be fixed. Here, this is achieved by eliminating the roll in terms of Euler angles. However, when `posPitch` is exactly `+90` or `-90` degrees, the roll is ambiguous, so we set the transformed `x-axis` to `(1,0,0)`.
 
 #### Tuning the spatial resolution
 By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for yaw and pitch respectively. The bin size can be tuned by customizing the mapping function in [particleCalorimeter.param]().
