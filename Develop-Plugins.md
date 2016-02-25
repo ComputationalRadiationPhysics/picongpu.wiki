@@ -119,4 +119,11 @@ public:
   ...
 }
 
+
+### Handle outgoing particles
+
+If a plugin needs to process particles which are leaving the global simulation volume it
+can overload `IPlugin::onParticleLeave`. This method is called on this event for each
+species that was constructed with the `GuardHandlerCallPlugins` policy in `ParticleDescription`.
+
 ```
