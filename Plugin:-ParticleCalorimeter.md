@@ -37,7 +37,7 @@ All options are denoted for the photon species here.
 By default, the spatial bin size is chosen by dividing the opening angle by the number of bins for yaw and pitch respectively. The bin size can be tuned by customizing the mapping function in [particleCalorimeter.param]().
 
 #### Detection of outgoing particles
-In order to detect particles which are leaving the global simulation volume, the calorimeter plugin has to be triggered whenever this happens. This is established by adding the `DetectGuardParticles` template argument to `ParticleDescription` (see [speciesDefinition.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/speciesDefinition.param)):
+In order to detect particles which are leaving the global simulation volume, the calorimeter plugin has to be triggered whenever this happens. This is established by adding the `GuardHandlerCallPlugins` template argument to `ParticleDescription` (see [speciesDefinition.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/speciesDefinition.param)):
 ```
 typedef Particles<
     ParticleDescription<
@@ -45,11 +45,11 @@ typedef Particles<
         SuperCellSize,
         DefaultAttributesSeq,
         ParticleFlagsPhotons,
-        DetectGuardParticles
+        GuardHandlerCallPlugins
     >
 > PIC_Photons;
 ```
-Please make sure to have [DetectGuardParticles.def]() included.
+Please make sure to have [GuardHandlerCallPlugins.hpp]() included.
 
 ### Output and analysis tools
 
