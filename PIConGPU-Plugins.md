@@ -15,7 +15,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[Insituvolvis|Plugin: Insituvolvis]] | interactive 3D live visualization *currently not available* |
 | [[Intensity|Plugin: Intensity]]<sup>1?</sup> | maximum and integrated electric field along the y-direction |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
-| [[ParticleDetector|Plugin: ParticleDetector]] | virtual particle detector in infinite distance |
+| [[ParticleDetector|Plugin: ParticleDetector]]<sup>3</sup> | virtual particle detector in infinite distance |
 | [[Phase Space|Plugin: Phase Space]]<sup>2</sup> | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]]<sup>1?</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
@@ -29,3 +29,5 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
              **Save** the created files of these plugins before restarting in the same directory.
 
 <sup>2</sup> Either **ADIOS** or **HDF5** is required for simulation restarts. If both are available, writing checkpoints with ADIOS is automatically preferred by the simulation.
+
+<sup>3</sup> Can remember particles that left the box at a certain time step.
