@@ -26,6 +26,8 @@ export SCOREP_CUDA_ENABLE=yes,flushatexit
 export SCOREP_CUDA_BUFFER=200M
 export SCOREP_TOTAL_MEMORY=1G
 export SCOREP_FILTERING_FILE=!TBG_dstPath/tbg/scorep.filter
+# important for the linker to keep CUDA instrumentation in
+export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--mpp=mpi --cuda --verbose"
 ```
 
 When successfull, a new directory called `scorep-*` is created which contains the trace file `trace.otf2`. The trace can than be visualized with [Vampir](http://www.vampir.eu/).
