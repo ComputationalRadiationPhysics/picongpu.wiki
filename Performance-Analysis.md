@@ -23,7 +23,7 @@ When configuring PIConGPU, use the Score-P wrapper scripts for the C++ and NVCC 
                             $INST_PATH/paramSets/case003-scorep
 
 # Set instrumentation flags, --user is optional
-<user>:<pic-build-dir>$ export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--user --cuda --mpp=mpi --verbose"
+<user>:<pic-build-dir>$ export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--cuda --mpp=mpi"
 <user>:<pic-build-dir>$ make -j
 <user>:<pic-build-dir>$ make install
 ```
