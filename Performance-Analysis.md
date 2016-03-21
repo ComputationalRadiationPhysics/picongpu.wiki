@@ -14,7 +14,7 @@ PIConGPU has cmake support for Score-P. When building and installing the measure
 ```bash
 <user>:<scorep-build-dir>$ ./configure ... --enable-mpi --enable-cuda
 ```
-When configuring PIConGPU, use the Score-P wrapper scripts for the C++ and NVCC compilers:
+When configuring PIConGPU, use the Score-P wrapper scripts for the C++ and NVCC compiler:
 ```bash
 # Switch off instrumentation by setting SCOREP_WRAPPER=OFF
 <user>:<pic-build-dir>$ SCOREP_WRAPPER=OFF $PICSRC/configure -a sm_35 \
