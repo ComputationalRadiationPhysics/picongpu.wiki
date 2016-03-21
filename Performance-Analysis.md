@@ -10,15 +10,22 @@ This page presents information on using performance analysis tools with PIConGPU
 
 Score-P is a measurement infrastructure combining several open-source performance analysis tools. It enables to *trace* and *profile* massively-parallel applications, including hybrid MPI+CUDA programs.
 
-PIConGPU has cmake support for Score-P. When building and installing the measurement tool, be sure to enable support for MPI and CUDA (and CUPTI)
+PIConGPU has cmake support for Score-P. When building and installing the measurement tool, be sure to enable support for MPI and CUDA (and CUPTI).
 ```bash
 <user>:<scorep-build-dir>$ ./configure ... --enable-mpi --enable-cuda
 ```
-and set the `SCOREP_ROOT` environment variable to the Score-P installation directory. When configuring PIConGPU, pass the `-DSCOREP_ENABLE=ON` as a configuration flag:
+When configuring PIConGPU, use the Score-P wrapper scripts for the C++ and NVCC compilers:
 ```bash
-# important for the linker to keep CUDA instrumentation in
-<user>:<pic-build-dir>$ export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--mpp=mpi --cuda --verbose"
-<user>:<pic-build-dir>$ <pic-src-dir>/configure <pic-paramset> -c "-DSCOREP_ENABLE=ON"
+# Switch off instrumentation by setting SCOREP_WRAPPER=OFF
+<user>:<pic-build-dir>$ SCOREP_WRAPPER=OFF $PICSRC/configure -a sm_35 \
+                            -c "-DCMAKE_CXX_COMPILER=`which scorep-CC` \
+                            -DCUDA_NVCC_EXECUTABLE=`which scorep-nvcc`" \
+                            $INST_PATH/paramSets/case003-scorep
+
+# Set instrumentation flags, --user is optional
+<user>:<pic-build-dir>$ export SCOREP_WRAPPER_INSTRUMENTER_FLAGS="--user --cuda --mpp=mpi --verbose"
+<user>:<pic-build-dir>$ make -j
+<user>:<pic-build-dir>$ make install
 ```
 
 Before executing PIConGPU, several Score-P environment variables must be set in your batch environment template script. Some template scripts already provide these environment variables, e.g. `jaguar/batch_scorep_profile.tpl`. For your own script, set at least the following (buffer sizes may vary):
