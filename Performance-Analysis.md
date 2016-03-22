@@ -6,7 +6,7 @@ This page presents information on using performance analysis tools with PIConGPU
 
 ### Score-P
 
-**Update early 2016:** [Michael Sippel's Gist](https://gist.github.com/michamimosa/dbc3af089470ef491d45)
+**Update early 2016 (Score-P 1.X):** [Michael Sippel's Gist](https://gist.github.com/michamimosa/dbc3af089470ef491d45)
 
 Score-P is a measurement infrastructure combining several open-source performance analysis tools. It enables to *trace* and *profile* massively-parallel applications, including hybrid MPI+CUDA programs.
 
