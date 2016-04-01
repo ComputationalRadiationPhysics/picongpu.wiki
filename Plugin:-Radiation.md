@@ -47,15 +47,15 @@ Currently you can choose from the following setups for the frequency range:
 
 
 The number of observation directions `N_theta` is defined in [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param), but the distribution of observation directions is given in [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp)
-There, the function `DINLINE vec2 picongpu::radiation_observer::observation_direction(const int theta_id_extern)` defines the observation directions.
+There, the function `DINLINE vector_64 picongpu::radiation_observer::observation_direction(const int theta_id_extern)` defines the observation directions.
 
 This function returns the x,y and z component of a **unit vector** pointing in the observation direction. 
 ```C++
-DINLINE vec2 observation_direction(const int theta_id_extern)
+DINLINE vector_64 observation_direction(const int theta_id_extern)
 {
   /* use the scalar index theta_id_extern to compute an 
      observation direction (x,y,y) */
-  return vec2( x , y , z ) ;
+  return vector_64( x , y , z ) ;
 }
 ```
 
@@ -68,7 +68,7 @@ A major limitation of discrete Fourer transform is the limited frequeny resoluti
 Due to the consideration of relativitic delays, the sampling of the emitted radiation is not equidistantly sampled. 
 The plugin has the option to ignore any frequency contributions that lies above the frequeny resolution given by the Nyquist-Shannon sampling theorem. 
 Because performing this check costs computation time, it can be swithched off. 
-This is done via a precomiler pragma:
+This is done via a precompiler pragma:
 ```C++
 // Nyquist low pass allows only amplitudes for frequencies below Nyquist frequency
 // 1 = on (slower and more memory, no fourier reflections)
