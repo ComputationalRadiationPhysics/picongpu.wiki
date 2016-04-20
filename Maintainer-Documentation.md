@@ -30,7 +30,7 @@ see [semver.org](http://semver.org/)
   - commit the change log
   - publish the release branch and "wait" for further bug fixes only
   - start a pull request to `master` (ideally, this should be a fast-forward)
-  - **tag** the new commit in `master` (see below)
+  - **tag** the new commit in `master` and **sign** this tag (see below)
   - sync back the change log and version changes to `dev` with a new pull request from `master`
 
 **port the pre-release wiki changes**
