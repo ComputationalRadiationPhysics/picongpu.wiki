@@ -6,7 +6,7 @@ This section will show you how to write your own plugins for PIConGPU.
 However, you should be familiar with [[how to use plugins|PIConGPU-User-Documentation#Plugins]] in PIConGPU, first.
 Last but not least, make sure the plugin you want to create does not [[already exist|PIConGPU-Plugins]].
 
-Plugins in PIConGPU are based on the plugin management system of the underlying libPMacc. Hence, all plugins are ultimately derived from `PMacc::IPlugin`. libPMacc defines a registration/notification interface. Registered plugins can specify the period with which the want to get notified on simulation progress (iterations). Additionally, the `IPlugin` interface defines methods that enable program-wide checkpoints required for restarting the simulation.
+Plugins in PIConGPU are based on the plugin management system of the underlying libPMacc. Hence, all plugins are ultimately derived from `PMacc::IPlugin`. libPMacc defines a registration/notification interface. Registered plugins can specify the period with which they want to get notified on simulation progress (iterations). Additionally, the `IPlugin` interface defines methods that enable program-wide checkpoints required for restarting the simulation.
 
 ### Developing a lightweight plugin
 
