@@ -19,7 +19,7 @@ All options are denoted for the photon species here.
 | ---------------------------- | ----------- |
 | `--ph_calorimeter.period` | The ouput periodicity of the plugin. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
 | `--ph_calorimeter.numBinsYaw` | Specifies the number of bins used for the yaw axis of the calorimeter. Defaults to `64`. |
-| `--ph_calorimeter.numBinsPitch` | Specifies the number of bins used for the yaw axis of the calorimeter. Defaults to `64`. |
+| `--ph_calorimeter.numBinsPitch` | Specifies the number of bins used for the pitch axis of the calorimeter. Defaults to `64`. |
 | `--ph_calorimeter.numBinsEnergy` | Specifies the number of bins used for the energy axis of the calorimeter. Defaults to `1`, i.e. there is no energy binning. |
 | ``--ph_calorimeter.minEnergy`` | minimal detectable energy in keV. Ignored if `numBinsEnergy` is `1`. Defaults to `0`. |
 | ``--ph_calorimeter.maxEnergy`` | maximal detectable energy in keV. Ignored if `numBinsEnergy` is `1`. Defaults to `1000`. |
