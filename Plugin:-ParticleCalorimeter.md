@@ -29,7 +29,11 @@ All options are denoted for the photon species here.
 | ``--ph_calorimeter.posYaw`` | yaw coordinate of the calorimeter position in degrees. Defaults to the +y direction: `0`. |
 | ``--ph_calorimeter.posPitch`` | pitch coordinate of the calorimeter position in degrees. Defaults to the +y direction: `0`. |
 
-**Coordinate System:** Yaw and pitch are [Euler angles](https://en.wikipedia.org/wiki/Euler_angles) defining a point on a sphere's surface, where `(0,0)` points to the `+y` direction here. In the vicinity of `(0,0)`, yaw points to `+x` and pitch to `+z`.
+#### Coordinate System 
+
+![](images/YawPitch.png)
+
+Yaw and pitch are [Euler angles](https://en.wikipedia.org/wiki/Euler_angles) defining a point on a sphere's surface, where `(0,0)` points to the `+y` direction here. In the vicinity of `(0,0)`, yaw points to `+x` and pitch to `+z`.
 
 **Orientation detail:** Since the calorimeters's 3D orientation is given by two parameters (`posYaw` and `posPitch`) there is one degree of freedom left which has to be fixed. Here, this is achieved by eliminating the Euler angle roll. However, when `posPitch` is exactly `+90` or `-90` degrees, the choice of roll is ambiguous, depending on the yaw angle one approaches the singularity. Here we assume an approach from `yaw = 0`.
 
