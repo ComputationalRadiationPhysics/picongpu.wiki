@@ -1,4 +1,4 @@
-You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > [[Ionization in PIConGPU|Ionization in PIConGPU]] > Configure ionization in an example
+You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > [[Ionization in PIConGPU|Ionization-in-PIConGPU]] > Configure ionization in an example
 
 ***
 
