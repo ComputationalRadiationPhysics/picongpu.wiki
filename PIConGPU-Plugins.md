@@ -13,6 +13,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[EnergyParticles|Plugin: EnergyParticles]] | kinetic and total energies summed over all electrons and/or ions |
 | [[HDF5|Plugin: HDF5]]<sup>2</sup> | stores simulation data as libSplash-flavoured HDF5 files |
 | [[Insituvolvis|Plugin: Insituvolvis]] | interactive 3D live visualization *currently not available* |
+| [[ISAAC|Plugin: ISAAC]] | interactive 3D live visualization |
 | [[Intensity|Plugin: Intensity]]<sup>1?</sup> | maximum and integrated electric field along the y-direction |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
 | [[ParticleCalorimeter|Plugin: ParticleCalorimeter]]<sup>3</sup> | spatially resolved, particle energy detector in infinite distance |
