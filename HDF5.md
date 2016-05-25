@@ -2,6 +2,10 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ***
 
+**Please refer to our tool collection in [openPMD](https://github.com/openPMD/openPMD-projects) now**, this wiki page is outdated.
+
+### Legacy Page
+
 PIConGPU uses HDF5 as an available output format for simulation data. We use [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for HDF5 input/output which simplifies data access for large-scale simulations. HDF5 is a hierarchical data format for large datasets stored in binary. Even though libSplash is used for writing the data, any HDF5-based tool or library is able to access the data for reading and analysis.
 
 In PIConGPU, most simulation data is stored on disk using the [[HDF5Writer plugin|PIConGPU Plugins]].
