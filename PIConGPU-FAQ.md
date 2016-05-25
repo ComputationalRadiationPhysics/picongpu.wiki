@@ -4,6 +4,18 @@ You are here: [[Home|Home]] > PIConGPU FAQ
 
 This page contains a list of frequently asked (user) questions about PIConGPU.
 
+### How to Contact
+
+Please see the section in [our README.md](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/README.md#users)
+
+### What Information to Include in a Bug Report
+
+Please list the basic properties of your environment, such as
+- operating system & version (e.g., `Ubuntu 16.04 64bit on x86`)
+- compiler and its version used (e.g., `GCC 4.9.2`)
+- CMake and its version used (e.g., `CMake 3.5.2`)
+- libraries and their versions used: loaded modules on an HPC system, installed packages on a Desktop (e.g., `gcc/4.9.2, cmake/3.3.0, boost/1.56.0, cuda/7.0, openmpi/1.8.4.kepler.cuda70, pngwriter/0.5.6, hdf5-parallel/1.8.14, libsplash/1.4.0`)
+- the output of our `configure` script (CMake) and `cmake -L .` in the `build` directory
 
 ### Why does my code compile so long?
 
