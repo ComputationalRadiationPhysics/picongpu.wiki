@@ -6,6 +6,17 @@ Stores simulation data such as fields and particles along with domain informatio
 conversion units etc. as [HDF5](http://www.hdfgroup.org/HDF5/) files. It uses [libSplash](https://github.com/ComputationalRadiationPhysics/libSplash) for writing HDF5 data. 
 It is used for post-simulation analysis and for **restarts** of the simulation after a crash or an intended stop. 
 
+### What is the format of the created HDF5 files?
+
+We write our fields and particles in an open markup called **openPMD**.
+You can investigate your files via a large collection of [tools and frameworks](https://github.com/openPMD/openPMD-projects) or your use the native HDF5 bindings of your [favourite programming language](https://en.wikipedia.org/wiki/Hierarchical_Data_Format#Interfaces).
+
+**Resources for a quick-start:**
+- [online tutorial](http://www.openPMD.org)
+- [example files](https://github.com/openPMD/openPMD-example-datasets)
+- [written standard](https://github.com/openPMD/openPMD-standard) of the openPMD standard
+- [list of projects](https://github.com/openPMD/openPMD-projects) supporting openPMD files
+
 ### Corresponding .param file
 
 The corresponding `.param` file is `fileOutput.param` (**before beta-rc6**: `unitless/fileOutput.unitless`).
