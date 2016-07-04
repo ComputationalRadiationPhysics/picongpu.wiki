@@ -30,7 +30,7 @@ Example for Titan:
 ```
 
 Solution for OpenMP error: `error: ‘_ZTW9pomp_tpd_()’ is not a variable in clause ‘copyin’`
-- extend `SCOREP_WRAPPER_INSTRUMENTER_FLAGS` with `--opari=--omp-tpd-mangling='gnu'`
+- extend `SCOREP_WRAPPER_INSTRUMENTER_FLAGS` with `--opari=--omp-tpd:--c++:--omp-tpd-mangling='gnu'`
 
 
 Before executing PIConGPU, several Score-P environment variables must be set in your batch environment template script. Some template scripts already provide these environment variables, e.g. `titan-ornl/batch_scorep_profile.tpl`. For your own script, set at least the following (buffer sizes may vary):
