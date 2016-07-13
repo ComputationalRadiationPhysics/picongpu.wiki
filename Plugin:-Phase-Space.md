@@ -51,7 +51,7 @@ See this python example:
 ps = ... # get data set from h5py
 
 mv_start = ps.attrs['movingWindowOffset']
-mv_end = mvStart + ps.attrs['movingWindowSize']
+mv_end = mv_start + ps.attrs['movingWindowSize']
 spatial_offset = ps.attrs['_global_start'][1] # 2D data set: 0 (r_i); 1 (p_i)
 
 dr = ps.attrs['dr'] * ps.attrs['dr_unit']
