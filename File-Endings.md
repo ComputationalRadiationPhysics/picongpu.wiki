@@ -7,15 +7,15 @@ This page provides an overview over the file types that are used in PIConGPU and
 | cpp | source code | C++ source code |
 | cu | source code | C++ source code (CUDA) |
 | hpp | source code | C++ header |
-| tpp | source code | C++ source code (templates) |
+| tpp | source code | C++ source code (template specializations) |
 | def | source code | C++ header (definitions only) |
 | kernel | source code | CUDA kernels |
 | py | source code | Python source code |
-| cfg | configuration | run-time configuration |
+| cfg | configuration | TBG run-time configuration |
 | loader | configuration | compile-time configuration |
-| param | configuration | compile-time configuration |
+| param | configuration | user compile-time configuration |
 | unitless | configuration | compile-time configuration |
-| tpl | cofniguration | TBG batch system template |
+| tpl | configuration | TBG batch system template |
 | md | documentation | Markdown-syntax documentation |
 | txt | build system | CMake build configuration |
 | awk | awk script | awk script |
