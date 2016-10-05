@@ -5,6 +5,11 @@ You are here: [[Home|Home]] > Maintainer Documentation
 Welcome to the PIConGPU Maintainer section of our wiki!
 We collect administrative tasks and policies here.
 
+### Dependency Changes
+
+The workflow to update PIConGPU dependencies is documented [[in this page|Maintainer:-Dependency-Changes]].
+Please make sure all according places are update before accepting PRs!
+
 ### General Topics and To Do's
 
 - How to "Code Review": See [the Code Review guide](https://github.com/thoughtbot/guides/tree/master/code-review)
