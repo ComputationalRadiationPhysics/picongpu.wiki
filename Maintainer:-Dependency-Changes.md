@@ -17,7 +17,7 @@ But before that, lets talk about
 
 - keep them *minimal* (the fewer, the easier to install PIConGPU)
 - keep them *standard* (no exotic tweaks or forks)
-- keep them *maintained* (use upstream dependencies that are *active*, have *continuous integration* for your (GPU!) use case and be sure they have *regular, documented* releases - otherwise, one will get locked in and ends in maintenance hell fixing those, too)
+- keep them *maintained* (use upstream dependencies that are *active*, have *continuous integration* for your (GPU!) use case, they *accept contributions* for fixes we find and be sure they have *regular, documented* releases - otherwise, one will get locked in and ends in maintenance hell fixing those, too)
 
 ## Places to Adjust
 
