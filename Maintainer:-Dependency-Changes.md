@@ -9,7 +9,7 @@ In case someone wants to
 - remove
 - modify
 
-a dependency or its minimum/maximum versions of PIConGPU we have to adjust a set of files for maintainability.
+a dependency or its minimum/maximum versions *used* in PIConGPU we have to adjust a set of files for maintainability.
 
 But before that, lets talk about
 
