@@ -32,3 +32,4 @@ if necessary,
 
 - [ ] update `doc/libraryDependencies.[dot|png]`
 - [ ] update `thirdParty/cmake-modules`
+- [ ] remove outdated workaround code for older (then unsupported) versions in a follow-up PR
