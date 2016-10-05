@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[Maintainer Documentation|Maintainer-Documentatio
 
 ***
 
-# What To Do If Dependencies of PIConGPU Change
+# Workflow: Dependency Change in PIConGPU
 
 In case someone wants to
 - add
