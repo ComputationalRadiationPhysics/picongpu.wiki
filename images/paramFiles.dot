@@ -1,0 +1,53 @@
+/* Generate the output
+ *
+ * Debian: apt-get install libgraph-easy-perl
+ * Command:
+ *   graph-easy --input=paramFiles.dot --boxart > paramFiles.md
+ *   graph-easy --input=paramFiles.dot --as_ascii > paramFiles.txt
+ *   graph-easy --input=paramFiles.dot --svg > paramFiles.svg
+ *   graph-easy --input=paramFiles.dot --png
+ */
+
+digraph PIConGPUparamFiles {
+
+    dimension;
+    seed;
+    gridConfig -> cfgFile;
+    memory -> cfgFile;
+
+    cfgFile [style=dashed];
+
+    componentsConfig -> starter;
+    componentsConfig -> laserConfig;
+    componentsConfig -> fieldSolver;
+
+    precision -> speciesAttributes;
+    precision -> fieldBackground;
+    precision -> fieldSolver;
+
+    fieldBackground -> pusherConfig;
+    fieldBackground -> plugins;
+
+    pusherConfig -> species;
+    speciesAttributes -> species;
+
+    species -> speciesDefinition;
+    ionizerConfig -> speciesDefinition;
+    ionizationEnergies -> speciesDefinition;
+    synchrotronPhotons -> speciesDefinition;
+    physicalConstants -> speciesConstants;
+    speciesConstants -> speciesDefinition;
+
+    particleConfig -> speciesInitialization;
+    gasConfig -> speciesInitialization;
+    speciesDefinition -> speciesInitialization;
+
+    plugins [style=dashed];
+    plugins -> fileOutput;
+    plugins -> particleCalorimeter;
+    plugins -> radiationConfig;
+    plugins -> radiationObserver;
+    plugins -> visualization;
+    visualization -> visColorScales;
+
+}
