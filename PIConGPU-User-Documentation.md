@@ -8,7 +8,7 @@ Hence, interfaces can not be expected be be stable nor is their documentation co
 The material below can be seen as a tutorial on using PIConGPU and should be followed in the proposed order. It assumes you have already installed PIConGPU and its prerequisites (see https://github.com/ComputationalRadiationPhysics/picongpu#install)
 
 1. [[Starting a simulation|Starting-a-simulation]]
-1.1. [[Parameter files (*.param)|Parameter-Files]]
+   1. [[Parameter files (*.param)|Parameter-Files]]
 2. [[Examples | Examples]]
 3. [[Configure an example|Configure-an-example]]
 4. [[Particle Attributes|Particle-attributes]]
