@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ***
 
-Parameter files, `*.param` placed in `include/simulation_defines/param/` are used to set all **compile-time options** for a PIConGPU simulation. This includes most fundamental options such as field sovers
+Parameter files, `*.param` placed in `include/simulation_defines/param/` are used to set all **compile-time options** for a PIConGPU simulation. This includes most fundamental options such as numerical solvers, floating precision, memory usage due to attributes and super-cell based algorithms, density profiles, initial conditions etc.
 
 ## Rationale
 
