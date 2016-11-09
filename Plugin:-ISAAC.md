@@ -1,20 +1,4 @@
-This is a plugin for the in-situ library ISAAC for a live rendering and steering of PIConGPU simulations. To use this Plugin you need to clone against the dev branch of PIConGPU `https://github.com/ComputationalRadiationPhysics/picongpu/tree/dev` until the plugin is added to the a release:
-
-* `git clone -b dev https://github.com/ComputationalRadiationPhysics/picongpu.git`
-
-The rest is the same as with the master/release branch repository.
-
-# How to set it up?
-
-## Installation
-
-First of all you need ISAAC itself:
-
-* `git clone https://github.com/ComputationalRadiationPhysics/isaac.git`
-
-While configuring a simulation add the path of ISAAC to CMake, e.g. with `$PICSRC/configure ~/paramSets/kh -c "-DISAAC_DIR=~/isaac/lib/"`. Of course may the path vary. ISAAC needs C++11, which is enabled for PIConGPU if CUDA 7.5 or newer is available, thus these versions are needed (although ISAAC itself works with CUDA 7.0, too). For more requirements have a look at [ISAAC's installation requirements](https://github.com/ComputationalRadiationPhysics/isaac/blob/master/INSTALL.md).
-
-It may be, that even more installation paths for libraries need to be added. Just add them in the same matter as ISAAC itself. The CMake variables names are described in [ISAAC's installation requirements](https://github.com/ComputationalRadiationPhysics/isaac/blob/master/INSTALL.md), too. I myself e.g. need for the laser wake field experiment configuration: `$PICSRC/configure ~/paramSets/lw -c "-DISAAC_DIR=~/isaac/lib/ -DJansson_DIR=~/jansson/install/lib/cmake/jansson -DIceT_DIR=~/IceT/install/lib"`. Of course the paths may and will vary for your setup.
+This is a plugin for the in-situ library ISAAC for a live rendering and steering of PIConGPU simulations. For Installation notes see https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/INSTALL.md. 
 
 ## Command line arguments
 
