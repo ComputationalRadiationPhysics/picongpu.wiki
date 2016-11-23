@@ -33,7 +33,7 @@ see [semver.org](http://semver.org/)
   - now compare the changes in `.param` and `.unitless` files *again*, make sure they are highlighted in the change log: `cd src/picongpu/include/simulation_defines/ ; git diff master.. .`
   - find related issues with `git blame <pathToParam-File>` - use the commits sha to search for the issue on GitHub (use the top row search bar) or via `git log <sha>` **todo:** write a script that finds the associated pulls itself
   - maybe https://github.com/skywinder/github-changelog-generator can help us?
-  - mention all authors that contributed to this release: `git log lastReleaseTag.. --format="%aN <%aE>" --reverse | sort -u`
+  - mention all authors that contributed to this release: `git log lastReleaseTag.. --format="%aN <%aE>" --reverse | sort -u` or sorted by commits `git shortlog -s -n [-e] 0.1.2..` 
   - commit the change log
   - publish the release branch and "wait" for further bug fixes only
   - start a pull request to `master` (ideally, this should be a fast-forward)
