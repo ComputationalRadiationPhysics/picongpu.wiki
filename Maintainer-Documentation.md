@@ -36,7 +36,7 @@ see [semver.org](http://semver.org/)
   - mention all authors that contributed to this release: `git log lastReleaseTag.. --format="%aN <%aE>" --reverse | sort -u` or sorted by commits `git shortlog --no-merges -s -n [-e] lastReleaseTag..` 
   - commit the change log
   - publish the release branch and "wait" for further bug fixes only
-  - start a pull request to `master` (ideally, this should be a fast-forward)
+  - start a pull request to `master` (ideally, this should be a fast-forward, but we will force a merge commit via --no-ff)
   - **tag** the new commit in `master` and **sign** this tag (see below)
   - sync back the change log and version changes to `dev` with a new pull request from `master`
 
