@@ -71,7 +71,6 @@ ps_cut = ps[mv_start:mv_end, :]
 
 ## Known Limitations
 
--  works only in PIConGPU 3D right now
 - only one range per selected space-momentum-pair possible right now (naming collisions)
 - charge deposition uses the counter shape for now (would need one more write to neighbours to get it correct to the shape)
 - the user has to define the momentum range in advance
