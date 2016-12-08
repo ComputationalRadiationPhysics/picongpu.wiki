@@ -9,8 +9,8 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 ```C++
 struct Nitrogen
 {
-    BOOST_STATIC_CONSTEXPR float_X numberOfProtons  = 7.0;
-    BOOST_STATIC_CONSTEXPR float_X numberOfNeutrons = 7.0;
+    static constexpr float_X numberOfProtons  = 7.0;
+    static constexpr float_X numberOfNeutrons = 7.0;
 };
 
 /* mass and charge ratios with respect to electrons */
