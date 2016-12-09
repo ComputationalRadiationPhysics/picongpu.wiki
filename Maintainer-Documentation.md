@@ -47,6 +47,7 @@ see [semver.org](http://semver.org/)
   - release on Zenodo
     - revision: same authors as last stable release + bugfix authors
     - major release: all authors that contributed
+    - meta: add EU fundings, cross-link via DOI previous release (and in previous release: *this* new release)
   - add Zenodo DOI badge to release description (disable its webhook for that step to avoid dbl release)
   - sync back the change log and version changes to `dev` with a new pull request from `master`
 
