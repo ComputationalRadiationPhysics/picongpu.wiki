@@ -22,8 +22,14 @@ Please make sure all according places are update before accepting PRs!
 **update version names/numbers**
 
   - PIConGPU: `src/picongpu/include/version.hpp`
+  - (all `CMakeLists.txt`: `project(... VERSION X.Y.Z LANGUAGES CXX)`)
 
 see [semver.org](http://semver.org/)
+
+**check & update dependencies**
+
+   - are all dependencies in their minimal *and* latest stable release version working?
+   - are included/shipped `thirdParty` dependencies up-to-date?
 
 **how to collect & write the change log**
 
