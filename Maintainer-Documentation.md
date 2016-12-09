@@ -44,6 +44,10 @@ see [semver.org](http://semver.org/)
   - publish the release branch and "wait" for further bug fixes only
   - start a pull request to `master` (ideally, this should be a fast-forward, but we will force a merge commit via --no-ff)
   - **tag** the new commit in `master` and **sign** this tag (see below)
+  - release on Zenodo
+    - revision: same authors as last stable release + bugfix authors
+    - major release: all authors that contributed
+  - add Zenodo DOI badge to release description (disable its webhook for that step to avoid dbl release)
   - sync back the change log and version changes to `dev` with a new pull request from `master`
 
 **port the pre-release wiki changes**
