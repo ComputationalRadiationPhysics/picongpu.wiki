@@ -21,3 +21,7 @@ If you want to contribute to the development of PIConGPU - this chapter is for y
 Used for private documentation by some developers:
 
 * [Ionization](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Ionization-in-PIConGPU)
+
+## Developer meetings and minutes
+
+* [#1678](https://github.com/ComputationalRadiationPhysics/picongpu/issues/1678) 2016-12-07
