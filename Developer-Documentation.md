@@ -24,4 +24,4 @@ Used for private documentation by some developers:
 
 ## Developer meetings and minutes
 
-[Here is a list of minutes](https://github.com/ComputationalRadiationPhysics/picongpu/issues?q=is%3Aissue+label%3Ameeting) to all PIConGPU developer meetings since 12/2016.
+[Here is a list of minutes](https://github.com/ComputationalRadiationPhysics/picongpu/issues?q=is%3Aissue+label%3Ameeting) of all PIConGPU developer meetings since 12/2016.
