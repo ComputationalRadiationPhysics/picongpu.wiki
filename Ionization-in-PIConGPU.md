@@ -18,6 +18,11 @@ Issues     | Pull Requests
 []() | [#1022 Ionization: update barrier suppression and energies](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1022)
 []() | [#1039 Actually set the total GPU offset](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1039)
 []() | [#1046 Calculate better seeds](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1046)
+[]() | [#1423 Generalize BSI model and add two variants](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1423)
+[]() | [#1490 Fix the invalid read access for fully ionized ions in the ADK implementation](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1490)
+[]() | [#1541 Specialize ADK for linear or circular laser polarization](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1541)
+[]() | [#1542 Make use of faster RNG implementation for ionization](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1542)
+[]() | [#1543 Add Keldysh ionization model](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1543)
 
 So far, ionization is only used in the `LaserWakefield` example by configuring the respective test case or setting the parameters manually. To configure the test case no. 12 which contains ionization use the command:   
 `$PICSRC/configure -t 12 ~/paramSets/your_parameter_set`   
