@@ -1,4 +1,4 @@
-Compare the lines of code over all releases:
+**Comparison of lines of code over major releases**
 
 Commands:
 ```Bash
