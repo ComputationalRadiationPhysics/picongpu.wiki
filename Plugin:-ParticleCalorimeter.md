@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 
 ### What does this plugin compute?
-A binned calorimeter of the amount of energy for a **massless** (WIP for arbitrary species) particle species per solid angle and energy-per-particle.
+A binned calorimeter of the amount of kinetic energy per solid angle and energy-per-particle.
 
 The solid angle bin is solely determined by the particle's momentum vector and not by its position, so we are emulating a calorimeter at infinite distance.
 
