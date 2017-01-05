@@ -19,7 +19,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[ParticleCalorimeter|Plugin: ParticleCalorimeter]]<sup>3</sup> | spatially resolved, particle energy detector in infinite distance |
 | [[Phase Space|Plugin: Phase Space]]<sup>2</sup> | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
-| [[PositionsParticles|Plugin: PositionsParticles]]<sup>1?</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
+| [[PositionsParticles|Plugin: PositionsParticles]]<sup>1</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
 | [[Radiation|Plugin: Radiation]]<sup>2</sup> | compute emitted electromagnetic spectra |
 | [[SliceFieldPrinter|Plugin: SliceFieldPrinter]] | print out a slice of the electric and/or magnetic and/or current field |
 | [[SumCurrents|Plugin: SumCurrents]] | compute the total current summed over all cells |
