@@ -13,7 +13,7 @@ The particle calorimeter plugin is configured by command line options. Additiona
 
 #### Command line options
 
-All options are denoted for the photon species here.
+All options are denoted for the particle species here.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
@@ -31,7 +31,7 @@ All options are denoted for the photon species here.
 
 #### Coordinate System 
 
-![](images/YawPitch.png)
+![orientation of axis](images/YawPitch.png)
 
 Yaw and pitch are [Euler angles](https://en.wikipedia.org/wiki/Euler_angles) defining a point on a sphere's surface, where `(0,0)` points to the `+y` direction here. In the vicinity of `(0,0)`, yaw points to `+x` and pitch to `+z`.
 
@@ -42,7 +42,8 @@ By default, the spatial bin size is chosen by dividing the opening angle by the 
 
 #### Detection of outgoing particles
 In order to detect particles which are leaving the global simulation volume, the calorimeter plugin has to be triggered whenever this happens. This is established by adding the `GuardHandlerCallPlugins` template argument to `ParticleDescription` (see [speciesDefinition.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/speciesDefinition.param)):
-```
+```C++
+// example for photons
 typedef Particles<
     ParticleDescription<
         bmpl::string<'p', 'h'>,
@@ -53,7 +54,7 @@ typedef Particles<
     >
 > PIC_Photons;
 ```
-Please make sure to have [GuardHandlerCallPlugins.hpp]() included.
+Please make sure to have `GuardHandlerCallPlugins.hpp` included.
 
 ### Output and analysis tools
 
