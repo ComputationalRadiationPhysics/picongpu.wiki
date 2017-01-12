@@ -22,6 +22,7 @@ Particle flags are **constant attributes** that cannot be changed during the sim
 | Flag name | Description |
 | ------------ | ----------------- |
 | `atomicNumbers` | contains number of protons and electrons for nucleus / ion / atom species |
+| `effectiveAtomicNumbers` | atomic core charge shielded by inner electrons, defined in `ionizerConfig.param` |
 | `boundElectrons` | the number of bound electrons in the shells of ion / atom species |
 | `shape` | the shape of the macro particles (CIC, TSC, PCS) |
 | `particlePusher` | algorithm that moves the particles under effect of EM-fields |
