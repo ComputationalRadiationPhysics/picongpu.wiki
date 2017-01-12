@@ -15,8 +15,10 @@ They are used to define the species in
 | momentumPrev | momentum at previous time step *t-1* (only with the Radiation plugin) |
 | weighting | number of particles inside macro particle |
 | radiationFlag | value decides if particle undergoes radiation algorithm (only with the Radiation plugin) |
-| globalCellIdx_pic | position in units of cells relative to the (moving) window origin |
+| globalCellIdx_pic | position in units of cells relative to the (moving) window origin |   
 
+See [[Create a new attribute|Create a new attribute]] for a short guide on implementing your own particle attributes.
+***
 Particle flags are **constant attributes** that cannot be changed during the simulation runtime. They are pinned inseparably to the species. Some of their values are set in `/simulation_defines/param/species.param`
 
 | Flag name | Description |
