@@ -13,7 +13,7 @@ Issues     | Pull Requests
 [#925 Add list of ionization models for combination](https://github.com/ComputationalRadiationPhysics/picongpu/issues/925) | [#768 Start simulation with neutral atoms](https://github.com/ComputationalRadiationPhysics/picongpu/pull/768)
 [#963 Renaming Ionization Framework](https://github.com/ComputationalRadiationPhysics/picongpu/issues/963) | [#865 close #853 Relocate ionizationEnergies.param](https://github.com/ComputationalRadiationPhysics/picongpu/pull/865)
 [#1019 Ionization: check & keep track of regions of applicability plugin](https://github.com/ComputationalRadiationPhysics/picongpu/issues/1019) | [#874 Refactor ionization: remove from `Particles` class member functions](https://github.com/ComputationalRadiationPhysics/picongpu/pull/874)
-[]() | [#922 Add ionization model ADK  feature](https://github.com/ComputationalRadiationPhysics/picongpu/pull/922)
+[#1444 Implementing Thomas-Fermi pressure ionization](https://github.com/ComputationalRadiationPhysics/picongpu/issues/1444) | [#922 Add ionization model ADK  feature](https://github.com/ComputationalRadiationPhysics/picongpu/pull/922)
 []() | [#1018 Particle Manipulators: Init Multi Ion Species  core feature wait-4-author/WIP](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1018)
 []() | [#1022 Ionization: update barrier suppression and energies](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1022)
 []() | [#1039 Actually set the total GPU offset](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1039)
@@ -23,6 +23,7 @@ Issues     | Pull Requests
 []() | [#1541 Specialize ADK for linear or circular laser polarization](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1541)
 []() | [#1542 Make use of faster RNG implementation for ionization](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1542)
 []() | [#1543 Add Keldysh ionization model](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1543)
+[]() | [#1754 Thomas-Fermi impact ionization model](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1754)
 
 So far, ionization is only used in the `LaserWakefield` example by configuring the respective test case or setting the parameters manually. To configure the test case no. 12 which contains ionization use the command:   
 `$PICSRC/configure -t 12 ~/paramSets/your_parameter_set`   
