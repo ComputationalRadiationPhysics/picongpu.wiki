@@ -68,9 +68,9 @@ The following tools will profit from additional information in your compiled bin
 
 Consider activating at least the following [cmake flags](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Configuration-flags) with `ccmake .` after the [configure](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Configure-an-example) step:
 
-- `-DCUDA_SHOW_CODELINES=ON`
-- `-DPMACC_BLOCKING_KERNEL=ON`
-- `-DCUDA_NVCC_DEBUG_FLAGS="-g;-G"`
+- `-DCUDA_SHOW_CODELINES=ON`:source code lines known in `cuda-gdb` and source code lines in ptx code (if kept via `-DCUDA_KEEP_FILES=ON`
+- `-DPMACC_BLOCKING_KERNEL=ON`: no parallel kernels any more -> `cudaGetLastError()` is now at the exact right kernel that crashes
+- `-DCUDA_NVCC_DEBUG_FLAGS="-g;-G"`: very long compile time, heavy RT overhead
 
 On more information on the flags or how to use `ccmake`, see our [documentation on available cmake flags](Configuration-flags).
 
