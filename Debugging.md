@@ -70,7 +70,7 @@ Consider activating at least the following [cmake flags](https://github.com/Comp
 
 - `-DCUDA_SHOW_CODELINES=ON`:source code lines known in `cuda-gdb` and source code lines in ptx code (if kept via `-DCUDA_KEEP_FILES=ON`
 - `-DPMACC_BLOCKING_KERNEL=ON`: no parallel kernels any more -> `cudaGetLastError()` is now at the exact right kernel that crashes
-- `-DCUDA_NVCC_DEBUG_FLAGS="-g;-G"`: very long compile time, heavy RT overhead
+- `-DCUDA_NVCC_DEBUG_FLAGS="-g;-G"`: adds full in-device symbols, very long compile time, heavy RT overhead
 
 On more information on the flags or how to use `ccmake`, see our [documentation on available cmake flags](Configuration-flags).
 
@@ -119,6 +119,15 @@ cuda-gdb --args <path2picongpu> -d 1 1 1 -g <...> -s 100 <...>
 ```
 in `cuda-gdb`:
 ```gdb
+# breakpoints before running the code (if the code lines was not optimized out)
 b <FileName>:<LineNumber>
+# run program
 r
+# alternatively: start next step
+# print a variable when code stopped or crashed
+print <var>
+# backtrace: where is the current line of code in the program
+bt
+# surrounding code lines
+list
 ```
