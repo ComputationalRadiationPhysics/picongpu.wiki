@@ -24,6 +24,7 @@ Issues     | Pull Requests
 []() | [#1542 Make use of faster RNG implementation for ionization](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1542)
 []() | [#1543 Add Keldysh ionization model](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1543)
 []() | [#1754 Thomas-Fermi impact ionization model](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1754)
+[]() | [#1804 Ionization Configs: Add He, C, O, Al, Cu](https://github.com/ComputationalRadiationPhysics/picongpu/pull/1804)
 
 So far, ionization is only used in the `LaserWakefield` example by configuring the respective test case or setting the parameters manually. To configure the test case no. 12 which contains ionization use the command:   
 `$PICSRC/configure -t 12 ~/paramSets/your_parameter_set`   
