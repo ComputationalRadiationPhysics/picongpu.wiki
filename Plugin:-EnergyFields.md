@@ -20,7 +20,4 @@ The second is the total field energy in **Joule**.
 The first row is a comment describing the columns:
 ```bash
 #step Joule
-```
-
-### Known Issues
-Currently, the output file is overwritten after restart.
+``
