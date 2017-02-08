@@ -1,12 +1,10 @@
 You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > energyHistogram
 
-
 ### What does this plugin compute?
-This plugin computes the energy histogram of both electrons and ions simulated with PIConGPU. The energy binning can be set up using comand line parameters. A *virtual detector* can be located in the y directon of the simulation to count only particles that would reach such a detector in an experimental setup. If the detector setup is not specified, all particles of a species are considered in the histogram. 
-
+This plugin computes the energy histogram particle species simulated with PIConGPU. The energy binning can be set up using command line parameters. A *virtual detector* can be located in the y direction of the simulation to count only particles that would reach such a detector in an experimental setup. If the detector setup is not specified, all particles of a species are considered in the histogram. 
 
 ### How to set it up?
-There are several command line parameters that can be used to set up this analyzer plugin. A list of all of associated flags for the **electron species** used in PIConGPU can be found below. All parameters apply also for the **ion species**. For setting up the ion histogram `--e_energyHistogram.` has to be replaced by `--i_energyHistogram.`.
+There are several command line parameters that can be used to set up this plugin. Replace the prefix `e` for electrons with any other species you have defined, we keep using `e` in the examples below for simplicity. Currently, the plugin can be set *once for each species*.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
@@ -23,12 +21,12 @@ There are several command line parameters that can be used to set up this analyz
 **Output**
 
 The histograms are stored in ASCII files in the `simOutput` directory. 
-The file for the electron histogram is named `e_energyHistogram.dat` and the file for the ion histogram is named `i_energyHistogram.dat`. 
+The file for the electron histogram is named `e_energyHistogram.dat` and for all other species `<species>_energyHistogram.dat` likewise.
 The first line of these files does not contain histogram data and is commented-out using `#`.
 It describes the energy binning that needed to interpret the following data. 
 It can be seen as the head of the following data table. 
 The first column is an integer value describing the simulation time step. 
-The second column counts the number of real particles below the minumum energy value used for the histogram. 
+The second column counts the number of real particles below the minimum energy value used for the histogram. 
 The following columns give the real electron count of the particles in the specific bin described by the first line/header. 
 The second last column gives the number of real particles that have a higher energy than the maximum energy used for the histogram.
 The last column gives the total number of particles. 
@@ -37,7 +35,25 @@ Each row describes another simulation time step.
 
 **Analysis Tools**
 
-PIConGPU comes with a command line analysis tool for the energy histograms. 
+The easiest way is to load the data in Python:
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+# matrix with data in keV
+#   note: skips columns for iteration step, underflow bin (first 2) and
+#         overflow bin, summation of all bins (last two)
+e_ene = np.loadtxt("simOutput/e_energyHistogram.dat")[:, 2:-2]
+# upper range of each bin in keV
+#    note: only reads first row and selects the 1024 bins (default, see binCount) in columns 2:1026
+e_bins = np.loadtxt("simOutput/e_energyHistogram.dat", comments='', usecols=range(2,1026) )[0,:]
+
+# example: plot the 10th dump (10 * .period)
+plt.plot( e_bins, e_ene[10] )
+plt.show()
+```
+
+Alternatively, PIConGPU comes with a command line analysis tool for the energy histograms. 
 It is based on *gnuplot* and requires that gnuplot is available via command line.
 The tool can be found in `src/tools/bin/` and is called `BinEnergyPlot.sh`.
 It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnuplot/`.
@@ -45,14 +61,6 @@ It accesses the gnuplot script `BinEnergyPlot.gnuplot` in `src/tools/share/gnupl
 
 | Argument | Value |
 | -------- | ----- |
-| 1st | Path and filename to `e_energyHistogram.dat` or `i_energyHistogram.dat` file. |
+| 1st | Path and filename to `e_energyHistogram.dat` file. |
 | 2nd | Simulation time step (needs to exist) |
 | 3rd | Label for particle count used in the graph that this tool produces. |
-
-### Known Issues
-
-Currently, the files `e_energyHistogram.dat` and `i_energyHistogram.dat  are overwritten when restarting the simulation. Therefore, all previously stored histograms are lost.
-
---------------------------
->All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
-
