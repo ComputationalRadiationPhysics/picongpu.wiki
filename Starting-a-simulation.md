@@ -40,6 +40,6 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
   [[images/pic_png_e_0.png]]  [[images/pic_png_e_512.png]]  [[images/pic_png_e_768.png]]
 
-  - Congratulation, you just finished your first PIConGPU simulation. Now go get some coffee, there is more to come!
+  - Congratulations, you just finished your first PIConGPU simulation. Now go get some coffee, there is more to come!
 
 Continue with "[[Configure an example|Configure-an-example]]".
