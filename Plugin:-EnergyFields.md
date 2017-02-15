@@ -22,7 +22,7 @@ The first row is a comment describing the columns:
 #step Joule
 ```
 
-### Example Visualizaition
+### Example Visualization
 ```python
 import numpy as np
 
