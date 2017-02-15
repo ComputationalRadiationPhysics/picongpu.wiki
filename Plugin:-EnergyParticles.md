@@ -17,3 +17,30 @@ The plugin creates files prefixed with the species' name, e.g. `e_energy.dat` fo
 #step Ekin_Joule E_Joule
 ```
 Following the header, each line is the output of one time step. The time step is given as first value. The second value is the kinetic energy of all particles at that time step. And the last value is the total energy (kinetic + rest energy) of all particles at that time step.
+
+### Example Visualization
+```python
+import numpy as np
+
+simDir = "path/to/simOutput/"
+
+# Ekin in Joules (see EnergyParticles)
+e_sum_ene = np.loadtxt(simDir + "e_energy.dat")[:, 0:2]
+p_sum_ene = np.loadtxt(simDir + "p_energy.dat")[:, 0:2]
+C_sum_ene = np.loadtxt(simDir + "C_energy.dat")[:, 0:2]
+N_sum_ene = np.loadtxt(simDir + "N_energy.dat")[:, 0:2]
+# Etotal in Joules
+fields_sum_ene = np.loadtxt(simDir + "fields_energy.dat")[:, 0:2]
+
+plt.figure()
+plt.plot(e_sum_ene[:,0], e_sum_ene[:,1], label="e")
+plt.plot(p_sum_ene[:,0], p_sum_ene[:,1], label="p")
+plt.plot(C_sum_ene[:,0], C_sum_ene[:,1], label="C")
+plt.plot(N_sum_ene[:,0], N_sum_ene[:,1], label="N")
+plt.plot(fields_sum_ene[:,0], fields_sum_ene[:,1], label="fields")
+plt.plot(
+    e_sum_ene[:,0],
+    e_sum_ene[:,1] + p_sum_ene[:,1] + C_sum_ene[:,1] + N_sum_ene[:,1] + fields_sum_ene[:,1],
+    label="sum")
+plt.legend()
+```
