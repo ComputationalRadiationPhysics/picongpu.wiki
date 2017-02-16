@@ -21,6 +21,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]]<sup>1</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
 | [[Radiation|Plugin: Radiation]]<sup>2</sup> | compute emitted electromagnetic spectra |
+| [[ResourceLog|Plugin: ResourceLog]]<sup>2</sup> | monitor used hardware resources & memory |
 | [[SliceFieldPrinter|Plugin: SliceFieldPrinter]] | print out a slice of the electric and/or magnetic and/or current field |
 | [[SumCurrents|Plugin: SumCurrents]] | compute the total current summed over all cells |
 | [[ResourceLog|Plugin: ResourceLog]] | writes resource information to output streams |
