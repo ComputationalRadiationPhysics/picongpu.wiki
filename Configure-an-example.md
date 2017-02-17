@@ -10,7 +10,7 @@ This section shows you how to modify example configurations to fit your own simu
   - Modify any of the existing `.cfg` files in `$PIC_PARAM/lw/submit`, e.g. `0008gpus.cfg` to create a configuration for the desired number of GPUs to use.
 
   - cfg files consist of three sections, *Required Variables*, *Optional Variables* and *Program Parameters*.
-   A detailed description of all used and possible variables for this file can be found in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg). Here, only some important variables are described. These variables are passed as command line parameters to PIConGPU (as described in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/TBG_macros.cfg)).
+   A detailed description of all used and possible variables for this file can be found in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/docs/TBG_macros.cfg). Here, only some important variables are described. These variables are passed as command line parameters to PIConGPU (as described in [TBG_macros.cfg](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/docs/TBG_macros.cfg)).
 
   - `TBG_gpu_x/y/z` set the number of GPUs in each dimension.
   - `TBG_gridSize` sets the dimensions of the simulation grid.

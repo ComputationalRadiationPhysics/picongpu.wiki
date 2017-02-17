@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ***
 
-  This is a quick start guide on how to start a simulation using PIConGPU. For detailed installation and usage instructions, look [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/INSTALL.md).
+  This is a quick start guide on how to start a simulation using PIConGPU. For detailed installation and usage instructions, look [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/docs/INSTALL.md).
 
   - PIConGPU enables detailed configuration of most simulation parameters. For performance reasons, most of these physics parameters must be set at compile time. As a result, you can not create a single PIConGPU binary and use it to start different types of simulations (but for multiple runs of the same simulation type, of course). Instead, you must re-compile if you change physical settings other than e.g. the area of simulation or the number of simulation processes.
 

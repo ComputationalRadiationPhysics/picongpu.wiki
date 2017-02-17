@@ -11,7 +11,7 @@ This section introduces PIConGPUs plugin system and will show you how to setup a
 
   - The first step to use a plugin is making sure that PIConGPU compiles with the plugin enabled. Most plugins that ship with PIConGPU are enabled in the code by default, given that required includes and libraries (if any) are found during compile configuration. Plugin source code can be found under `$PICSRC/src/picongpu/include/plugins/`.
 
-  - For this example, you will need [pngwriter](https://github.com/ax3l/pngwriter). Installation instructions can be found in [INSTALL.md](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/doc/INSTALL.md). When pngwriter is found during compile configuration, the plugin is enabled for compilation automatically in [PluginController.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/src/picongpu/include/plugins/PluginController.hpp).
+  - For this example, you will need [pngwriter](https://github.com/ax3l/pngwriter). Installation instructions can be found in [INSTALL.md](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/docs/INSTALL.md). When pngwriter is found during compile configuration, the plugin is enabled for compilation automatically in [PluginController.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/master/src/picongpu/include/plugins/PluginController.hpp).
 
   - Which plugins are used at runtime can be configured in your simulation's `.cfg` file. Let us assume you installed your LaserWakefield simulation in `$PIC_PARAM/lw/` as described [here](PIConGPU-User-Documentation#wiki-Starting-a-Simulation), the configuration file would be `$PIC_PARAM/lw/submit/0001gpus.cfg`.
 

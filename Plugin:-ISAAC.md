@@ -18,7 +18,7 @@ First of all you need to build and run the isaac server somewhere. Probably the 
 
 The ISAAC Plugin has an `isaac.param`, which specifies which fields and particles are rendered. This can be edited (in your local paramSet), but at runtime also an arbitrary amount of fields (in ISAAC called _sources_) can be deactivated. At default every field and every known species are rendered.
 
-The most important settings for ISAAC are `--isaac.period`, `--isaac.name` and `--isaac.url`. A possibly addition for your submission tbg file could be `--isaac.period 1 --isaac.name !TBG_jobName --isaac.url YOUR_SERVER`, where the tbg variables !TBG_jobName is used as name and YOUR_SERVER needs to be set up by yourself. See more options [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/doc/TBG_macros.cfg). 
+The most important settings for ISAAC are `--isaac.period`, `--isaac.name` and `--isaac.url`. A possibly addition for your submission tbg file could be `--isaac.period 1 --isaac.name !TBG_jobName --isaac.url YOUR_SERVER`, where the tbg variables !TBG_jobName is used as name and YOUR_SERVER needs to be set up by yourself. See more options [here](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/docs/TBG_macros.cfg).
 
 If everything works fine you can connect to your ISAAC server as described [here again](https://github.com/ComputationalRadiationPhysics/isaac/blob/master/INSTALL.md) and wait until your simulation appears in the list of available visualizations.
 
