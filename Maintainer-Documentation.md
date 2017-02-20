@@ -34,7 +34,7 @@ see [semver.org](http://semver.org/)
 **check documentation**
 
    - is [readthedocs](http://picongpu.readthedocs.io) still building successfully?
-   - after release, enable the new version so it can be selected by users
+   - after release, [enable the new version](https://readthedocs.org/projects/picongpu/versions/) so it can be selected by users
 
 **how to collect & write the change log**
 
