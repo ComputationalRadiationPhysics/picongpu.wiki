@@ -31,6 +31,11 @@ see [semver.org](http://semver.org/)
    - are all dependencies in their minimal *and* latest stable release version working?
    - are included/shipped `thirdParty` dependencies up-to-date?
 
+**check documentation**
+
+   - is [readthedocs](http://picongpu.readthedocs.io) still building successfully?
+   - after release, enable the new version so it can be selected by users
+
 **how to collect & write the change log**
 
   - create a release branch from `dev`: `git checkout -b release-<to-be-tag-name>`
