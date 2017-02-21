@@ -18,36 +18,7 @@ If you use our `configure` script wrappers, you do not need to set *all* availab
 - a standard, single-precision, well normalized PIC cycle suitable for relativistic plasmas
 - no external forces (no laser, no initial density profile, no background fields, etc.)
 
-| .param file | short description |
-| ------------ | ----------------- |
-| [[componentsConfig|Param: componentsConfig]] | ... |
-| [[dimension|Param: dimension]] | ... |
-| [[fieldBackground|Param: fieldBackground]] | ... |
-| [[fieldSolver|Param: fieldSolver]] | ... |
-| [[fileOutput|Param: fileOutput]] | ... |
-| [[gasConfig|Param: gasConfig]] | ... |
-| [[gridConfig|Param: gridConfig]] | ... |
-| [[ionizationEnergies|Param: ionizationEnergies]] | ... |
-| [[ionizerConfig|Param: ionizerConfig]] | ... |
-| [[laserConfig|Param: laserConfig]] | ... |
-| [[memory|Param: memory]] | ... |
-| [[particleCalorimeter|Param: particleCalorimeter]] | ... |
-| [[particleConfig|Param: particleConfig]] | ... |
-| [[physicalConstants|Param: physicalConstants]] | ... |
-| [[precision|Param: precision]] | ... |
-| [[pusherConfig|Param: pusherConfig]] | ... |
-| [[radiationConfig|Param: radiationConfig]] | ... |
-| [[radiationObserver|Param: radiationObserver]] | ... |
-| [[seed|Param: seed]] | ... |
-| [[speciesAttributes|Param: speciesAttributes]] | ... |
-| [[speciesConstants|Param: speciesConstants]] | ... |
-| [[speciesDefinition|Param: speciesDefinition]] | ... |
-| [[speciesInitialization|Param: speciesInitialization]] | ... |
-| [[species|Param: species]] | ... |
-| [[starter|Param: starter]] | ... |
-| [[synchrotronPhotons|Param: synchrotronPhotons]] | ... |
-| [[visColorScales|Param: visColorScales]] | ... |
-| [[visualization|Param: visualization]] | ... |
+See [our new online documentation](http://picongpu.readthedocs.io/en/dev/param.html) for a per param file description.
 
 ## A little guide
 
