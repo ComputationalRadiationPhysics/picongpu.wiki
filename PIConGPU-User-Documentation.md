@@ -9,7 +9,7 @@ The material below can be seen as a tutorial on using PIConGPU and should be fol
 
 1. [[Starting a simulation|Starting-a-simulation]]
    1. [[Parameter files (*.param)|Parameter-Files]]
-2. [[Examples | Examples]]
+2. [[Examples | http://picongpu.readthedocs.io/en/dev/example_cases.html]]
 3. [[Configure an example|Configure-an-example]]
 4. [[Particle Attributes|Particle-attributes]]
 5. Plugins: [[Introduction|Plugins]] and full [[Plugin List|PIConGPU-Plugins]]
