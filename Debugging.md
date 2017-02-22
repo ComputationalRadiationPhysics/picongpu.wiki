@@ -4,7 +4,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 # Add Additional Log Information
 
-You can add additional information to your output by adding `-DPIC_VERBOSE_LVL=<N>` and `-DPMACC_VERBOSE_LVL=<M>` to your `cmake` options during compile time (or use `ccmake .` after `$PICSRC/configure [...]`).
+You can add additional information to your output by adding `-DPIC_VERBOSE=<N>` and `-DPMACC_VERBOSE=<M>` to your `cmake` options during compile time (or use `ccmake .` after `$PICSRC/configure [...]`).
 
 To activate multiple levels, simply **add them**.
 
