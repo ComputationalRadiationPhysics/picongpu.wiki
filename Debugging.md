@@ -12,7 +12,7 @@ To activate multiple levels, simply **add them**.
 
 ```bash
 # PHYSICS (1) + CRITICAL(4) + SIMULATION_STATE(16)
-$PICSRC/configure -c "-DPIC_VERBOSE_LVL=21" ../paramSets/lwfa
+$PICSRC/configure -c "-DPIC_VERBOSE=21" ../paramSets/lwfa
 ```
 
 ## PIConGPU Log Levels
