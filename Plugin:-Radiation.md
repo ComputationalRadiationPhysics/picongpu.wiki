@@ -113,36 +113,27 @@ namespace radFormFactor_selected = radFormFactor_CIC_3D; /* choosing the 3D CIC-
 **Reducing the particle sample**
 
 In order to save computation time, only a random subset of all macro particles can be used to compute the emitted radiation.
-The fraction of particles that contribute to the radiation can be specified by setting the precompiler variable `RAD_MARK_PARTICLE`. Only every `RAD_MARK_PARTICLE`'s particle is contributing to the spectra.
+In order to do that, the radiating particle species needs the attribute `radiationMask` (which is initialized as `false`) which further needs to be manipulated, to set to true for specific (random) particles.  
 
-```c++
-//marked every N particle for calculate radiation
-//mark no particle at beginning
-#define RAD_MARK_PARTICLE 20
-/* every 20th macroparticle has the radiation flag 
-   set and contributes to the radiation */
-```
-> The reduction of the total intensity is not considered in the output. The intensity will be (in the incoherent case) by 1/`RAD_MARK_PARTICLE` smaller than in the case of selecting all particles.
 
-> The radiation flag is only added to particles, if `RAD_MARK_PARTICLE` ≠ 1. Adding the radiation flag costs memory.
+> The reduction of the total intensity is not considered in the output. The intensity will be (in the incoherent case) by the fraction of marked marticles smaller than in the case of selecting all particles.
+
+> The radiation mask is only added to particles, if not all particles should be considered for radiation calculation. Adding the radiation flag costs memory.
 
 > In future updates, the radiation will only be computed using an extra particle species. Therefore, this setup will be subject to further changes.
 
 
 **Gamma filter**
 
-Additionally, a simple filter to only consider particles above a specified energy threshold can be selected by setting `RAD_ACTIVATE_GAMMA_FILTER` to `1`.
-
+In order to consider the radiation only of particles with a gamma higher than a specific threshold, the radiating particle species needs the attribute `radiationMask` (which is initialized as `false`).
+Using a filter functor as:
 ```c++
-//disable or enable gamma filter
-//disable (0) / enable (1)
-#define RAD_ACTIVATE_GAMMA_FILTER 0
-```
-A minimum relativistic gamma factor can be specified by setting `RadiationGamma`.
-
-```c++
-const float RadiationGamma = 5.; /* only consider particles with gamma ≥ 5*/
-```
+using RadiationParticleFilter = picongpu::particles::manipulators::FreeImpl<
+        GammaFilterFunctor
+    >;
+````
+(see Bunch or Kelvin Helmholtz example for details)
+sets the flag to true is a particle fulfills the gamma condition.  
 
 > More sophisticated filters might come in the near future. Therefore, this part of the code might be subject to changes.
 
