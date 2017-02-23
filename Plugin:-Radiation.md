@@ -24,7 +24,7 @@ Not considered are emissions from ionization, Compton scattering or any bremsstr
 
 
 ### How to set it up?
-In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured.
+In order to setup the radiation analyzer plugin, both the [radiationConfig.param](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/radiationConfig.param) and the [observer.hpp](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/src/picongpu/include/simulation_defines/param/observer.hpp) have to be configured **and** the radiating particles need to have the attribute `momentumPrev1` which can be added in `speciesDefinition.param`.
 In *radiationConfig.param*, the number of frequencies `N_omega` and observation directions `N_theta` is defined.
 
 **Frequency range**
