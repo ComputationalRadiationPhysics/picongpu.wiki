@@ -23,7 +23,7 @@ Please make sure all according places are update before accepting PRs!
 
   - [ ] PIConGPU: `src/picongpu/include/version.hpp`
   - [ ] sphinx (rtd) docs: `./docs/source/conf.py`
-  - [ ] (all `CMakeLists.txt`: `project(... VERSION X.Y.Z LANGUAGES CXX)`)
+  - [ ] future: (all `CMakeLists.txt`: `project(... VERSION X.Y.Z LANGUAGES CXX)`)
 
 see [semver.org](http://semver.org/)
 
