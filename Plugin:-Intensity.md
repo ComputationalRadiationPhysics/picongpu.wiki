@@ -37,5 +37,7 @@ Additionally, this plugin does not work with non-regular domains, see [here](htt
 This will be fixed in a future version. 
 > There might be an error in the units of the integrated output.
 
+For a full list, see [#327](https://github.com/ComputationalRadiationPhysics/picongpu/issues/327).
+
 --------------------------
 >All wiki entries describe the `dev` branch. Features may be different in the current `master` branch. 
