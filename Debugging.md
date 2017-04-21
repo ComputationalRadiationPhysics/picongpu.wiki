@@ -4,7 +4,7 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 # Build Type
 
-Change your build type from `Release` to `Debug`: `cmake -DCMAKE_BUILD_TYPE=Debug`.
+Change your build type from `Release` to `Debug`: `cmake -DCMAKE_BUILD_TYPE=Debug  [...]`
 
 # Add Additional Log Information
 
