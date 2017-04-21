@@ -2,6 +2,10 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 ***
 
+# Build Type
+
+Change your build type from `Release` to `Debug`: `cmake -DCMAKE_BUILD_TYPE=Debug`.
+
 # Add Additional Log Information
 
 You can add additional information to your output by adding `-DPIC_VERBOSE=<N>` and `-DPMACC_VERBOSE=<M>` to your `cmake` options during compile time (or use `ccmake .` after `$PICSRC/configure [...]`).
