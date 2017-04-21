@@ -4,11 +4,11 @@ You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]
 
 # Build Type
 
-Change your build type from `Release` to `Debug`: `cmake -DCMAKE_BUILD_TYPE=Debug  [...]`
+Change your build type from `Release` to `Debug`: `pic-configure -c "-DCMAKE_BUILD_TYPE=Debug" [...]`
 
 # Add Additional Log Information
 
-You can add additional information to your output by adding `-DPIC_VERBOSE=<N>` and `-DPMACC_VERBOSE=<M>` to your `cmake` options during compile time (or use `ccmake .` after `$PICSRC/configure [...]`).
+You can add additional information to your output by adding `-DPIC_VERBOSE=<N>` and `-DPMACC_VERBOSE=<M>` to your `cmake` options during compile time (or use `ccmake .` after `pic-configure [...]`).
 
 To activate multiple levels, simply **add them**.
 
@@ -16,7 +16,7 @@ To activate multiple levels, simply **add them**.
 
 ```bash
 # PHYSICS (1) + CRITICAL(4) + SIMULATION_STATE(16)
-$PICSRC/configure -c "-DPIC_VERBOSE=21" ../paramSets/lwfa
+pic-configure -c "-DCMAKE_BUILD_TYPE=Debug;-DPIC_VERBOSE=21" ../paramSets/lwfa
 ```
 
 ## PIConGPU Log Levels
