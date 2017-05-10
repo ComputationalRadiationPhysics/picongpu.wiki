@@ -18,7 +18,7 @@ If you use our `configure` script wrappers, you do not need to set *all* availab
 - a standard, single-precision, well normalized PIC cycle suitable for relativistic plasmas
 - no external forces (no laser, no initial density profile, no background fields, etc.)
 
-See [our new online documentation](http://picongpu.readthedocs.io/en/dev/param.html) for a per param file description.
+See [our new online documentation](http://picongpu.readthedocs.io/en/dev/usage/param.html) for a per param file description.
 
 ## A little guide
 
