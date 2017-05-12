@@ -12,40 +12,40 @@ digraph PIConGPUparamFiles {
 
     dimension;
     seed;
-    gridConfig -> cfgFile;
+    grid -> cfgFile;
     memory -> cfgFile;
 
     cfgFile [style=dashed];
 
-    componentsConfig -> starter;
-    componentsConfig -> laserConfig;
-    componentsConfig -> fieldSolver;
+    components -> starter;
+    components -> laser;
+    components -> fieldSolver;
 
     precision -> speciesAttributes;
     precision -> fieldBackground;
     precision -> fieldSolver;
 
-    fieldBackground -> pusherConfig;
+    fieldBackground -> pusher;
     fieldBackground -> plugins;
 
-    pusherConfig -> species;
+    pusher -> species;
     speciesAttributes -> species;
 
     species -> speciesDefinition;
-    ionizerConfig -> speciesDefinition;
+    ionizer -> speciesDefinition;
     ionizationEnergies -> speciesDefinition;
     synchrotronPhotons -> speciesDefinition;
     physicalConstants -> speciesConstants;
     speciesConstants -> speciesDefinition;
 
-    particleConfig -> speciesInitialization;
-    gasConfig -> speciesInitialization;
+    particle -> speciesInitialization;
+    density -> speciesInitialization;
     speciesDefinition -> speciesInitialization;
 
     plugins [style=dashed];
     plugins -> fileOutput;
     plugins -> particleCalorimeter;
-    plugins -> radiationConfig;
+    plugins -> radiation;
     plugins -> radiationObserver;
     plugins -> visualization;
     visualization -> visColorScales;
