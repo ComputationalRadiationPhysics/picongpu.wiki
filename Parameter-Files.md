@@ -6,7 +6,8 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ## A little guide
 
-When editing specific parameter files, you can follow along the arrows below which represent roughly the dependencies (or hierarchy) of the individual files.
+When editing specific parameter files, you notice they hierarchically depend on each other.
+You can follow the guide in our manual or  along the arrows below which represent roughly those dependencies of the individual files.
 
 [[images/paramFiles.png]]
 
