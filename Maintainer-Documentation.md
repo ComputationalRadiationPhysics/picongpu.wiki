@@ -21,12 +21,14 @@ Please make sure all according places are update before accepting PRs!
 
 **update version names/numbers**
 
-Use the `src/tools/bin/newVersion.sh` script for this!
+Use the `src/tools/bin/newVersion.sh` script for updating all versions!
 
   - [ ] PIConGPU: `src/picongpu/include/version.hpp`
   - [ ] sphinx (rtd) docs: `./docs/source/conf.py`
   - [ ] future: `Version:` in `picongpu.pc`
   - [ ] future: (all `CMakeLists.txt`: `project(... VERSION X.Y.Z LANGUAGES CXX)`)
+
+When the next release branch for `master` is opened from `dev`, updated the `dev` branch to the next (expected) release number.
 
 see [semver.org](http://semver.org/)
 
