@@ -21,8 +21,11 @@ Please make sure all according places are update before accepting PRs!
 
 **update version names/numbers**
 
+Use the `src/tools/bin/newVersion.sh` script for this!
+
   - [ ] PIConGPU: `src/picongpu/include/version.hpp`
   - [ ] sphinx (rtd) docs: `./docs/source/conf.py`
+  - [ ] future: `Version:` in `picongpu.pc`
   - [ ] future: (all `CMakeLists.txt`: `project(... VERSION X.Y.Z LANGUAGES CXX)`)
 
 see [semver.org](http://semver.org/)
