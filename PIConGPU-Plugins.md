@@ -16,6 +16,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 | [[Intensity|Plugin: Intensity]]<sup>1?</sup> | maximum and integrated electric field along the y-direction |
 | [[LiveViewModule|Plugin: LiveViewModule]] | png based 2D live output |
 | [[ParticleCalorimeter|Plugin: ParticleCalorimeter]]<sup>3</sup> | spatially resolved, particle energy detector in infinite distance |
+| [[ParticleMerger|Plugin: ParticleMerger]] | macro particle merging |
 | [[Phase Space|Plugin: Phase Space]]<sup>2</sup> | Calculate 2D Phase Space |
 | [[PngModule|Plugin: PngModule]] | pictures of 2D slices |
 | [[PositionsParticles|Plugin: PositionsParticles]]<sup>1</sup> | save trajectory, momentum, ... of a single particle (can be removed once python API is stable -> use HDF5 output) |
