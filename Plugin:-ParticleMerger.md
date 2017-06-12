@@ -10,7 +10,7 @@ The particle merger implements a macro particle merging algorithm based on:
 
 ### How to set it up?
 
-The particle calorimeter plugin is configured by command line options. Additionally, in [particleMerging.param]() there is currently one compile-time paramter.
+The particle calorimeter plugin is configured by command line options. Additionally, in [particleMerging.param]() there is currently one compile-time parameter.
 
 #### Command line options
 
