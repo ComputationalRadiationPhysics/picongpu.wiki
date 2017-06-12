@@ -1,0 +1,26 @@
+You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Documentation]] > [[PIConGPU Plugins|PIConGPU Plugins]] > ParticleMerger
+
+
+### What does this plugin?
+
+The particle merger implements a macro particle merging algorithm based on:
+ >    Luu, P. T., Tueckmantel, T., & Pukhov, A. (2016).
+ Voronoi particle merging algorithm for PIC codes.
+ Computer Physics Communications, 202, 165-174.
+
+### How to set it up?
+
+The particle calorimeter plugin is configured by command line options. Additionally, in [particleMerging.param]() there is currently one compile-time paramter.
+
+#### Command line options
+
+All options are denoted for the electron particle species here.
+
+| PIConGPU command line option | description |
+| ---------------------------- | ----------- |
+| `--e_merger.period` | The ouput periodicity of the plugin. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
+| `--e_merger.minParticlesToMerge` | minimal number of macroparticles needed to merge the macroparticle collection into a single macroparticle.|
+| `--e_merger.posSpreadThreshold` | Below this threshold of spread in position macroparticles can be merged [unit: cell edge length]. |
+| `--e_merger.absMomSpreadThreshold` | Below this absolute threshold of spread in momentum macroparticles can be merged [unit: m_el * c]. Disabled for -1 (default). |
+| `--e_merger.relMomSpreadThreshold` | Below this relative (to mean momentum) threshold of spread in momentum macroparticles can be merged [unit: none]. Disabled for -1 (default). |
+| `--e_merger.minMeanEnergy` | minimal mean kinetic energy needed to merge the macroparticle collection into a single macroparticle [unit: keV]. |
