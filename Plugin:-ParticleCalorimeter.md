@@ -13,7 +13,7 @@ The particle calorimeter plugin is configured by command line options. Additiona
 
 #### Command line options
 
-All options are denoted for the particle species here.
+All options are denoted for the photon particle species here.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
