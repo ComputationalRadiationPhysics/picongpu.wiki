@@ -27,6 +27,6 @@ All options are denoted for the electron particle species here.
 
 #### Compile-time options in particleMerging.param
 
-| option | description |
-| ------ | ----------- |
+| compile-time option | description |
+| ------------------- | ----------- |
 | `MAX_VORONOI_CELLS` | maximum number of active Voronoi cells per supercell. If the number of active Voronoi cells reaches this limit merging events are dropped. |
