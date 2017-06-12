@@ -14,16 +14,18 @@ The particle calorimeter plugin is configured by command line options. Additiona
 
 #### Command line options
 
-All options are denoted for the electron particle species here.
-
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--e_merger.period` | The ouput periodicity of the plugin. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
-| `--e_merger.minParticlesToMerge` | minimal number of macroparticles needed to merge the macroparticle collection into a single macroparticle.|
-| `--e_merger.posSpreadThreshold` | Below this threshold of spread in position macroparticles can be merged [unit: cell edge length]. |
-| `--e_merger.absMomSpreadThreshold` | Below this absolute threshold of spread in momentum macroparticles can be merged [unit: m_el * c]. Disabled for -1 (default). |
-| `--e_merger.relMomSpreadThreshold` | Below this relative (to mean momentum) threshold of spread in momentum macroparticles can be merged [unit: none]. Disabled for -1 (default). |
-| `--e_merger.minMeanEnergy` | minimal mean kinetic energy needed to merge the macroparticle collection into a single macroparticle [unit: keV]. |
+| `--<species>_merger.period` | The ouput periodicity of the plugin. A value of `100` would mean an output at simulation time step *0, 100, 200, ...*. |
+| `--<species>_merger.minParticlesToMerge` | minimal number of macroparticles needed to merge the macroparticle collection into a single macroparticle.|
+| `--<species>_merger.posSpreadThreshold` | Below this threshold of spread in position macroparticles can be merged [unit: cell edge length]. |
+| `--<species>_merger.absMomSpreadThreshold` | Below this absolute threshold of spread in momentum macroparticles can be merged [unit: m_el * c]. Disabled for -1 (default). |
+| `--<species>_merger.relMomSpreadThreshold` | Below this relative (to mean momentum) threshold of spread in momentum macroparticles can be merged [unit: none]. Disabled for -1 (default). |
+| `--<species>_merger.minMeanEnergy` | minimal mean kinetic energy needed to merge the macroparticle collection into a single macroparticle [unit: keV]. |
+
+Notes:
+ - `absMomSpreadThreshold` and `relMomSpreadThreshold` are mutually exclusive
+ - `absMomSpreadThreshold` is always given in [electron mass * speed of light]!
 
 #### Compile-time options in particleMerging.param
 
