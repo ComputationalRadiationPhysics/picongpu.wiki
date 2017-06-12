@@ -24,3 +24,7 @@ All options are denoted for the electron particle species here.
 | `--e_merger.absMomSpreadThreshold` | Below this absolute threshold of spread in momentum macroparticles can be merged [unit: m_el * c]. Disabled for -1 (default). |
 | `--e_merger.relMomSpreadThreshold` | Below this relative (to mean momentum) threshold of spread in momentum macroparticles can be merged [unit: none]. Disabled for -1 (default). |
 | `--e_merger.minMeanEnergy` | minimal mean kinetic energy needed to merge the macroparticle collection into a single macroparticle [unit: keV]. |
+
+#### Compile-time options in particleMerging.param
+
+| `MAX_VORONOI_CELLS` | maximum number of active Voronoi cells per supercell. If the number of active Voronoi cells reaches this limit merging events are dropped. |
