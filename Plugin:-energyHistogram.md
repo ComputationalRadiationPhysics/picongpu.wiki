@@ -47,6 +47,8 @@ e_ene = np.loadtxt("simOutput/e_energyHistogram.dat")[:, 2:-2]
 # upper range of each bin in keV
 #    note: only reads first row and selects the 1024 bins (default, see binCount) in columns 2:1026
 e_bins = np.loadtxt("simOutput/e_energyHistogram.dat", comments='', usecols=range(2,1026) )[0,:]
+# time steps on which histogram was written
+e_steps = np.loadtxt("simOutput/e_energyHistogram.dat", usecols=range(0,1))
 
 # example: plot the 10th dump (10 * .period)
 plt.plot( e_bins, e_ene[10] )
