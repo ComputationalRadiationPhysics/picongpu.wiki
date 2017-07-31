@@ -1,6 +1,6 @@
 You are here: [[Home|Home]] > [[Developer Documentation|Developer-Documentation]] > Coding Guide Lines
 
-The coding guide lines are outsourced to the repository [contributing](https://github.com/ComputationalRadiationPhysics/contributing)
+The coding guide lines are outsourced to the repository [ComputationalRadiationPhysics/contributing](https://github.com/ComputationalRadiationPhysics/contributing).
 
 # General C++ Style Guide
 [C++ coding style](https://github.com/ComputationalRadiationPhysics/contributing/blob/master/codingGuideLines/cpp.md)
