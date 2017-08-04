@@ -2,6 +2,10 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU-User-Docume
 
 ***
 
+**PLEASE DO NOT EDIT THESE PAGES ANYMORE!!**
+
+THE NEW PLUGINS WILL SOON BE HERE: http://picongpu.readthedocs.io/en/latest/usage/plugins.html
+
 | Plugin name | short description |
 | ------------ | ----------------- |
 | [[ADIOS|Plugin: ADIOS]]<sup>2</sup> | stores simulation data as ADIOS files |
