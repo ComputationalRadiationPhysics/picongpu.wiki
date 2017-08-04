@@ -12,7 +12,7 @@ The material below can be seen as a tutorial on using PIConGPU and should be fol
 2. [[Examples | http://picongpu.readthedocs.io/en/latest/usage/examples.html]]
 3. [[Configure an example|Configure-an-example]]
 4. [[Particle Attributes|Particle-attributes]]
-5. Plugins: [[Introduction|Plugins]] and full [[Plugin List|PIConGPU-Plugins]]
+5. Plugins: [[Introduction|Plugins]] and full [[Plugin List|http://picongpu.readthedocs.io/en/latest/usage/plugins.html]]
 6. [[Post-Processing and Visualization|Post-Processing-and-visualization]]
 7. [[Restarting a simulation|Restarting-a-simulation]]
 
