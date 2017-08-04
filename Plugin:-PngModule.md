@@ -16,29 +16,29 @@ It is a very rudimentary and useful tool to get a first impression on what happe
 **Command line arguments**
 
 For **electrons** the following table describes the command line arguments used for the visualization. 
-For ions the `--png_e.`has to be replaced with `--png_i.`. 
+For ions the `--e_png.`has to be replaced with `--i_png.`. 
 Next to the command line arguments, the two param files ` visualization.param` and `visColorScales.param` are used to specify the desired output.
 
 | PIConGPU command line option | description |
 | ---------------------------- | ----------- |
-| `--png_e.period` | This flag requires an integer value that specifies at what periodicity the png pictures should be created. E.g. setting `--png_e.period 100` generates images for the *0th, 100th, 200th, ...* time step. There is no default. If flags are not set, no pngs are created. |
-| `--png_e.axis` | Set 2D slice through 3D volume that will be drawn. Combine two of the three dimensions `x`, `y`and `z`, the define a slice. E.g. setting `--png_e.axis yz` draws both the y and z dimension and performes a slice in x-direction. |
-| `--png_e.slicePoint` | Specifies at what ratio of the total depth of the remaining dimension, the slice should be performed. The value given should lie between `0.0`and `1.0`.  |
-| `--png_e.folder` | Name of the folder, where all pngs for the above setup should be stored. |
+| `--e_png.period` | This flag requires an integer value that specifies at what periodicity the png pictures should be created. E.g. setting `--e_png.period 100` generates images for the *0th, 100th, 200th, ...* time step. There is no default. If flags are not set, no pngs are created. |
+| `--e_png.axis` | Set 2D slice through 3D volume that will be drawn. Combine two of the three dimensions `x`, `y`and `z`, the define a slice. E.g. setting `--e_png.axis yz` draws both the y and z dimension and performes a slice in x-direction. |
+| `--e_png.slicePoint` | Specifies at what ratio of the total depth of the remaining dimension, the slice should be performed. The value given should lie between `0.0`and `1.0`.  |
+| `--e_png.folder` | Name of the folder, where all pngs for the above setup should be stored. |
 
 These flags use `boost::program_options`'s `multitoken()`. Therefore, **several setups** can be specified e.g. to draw different slices. 
 The order of the flags is important in this case.
 E.g. in the following example, two different slices are visualized and stored in different directories:
 ```bash
 picongpu [more args]
---png_e.period 100  # first 
---png_e.axis xy
---png_e.slicePoint 0.5
---png_e.folder pngElectronsXY
---png_e.period 100   # second
---png_e.axis xz
---png_e.slicePoint 0.5
---png_e.folder pngElectronsXZ
+--e_png.period 100  # first 
+--e_png.axis xy
+--e_png.slicePoint 0.5
+--e_png.folder pngElectronsXY
+--e_png.period 100   # second
+--e_png.axis xz
+--e_png.slicePoint 0.5
+--e_png.folder pngElectronsXZ
 ```
 
 
@@ -93,10 +93,10 @@ In the above example, all channels are set to **auto scale**.
 You can also add opacity to the particle density and the three field values:
 ```c++
 // multiply highest undisturbed particle density with factor
-const float_X preParticleDens_opacity = 0.25;
-const float_X preChannel1_opacity = 1.0;
-const float_X preChannel2_opacity = 1.0;
-const float_X preChannel3_opacity = 1.0;
+float_X const preParticleDens_opacity = 0.25;
+float_X const preChannel1_opacity = 1.0;
+float_X const preChannel2_opacity = 1.0;
+float_X const preChannel3_opacity = 1.0;
 ```
 
 and add different coloring:
@@ -118,21 +118,21 @@ The data structures used are those available in PIConGPU.
 
 ```c++
 /* png preview and liveview settings for each channel */
-DINLINE float_X preChannel1(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+DINLINE float_X preChannel1( float3_X const & field_B, float3_X const & field_E, float3_X const & field_J )
 {
     /* Channel1 
      * computes the absolute value squared of the electric current */
     return math::abs2(field_J);
 }
 
-DINLINE float_X preChannel2(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+DINLINE float_X preChannel2( float3_X const & field_B, float3_X const & field_E, float3_X const & field_J )
 {
     /* Channel2 
      * computes the square of the x-component of the electric field */
     return field_E.x() * field_E.x();
 }
 
-DINLINE float_X preChannel3(const float3_X& field_B, const float3_X& field_E, const float3_X& field_J)
+DINLINE float_X preChannel3( float3_X const & field_B, float3_X const & field_E, float3_X const & field_J )
 {
     /* Channel3
      * computes the negative values of the y-component of the electric field
@@ -187,7 +187,7 @@ For most cases, using the predefined colors should be enough.
 
 
 ### Output
-The output of this plugin are pngs stored in the directories specified by `--png_e.folder` or `--png_i.folder`.
+The output of this plugin are pngs stored in the directories specified by `--e_png.folder` or `--i_png.folder`.
 There can be as many of these folders as the user wants.
 The pngs follow a naming convention:
 ```c++
@@ -195,7 +195,7 @@ PngImageElectrons_yx_0.5_002000.png
 ``` 
 First, either `PngImageElectrons` or `PngImageIons` specify the particle type. 
 Following the underscore, the drawn dimensions are given.
-Then the slice ratio, specified by `--png_e.slicePoint`or `--png_i.slicePoint`, is stated in the file name.
+Then the slice ratio, specified by `--e_png.slicePoint`or `--i_png.slicePoint`, is stated in the file name.
 The last part of the file name is a 6 digit number, specifying the simulation time step, at which the picture was created. 
 This naming convention allows to put all pngs in one directory and still be able to identify them correctly. 
 
