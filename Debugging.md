@@ -16,7 +16,7 @@ To activate multiple levels, simply **add them**.
 
 ```bash
 # PHYSICS (1) + CRITICAL(4) + SIMULATION_STATE(16)
-pic-configure -c "-DCMAKE_BUILD_TYPE=Debug;-DPIC_VERBOSE=21" ../paramSets/lwfa
+pic-configure -c "-DCMAKE_BUILD_TYPE=Debug -DPIC_VERBOSE=21" ../paramSets/lwfa
 ```
 
 ## PIConGPU Log Levels
