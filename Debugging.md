@@ -75,6 +75,7 @@ Consider activating at least the following [cmake flags](https://github.com/Comp
 
 - `-DCUDA_SHOW_CODELINES=ON`:source code lines known in `cuda-gdb` and source code lines in ptx code (if kept via `-DCUDA_KEEP_FILES=ON`
 - `-DPMACC_BLOCKING_KERNEL=ON`: no parallel kernels any more -> `cudaGetLastError()` is now at the exact right kernel that crashes
+- `-DCUPLA_STREAM_ASYNC_ENABLE=OFF`: disable asynchronous streams (requires PIConGPU 0.4.0+)
 - `-DCUDA_NVCC_FLAGS_DEBUG="-g;-G"`: adds full in-device symbols, very long compile time, heavy RT overhead
 
 On more information on the flags or how to use `ccmake`, see our [documentation on available cmake flags](Configuration-flags).
