@@ -4,9 +4,9 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ### Available Particle Attributes and Flags
 The identifiers of all particle attributes and flags can be found in   
-`$PICSRC/src/picongpu/include/simulation_defines/param/speciesAttributes.param`.   
+`include/picongpu/simulation_defines/param/` -> `speciesAttributes.param`.   
 They are used to define the species in   
-`/simulation_defines/param/speciesDefinition.param` by default or overwritten in one of the various [examples](https://github.com/ComputationalRadiationPhysics/picongpu/wiki/Examples).
+`speciesDefinition.param` by default or overwritten in one of the various [examples](https://picongpu.readthedocs.io/en/latest/usage/examples.html).
 
 | Attribute name | Description |
 | ------------ | ----------------- |
@@ -19,7 +19,7 @@ They are used to define the species in
 
 See [[Create a new attribute|Create a new attribute]] for a short guide on implementing your own particle attributes.
 ***
-Particle flags are **constant attributes** that cannot be changed during the simulation runtime. They are pinned inseparably to the species. Some of their values are set in `/simulation_defines/param/species.param`
+Particle flags are **constant attributes** that cannot be changed during the simulation runtime. They are pinned inseparably to the species. Some of their values are set in `species.param`
 
 | Flag name | Description |
 | ------------ | ----------------- |
@@ -33,9 +33,9 @@ Particle flags are **constant attributes** that cannot be changed during the sim
 | `current` | current solver model |
 
 There are two other values that can be accessed by `particle[<identifier>_]`. The first can be identified by `multiMask` which encodes numerically if the thread "is" a particle or not and if so: if it leaves the supercell in a specific direction. The second is `localCellIdx` which describes the position of a particle inside a supercell by a linear index.  
-See the definition and usage in `$PICSRC/src/libPMacc/include/particles/Identifier.hpp`
+See the definition and usage in `$PICSRC/include/libPMacc/particles/Identifier.hpp`
 
-Continue with "[[Plugins|Plugins]]".
+Continue with [Plugins](http://picongpu.readthedocs.io/en/latest/usage/plugins.html).
 
 ***
 From [#142](https://github.com/ComputationalRadiationPhysics/picongpu/issues/142)
