@@ -6,5 +6,4 @@
 |:------------------:|:-----------------------:|:------------------------:|
 | [[images/field_lines.png]] | [[images/gears.png]] | [[images/wizard.png]]  |
 | [[PIConGPU\|PIConGPU-User-Documentation]] ([[FAQ\|PIConGPU-FAQ]]) / [Plugins](http://picongpu.readthedocs.io/en/latest/usage/plugins.html) | [[Developer Documentation\|Developer-Documentation]] | [[Maintainer Documentation\|Maintainer-Documentation]] |
-| [[libPMacc\|libPMacc-User-Documentation]] | [[Coding Guide Lines\|Coding-Guide-Lines]] | 
-| [Full Manual](https://picongpu.readthedocs.io/) |
+| [Full Manual](https://picongpu.readthedocs.io/) | [[Coding Guide Lines\|Coding-Guide-Lines]] |
