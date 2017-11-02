@@ -24,7 +24,7 @@ sudo apt-get install ssh-askpass
 
 Download the PIConGPU ParaView Server file
 ```
-https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/src/tools/share/paraview.pvsc
+https://raw.githubusercontent.com/ComputationalRadiationPhysics/picongpu/dev/share/picongpu/paraview.pvsc
 ```
 
 Start the downloaded (and unzipped) `paraview` binary in `bin/`, go to
