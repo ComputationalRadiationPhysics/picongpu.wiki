@@ -62,10 +62,10 @@ see [semver.org](http://semver.org/)
   - [ ] add Zenodo DOI badge to release description (disable its webhook for that step to avoid dbl release)
   - [ ] sync back the change log and version changes to `dev` with a new pull request from `master`
 
-**port the pre-release wiki changes**
+**Update the default docs version**
 
-Port the wiki changes from the [[Pre-Release-Content]] pages in the wiki.
-Remember to fix the title, i.e. remove any `PR:` prefix.
+- [ ] build the new tag in RTDs: https://readthedocs.org/projects/picongpu/versions/
+- [ ] change the default for `/` in the docs to it: https://readthedocs.org/dashboard/picongpu/versions/
 
 **back porting bug fixes**
 
