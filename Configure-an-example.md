@@ -5,7 +5,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 This section shows you how to modify example configurations to fit your own simulation needs, i.e. to set the physical parameters to want to investigate in a run. In general, PIConGPU has two types of configuration files, *compile-time configuration* and *run-time configuration*. As the names imply, you need to re-compile your simulation once you change any compile-time configuration while run-time configuration changes only require to re-submit it to the batch system.
 
   *Run-time configuration*
-  - Once you copied a parameter set from an example or one of your previous parameter sets using e.g. `$PICSRC/createParameterSet $PICSRC/examples/LaserWakefield/ $PIC_PARAM/lw`, run-time configuration files can be found in `$PIC_PARAM/lw/submit`.
+  - Once you copied a parameter set from an example or one of your previous parameter sets using e.g. `$PICSRC/createParameterSet $PICSRC/share/picongpu/examples/LaserWakefield/ $PIC_PARAM/lw`, run-time configuration files can be found in `$PIC_PARAM/lw/submit`.
 
   - Modify any of the existing `.cfg` files in `$PIC_PARAM/lw/submit`, e.g. `0008gpus.cfg` to create a configuration for the desired number of GPUs to use.
 
