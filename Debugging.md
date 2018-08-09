@@ -95,6 +95,8 @@ Use the [OpenMPI supressions list](https://www.open-mpi.org/faq/?category=debugg
 mpiexec <mpi flags> valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valgrind.supp picongpu ...
 ```
 
+See also: [Valgrind Manual, section 4.9 - Debugging MPI Parallel Programs with Valgrind](http://valgrind.org/docs/manual/mc-manual.html#mc-manual.mpiwrap)
+
 ## MPI + GDB
 
 *Multi-Node Host-Side*
