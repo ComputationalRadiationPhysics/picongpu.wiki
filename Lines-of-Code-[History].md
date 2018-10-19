@@ -2,13 +2,13 @@
 
 Commands:
 ```Bash
-cd src
-export PATH=$PATH:tools/bin
+cd include
+export PATH=$PATH:../src/tools/bin
 
 # remove license header PIConGPU (only in C++ files)
 for i in `echo "*.def *.h *.cpp *.cu *.hpp *.tpp *.kernel *.loader *.param *.unitless"` ; do findAndDo picongpu "$i" deleteHeadComment ; done
 # remove license header libPMacc (only in C++ files)
-for i in `echo "*.def *.h *.cpp *.cu *.hpp *.tpp *.kernel *.loader *.param *.unitless"` ; do findAndDo libPMacc/ "$i" deleteHeadComment ; done
+for i in `echo "*.def *.h *.cpp *.cu *.hpp *.tpp *.kernel *.loader *.param *.unitless"` ; do findAndDo pmacc/ "$i" deleteHeadComment ; done
 
 # count source code line for PIConGPU and libPMacc
 cloc --skip-uniqueness  --force-lang="C/C++ Header",kernel --force-lang="C/C++ Header",tpp --force-lang="C/C++ Header",unitless --force-lang="C/C++ Header",param --force-lang="C/C++ Header",loader --force-lang="C/C++ Header",def --force-lang=CUDA,cu --force-lang="Bourne Shell",cfg --force-lang="Bourne Shell",tpl --exclude-dir=build,dist,target,tmp,x86_64-unknown-linux-gnu libPMacc picongpu
