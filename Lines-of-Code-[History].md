@@ -11,7 +11,7 @@ for i in `echo "*.def *.h *.cpp *.cu *.hpp *.tpp *.kernel *.loader *.param *.uni
 for i in `echo "*.def *.h *.cpp *.cu *.hpp *.tpp *.kernel *.loader *.param *.unitless"` ; do findAndDo pmacc/ "$i" deleteHeadComment ; done
 
 # count source code line for PIConGPU and libPMacc
-cloc --skip-uniqueness  --force-lang="C/C++ Header",kernel --force-lang="C/C++ Header",tpp --force-lang="C/C++ Header",unitless --force-lang="C/C++ Header",param --force-lang="C/C++ Header",loader --force-lang="C/C++ Header",def --force-lang=CUDA,cu --force-lang="Bourne Shell",cfg --force-lang="Bourne Shell",tpl --exclude-dir=build,dist,target,tmp,x86_64-unknown-linux-gnu libPMacc picongpu
+cloc --skip-uniqueness  --force-lang="C/C++ Header",kernel --force-lang="C/C++ Header",tpp --force-lang="C/C++ Header",unitless --force-lang="C/C++ Header",param --force-lang="C/C++ Header",loader --force-lang="C/C++ Header",def --force-lang=CUDA,cu --force-lang="Bourne Shell",cfg --force-lang="Bourne Shell",tpl --exclude-dir=build,dist,target,tmp,x86_64-unknown-linux-gnu pmacc picongpu
 ```
 
 release alpha:
@@ -101,4 +101,24 @@ C++                              5             83             46            328
 -------------------------------------------------------------------------------
 SUM:                           914          17056          16670          56546
 -------------------------------------------------------------------------------
+```
+
+
+release 0.4.0:
+------------
+```
+      976 text files.
+     975 unique files.                              
+       6 files ignored.
+
+github.com/AlDanial/cloc v 1.71  T=4.05 s (239.6 files/s, 26267.6 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+C/C++ Header                   952          17631          19138          67231
+C++                             14            218            131            931
+CMake                            4            197            319            561
+-------------------------------------------------------------------------------
+SUM:                           970          18046          19588          68723
+-------------------------------------------------------------------------------   
 ```
