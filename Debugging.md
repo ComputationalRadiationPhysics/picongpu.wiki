@@ -97,6 +97,31 @@ mpiexec <mpi flags> valgrind --suppressions=$MPI_ROOT/share/openmpi/openmpi-valg
 
 See also: [Valgrind Manual, section 4.9 - Debugging MPI Parallel Programs with Valgrind](http://valgrind.org/docs/manual/mc-manual.html#mc-manual.mpiwrap)
 
+### Workflow to Create Suppression Files
+
+Suppression files for MPI, network layers and I/O libraries are often out-of-date or not existent.
+So we need to create our own in order not to drown in noise.
+
+Assume you debug a feature that you can turn on/off (such as a plugin) where you expect to find a memory access violation of leak.
+
+The following workflow allows to suppress all "background" noise by running the program first, silencing all existing valgrind messages, and then running again with the feature to debug turned on.
+
+1. run PIConGPU without output, "train" suppression file
+2. run again with suppression file in scenario that fails
+
+only helps if the memory violation is runtime triggered and not already present in case 1.:
+```bash
+valgrind --leak-check=full --show-reachable=yes --error-limit=no --gen-suppressions=all --log-file=picongpu_all.log \
+    ./bin/picongpu -d 1 1 1 -g 12 80 12 --periodic 1 1 1 -s 10
+cat picongpu_all.log | ./parse_valgrind_suppressions.sh > picongpu_all.supp
+
+# assuming you debug the HDF5 plugin, enable it now
+valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=./picongpu_all.supp --log-file=picongpu_hdf5.log \
+    ./bin/picongpu -d 1 1 1 -g 12 80 12 --periodic 1 1 1 -s 10 --hdf5.period 10 --hdf5.file simData
+```
+
+[parse_valgrind_suppressions.sh](https://github.com/ComputationalRadiationPhysics/picongpu/files/2629353/parse_valgrind_suppressions.sh.txt) ([originally from wxwidgets](https://wiki.wxwidgets.org/Parse_valgrind_suppressions.sh))
+
 ## MPI + GDB
 
 *Multi-Node Host-Side*
