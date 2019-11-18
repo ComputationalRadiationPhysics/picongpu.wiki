@@ -2,7 +2,7 @@ You are here: [[Home|Home]] > [[PIConGPU User Documentation|PIConGPU User Docume
 
 ***
 
-**This page was migrated**: See [our new online documentation](http://picongpu.readthedocs.io/en/dev/usage/param.html) for a per param file description.
+**This page was migrated**: See [our new online documentation](http://picongpu.readthedocs.io/en/latest/usage/param.html) for a per param file description.
 
 ## A little guide
 
