@@ -129,8 +129,10 @@ valgrind --leak-check=full --show-reachable=yes --error-limit=no --suppressions=
 Login into an interactive shell/batch session with X-forwarding `ssh -X`.
 Launch PIConGPU with `gdb` and trigger start and back trace automatically:
 ```bash
-mpiexec <mpi flags> xterm -e gdb -ex r -ex tb --args picongpu ...
+mpiexec <mpi flags> xterm -e gdb -ex r -ex bt --args picongpu ...
 ```
+
+For non-interative use, use `gdb --batch -ex r -ex bt ...` .
 
 ## MPI + CUDA-MEMCHECK
 
@@ -164,3 +166,5 @@ bt
 # surrounding code lines
 list
 ```
+
+For non-interative use, use `cuda-gdb --batch -ex r -ex bt ...` .
