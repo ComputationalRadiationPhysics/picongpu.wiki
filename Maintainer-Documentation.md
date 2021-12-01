@@ -44,12 +44,8 @@ see [semver.org](http://semver.org/)
 
 **how to collect & write the change log**
 
-  - [ ] create a release branch from `dev`: `git checkout -b release-<to-be-tag-name>`
-  - [ ] get all logs from `git log --oneline --graph --decorate --first-parent master..` in `dev` oder `release-X.Y.Z`
-  - [ ] read the issues related to it and group bugs/features/misc
-  - [ ] now compare the changes in `.param` and `.unitless` files *again*, make sure they are highlighted in the change log: `cd src/picongpu/include/simulation_defines/ ; git diff master.. .`
-  - [ ] find related issues with `git blame <pathToParam-File>` - use the commits sha to search for the issue on GitHub (use the top row search bar) or via `git log <sha>` **todo:** write a script that finds the associated pulls itself
-  - [ ] maybe https://github.com/skywinder/github-changelog-generator can help us?
+  - [ ] generate a draft changelog with [the helper script](https://github.com/ComputationalRadiationPhysics/picongpu/blob/dev/docs/propose_changelog.py)
+  - [ ] modify the draft where necessary
   - [ ] mention all authors that contributed to this release: sorted by commits `git shortlog --no-merges -s -n [-e] lastReleaseTag..` 
   - [ ] commit the change log
   - [ ] publish the release branch and "wait" for further bug fixes only
